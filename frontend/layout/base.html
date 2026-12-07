@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+{{CANONICAL_TAGS}}
+{{NOINDEX}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="G2ROW">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:image" content="{{OGIMG}}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12294a">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/favicon.svg">
+<link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{CSS}}">
+</head>
+<body class="{{BODYCLASS}}">
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+{{include:header}}
+
+<main id="main">
+{{BODY}}
+</main>
+
+{{include:footer}}
+
+{{include:sunny}}
+
+{{include:brochure-modal}}
+
+<script src="{{CONFIG_JS}}"></script>
+<script src="{{JS}}" defer></script>
+</body>
+</html>
