@@ -1,0 +1,12 @@
+/* =========================== 강조 패널 =========================== */
+.panel {
+  padding: clamp(22px, 2.6vw, 32px);
+  border: 1px solid var(--line-blue); border-left: 2px solid var(--blue-600);
+  border-radius: 0 var(--radius) var(--radius) 0; background: #fff;
+}
+.panel__title { font-size: clamp(17px, 1.6vw, 19.5px); font-weight: 800; letter-spacing: -.025em; color: var(--navy-800); }
+.panel__desc { margin-top: 7px; font-size: 15px; color: var(--ink-soft); line-height: 1.7; }
+.panel--navy { background: var(--navy-900); border-color: var(--navy-900); border-left-color: #6ea0ff; color: #dbe6f6; }
+.panel--navy .panel__title { color: #fff; }
+.panel--navy .panel__desc { color: #b3c5dd; }
+

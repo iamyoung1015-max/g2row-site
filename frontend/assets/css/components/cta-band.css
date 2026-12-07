@@ -1,0 +1,25 @@
+/* =========================== CTA 밴드 =========================== */
+.cta-band {
+  position: relative; color: #fff;
+  background: var(--navy-900);
+  padding-block: clamp(44px, 5.6vw, 76px);
+  overflow: hidden;
+}
+.cta-band__inner {
+  display: grid; gap: clamp(22px, 3vw, 40px);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+.cta-band__title {
+  font-size: clamp(23px, 2.7vw, 33px); font-weight: 800;
+  letter-spacing: -.035em; line-height: 1.36; color: #fff; text-wrap: balance;
+}
+.cta-band__desc { margin-top: 10px; font-size: 15.5px; color: #b3c6de; line-height: 1.7; max-width: 46ch; }
+.cta-band__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cta-band::after {
+  content: ""; position: absolute; right: -80px; top: -80px;
+  width: 360px; height: 360px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(110, 160, 255, .18), transparent 68%);
+  pointer-events: none;
+}
+

@@ -1,0 +1,38 @@
+:root {
+  /* 색 — G2ROW 네이비 + 포인트 블루 (바우보드 그린 #0f6b4f 사용 금지) */
+  --navy-950: #071527;
+  --navy-900: #0b1e33;
+  --navy-800: #12294a;
+  --navy-700: #1b3a61;
+  --blue-600: #1a56db;
+  --blue-700: #1546b4;
+  --blue-050: #eef3fd;
+  --blue-100: #dfe9fb;
+
+  --ink: #16202e;
+  --ink-soft: #46586f;
+  --muted: #5d6c80;
+  --faint: #8a99ac;
+
+  --line: #e6ecf5;
+  --line-blue: #d5e2f7;
+  --line-strong: #c7d5e8;
+
+  --bg: #ffffff;
+  --tint: #f7f9fd;
+
+  --radius-s: 8px;
+  --radius: 14px;
+  --radius-l: 18px;
+
+  --container: 1200px;
+  --gutter: clamp(20px, 4vw, 40px);
+
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+           "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Helvetica Neue",
+           Arial, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgba(11, 30, 51, .04), 0 8px 24px -16px rgba(11, 30, 51, .18);
+  --header-h: 68px;
+}
+

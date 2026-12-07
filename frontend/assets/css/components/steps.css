@@ -1,0 +1,17 @@
+/* =========================== 절차 =========================== */
+.steps { display: grid; gap: clamp(12px, 1.4vw, 18px); grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.step {
+  position: relative; padding: clamp(20px, 2.1vw, 26px);
+  border: 1px solid var(--line); border-radius: var(--radius); background: #fff;
+}
+.step__n {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; margin-bottom: 14px;
+  border-radius: 50%; border: 0; background: var(--blue-050);
+  color: var(--blue-700); font-size: 14px; font-weight: 800;
+}
+.step__title { font-size: 18.5px; font-weight: 700; color: var(--navy-800); letter-spacing: -.025em; }
+.step__desc { margin-top: 7px; font-size: 15.6px; line-height: 1.66; color: var(--ink-soft); }
+.steps--lined { border-top: 1px solid var(--line); padding-top: clamp(24px, 3vw, 34px); }
+.steps--lined .step { border: 0; padding: clamp(18px, 2vw, 24px) clamp(18px, 2vw, 24px); }
+

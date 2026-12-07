@@ -1,0 +1,32 @@
+/* =========================== 목록 =========================== */
+.checklist { display: grid; gap: 10px; }
+.checklist li {
+  position: relative; padding-left: 26px;
+  font-size: 15.5px; line-height: 1.7; color: var(--ink-soft);
+}
+.checklist li::before {
+  content: ""; position: absolute; left: 2px; top: .52em;
+  width: 11px; height: 6px;
+  border-left: 1.8px solid var(--blue-600); border-bottom: 1.8px solid var(--blue-600);
+  transform: rotate(-45deg);
+}
+.checklist li b { color: var(--navy-800); }
+.checklist--x li::before {
+  width: 12px; height: 12px; border: 0; top: .62em;
+  background:
+    linear-gradient(45deg, transparent 45%, #b04a3f 45%, #b04a3f 55%, transparent 55%),
+    linear-gradient(-45deg, transparent 45%, #b04a3f 45%, #b04a3f 55%, transparent 55%);
+  transform: none;
+}
+.checklist--x li { color: var(--ink-soft); }
+.checklist--onDark li { color: #c6d5e8; }
+.checklist--onDark li::before { border-color: #74a2ea; }
+
+.dotlist { display: grid; gap: 12px; }
+.dotlist li { position: relative; padding-left: 18px; font-size: 15.5px; line-height: 1.7; color: var(--ink-soft); }
+.dotlist li::before {
+  content: ""; position: absolute; left: 0; top: .74em;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong);
+}
+.dotlist li b { color: var(--navy-800); }
+

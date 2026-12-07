@@ -1,0 +1,29 @@
+/* =========================== FAQ =========================== */
+.faq { border-top: 1px solid var(--line); }
+.faq__item { border-bottom: 1px solid var(--line); }
+.faq__q {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 18px;
+  width: 100%; padding: 20px 2px; text-align: left;
+  background: none; border: 0; cursor: pointer;
+  font-size: 16.5px; font-weight: 700; letter-spacing: -.02em; color: var(--navy-800);
+  line-height: 1.55;
+}
+.faq__q:hover { color: var(--blue-700); }
+.faq__q i {
+  flex: none; position: relative; width: 14px; height: 14px; margin-top: 5px;
+  color: var(--blue-700);
+}
+.faq__q i::before, .faq__q i::after {
+  content: ""; position: absolute; background: currentColor; border-radius: 1px;
+}
+.faq__q i::before { left: 0; top: 6px; width: 14px; height: 1.5px; }
+.faq__q i::after { left: 6px; top: 0; width: 1.5px; height: 14px; transition: opacity .18s ease; }
+.faq__q[aria-expanded="true"] i::after { opacity: 0; }
+.faq__a { display: none; padding: 0 2px 22px; max-width: 78ch; }
+.faq__a.is-open { display: block; }
+.faq__a p { font-size: 15.5px; line-height: 1.78; color: var(--ink-soft); }
+.faq__a p + p { margin-top: 10px; }
+.faq__a ul { margin-top: 10px; display: grid; gap: 6px; }
+.faq__a li { position: relative; padding-left: 14px; font-size: 15px; color: var(--ink-soft); line-height: 1.7; }
+.faq__a li::before { content: ""; position: absolute; left: 0; top: .72em; width: 4px; height: 4px; border-radius: 50%; background: var(--line-strong); }
+

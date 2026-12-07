@@ -1,0 +1,42 @@
+/* =========================== 가격 카드 (글래스 허용) =========================== */
+.plans { display: grid; gap: clamp(12px, 1.4vw, 18px); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plan {
+  display: flex; flex-direction: column;
+  padding: clamp(22px, 2.4vw, 30px);
+  border-radius: var(--radius-l);
+  background: #fff;
+  border: 1px solid var(--line);
+}
+/* 가격 카드에만 가벼운 글래스. 미지원 시 위의 단색 흰 배경 유지 */
+@supports ((backdrop-filter: blur(14px)) or (-webkit-backdrop-filter: blur(14px))) {
+  .plan {
+    background: rgba(255, 255, 255, .74);
+    -webkit-backdrop-filter: blur(14px) saturate(150%);
+    backdrop-filter: blur(14px) saturate(150%);
+  }
+}
+.plan--featured {
+  border: 1.5px solid var(--blue-600);
+  box-shadow: 0 18px 40px -32px rgba(21, 70, 180, .55);
+}
+.plan__step { font-size: 12.5px; font-weight: 700; letter-spacing: .07em; color: var(--muted); }
+.plan--featured .plan__step { color: var(--blue-700); }
+.plan__title { margin-top: 8px; font-size: clamp(20px, 2vw, 24px); font-weight: 800; letter-spacing: -.03em; color: var(--navy-800); }
+.plan__price {
+  margin-top: 14px; font-size: clamp(23px, 2.5vw, 30px); font-weight: 800;
+  letter-spacing: -.035em; color: var(--navy-800); line-height: 1.2;
+}
+.plan--featured .plan__price { color: var(--blue-700); }
+.plan__price small { display: block; margin-top: 6px; font-size: .44em; font-weight: 600; color: var(--muted); letter-spacing: -.01em; }
+.plan__sub { margin-top: 8px; font-size: 14.8px; color: var(--ink-soft); line-height: 1.62; }
+.plan__list { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+.plan__list li { position: relative; padding-left: 15px; font-size: 14.8px; color: var(--ink-soft); line-height: 1.6; }
+.plan__list li::before {
+  content: ""; position: absolute; left: 0; top: .68em;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong);
+}
+.plan--featured .plan__list li::before { background: var(--blue-600); }
+.plan__list { margin-bottom: 22px; }
+.plan .btn { margin-top: auto; }
+.plan__foot { margin-top: auto; padding-top: 16px; font-size: 13.5px; color: var(--muted); }
+

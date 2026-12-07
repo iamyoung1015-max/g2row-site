@@ -1,0 +1,118 @@
+/* =========================== 탭 · 상품 카드 =========================== */
+.tabs {
+  display: inline-flex; gap: 4px; margin-top: clamp(20px, 2.4vw, 28px); padding: 5px;
+  background: #fff; border: 1px solid var(--line-blue); border-radius: 999px;
+}
+.tab {
+  min-height: 46px; padding: 0 22px; border: 0; border-radius: 999px;
+  background: transparent; cursor: pointer;
+  font-size: 15.5px; font-weight: 700; letter-spacing: -.015em; color: var(--ink-soft);
+  transition: background .16s ease, color .16s ease;
+}
+.tab:hover { color: var(--navy-800); }
+.tab[aria-selected="true"] { background: var(--navy-800); color: #fff; }
+
+[role="tabpanel"]:focus-visible { outline-offset: -3px; }
+
+/* 솔루션 카드 */
+.shop__fit { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--blue-700); }
+.shop__price {
+  margin-top: 18px; font-size: clamp(19px, 1.9vw, 22px); font-weight: 800;
+  letter-spacing: -.03em; color: var(--navy-800);
+}
+.shop__price small {
+  display: block; margin-top: 4px; font-size: 12.8px; font-weight: 500;
+  color: var(--muted); letter-spacing: 0;
+}
+
+/* 장비 카드 */
+.buy__tag {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12.5px; font-weight: 700; letter-spacing: .07em;
+  color: var(--blue-700); text-transform: uppercase;
+}
+.buy__tag span {
+  padding: 3px 7px; border-radius: 5px;
+  background: var(--blue-050); color: var(--blue-700);
+  font-size: 10.5px; letter-spacing: .04em;
+}
+.buy--rec { border-color: var(--line-blue); box-shadow: var(--shadow-soft); }
+.buy .card__title { margin-top: 8px; }
+.buy__price {
+  margin-top: 10px; font-size: clamp(20px, 2vw, 24px); font-weight: 800;
+  letter-spacing: -.03em; color: var(--navy-800);
+}
+.buy__price small {
+  display: block; margin-top: 4px; font-size: 12.5px; font-weight: 500;
+  color: var(--muted); letter-spacing: 0;
+}
+.buy__spec {
+  margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line);
+  display: grid; gap: 9px;
+}
+.buy__spec > div { display: flex; justify-content: space-between; gap: 12px; }
+.buy__spec dt { font-size: 13.5px; color: var(--muted); }
+.buy__spec dd { font-size: 14.5px; font-weight: 600; color: var(--navy-800); text-align: right; }
+.buy__incl { margin-top: 16px; }
+.buy__incl li { font-size: 14.5px; }
+
+/* 사진 띠 (솔루션·장비) */
+.band { margin: 0 0 clamp(24px, 3vw, 36px); }
+.band img {
+  display: block; width: 100%; height: clamp(190px, 25vw, 320px);
+  object-fit: cover; border-radius: var(--radius-l);
+}
+.band figcaption { margin-top: 9px; font-size: 12px; color: var(--faint); text-align: right; }
+
+/* 추천 장비 · 제휴 리워드 (서버 장비 탭 하단) */
+.gear {
+  margin-top: clamp(38px, 4.6vw, 60px);
+  padding-top: clamp(26px, 3.2vw, 38px);
+  border-top: 1px solid var(--line);
+}
+.gear__head { max-width: 720px; }
+.gear__title {
+  margin-top: 10px;
+  font-size: clamp(20px, 2vw, 24px); font-weight: 800;
+  letter-spacing: -.03em; color: var(--navy-800); line-height: 1.4;
+}
+.gear__lede { margin-top: 9px; font-size: 15.5px; line-height: 1.7; color: var(--ink-soft); }
+.gear__filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.gear__filter {
+  min-height: 40px; padding: 0 17px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: #fff;
+  cursor: pointer; font-size: 14.5px; font-weight: 700; letter-spacing: -.015em;
+  color: var(--ink-soft);
+  transition: background .16s ease, border-color .16s ease, color .16s ease;
+}
+.gear__filter:hover { border-color: var(--navy-800); color: var(--navy-800); }
+.gear__filter[aria-pressed="true"] { background: var(--navy-800); border-color: var(--navy-800); color: #fff; }
+.gear__pending { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
+.gear__grid { margin-top: 18px; }
+.gear-card[hidden] { display: none; }
+.gear-card .card__title { margin-top: 10px; font-size: 18px; }
+.gear__model { margin-top: 10px; font-size: 13.5px; color: var(--blue-700); font-weight: 600; }
+.gear__price { margin-top: 14px; font-size: 16px; font-weight: 800; letter-spacing: -.02em; color: var(--navy-800); }
+.gear__price small {
+  display: block; margin-top: 3px;
+  font-size: 12.5px; font-weight: 500; letter-spacing: 0; color: var(--muted);
+}
+.gear__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.gear__notice {
+  margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line);
+  font-size: 12.8px; line-height: 1.65; color: var(--muted);
+}
+
+/* 접힘 안내 */
+.acc { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.acc summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 18px 20px; cursor: pointer; list-style: none;
+  font-size: 15.5px; font-weight: 700; color: var(--navy-800);
+}
+.acc summary::-webkit-details-marker { display: none; }
+.acc summary::after { content: "+"; font-size: 20px; line-height: 1; color: var(--blue-700); }
+.acc[open] summary::after { content: "−"; }
+.acc__body { padding: 0 20px 20px; border-top: 1px solid var(--line); }
+.acc__body .kv { margin-top: 16px; }
+

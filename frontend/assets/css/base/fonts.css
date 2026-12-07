@@ -1,0 +1,19 @@
+/* =========================================================================
+   G2ROW 사업 사이트 (포트 3980)
+   기준: 2026-11-26 확정 B(현장 사진 히어로) + C(흰 바탕·얇은 헤어라인)
+   - 글래스모피즘은 히어로 배지·플로팅 카드, 가격 카드, 스크롤된 상단바에만
+   - 표·본문·목록에는 사용하지 않는다
+   - 모션은 페이드만 (이동·확대·패럴랙스 없음)
+   - 폰트: Pretendard Variable (SIL Open Font License 1.1, 자체 호스팅)
+   ========================================================================= */
+
+/* ---------- Pretendard 자체 호스팅 ---------- */
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("../fonts/PretendardVariable.woff2") format("woff2-variations"),
+       url("../fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+

@@ -20,7 +20,7 @@
     <div class="page-head__meta">
       <span class="chip">영업일 기준 1~2일 회신</span>
       <span class="chip">상담 30분 내외</span>
-      <span class="chip">부산 · 평일 09:00–18:00</span>
+      <span class="chip">{{site.company.region_short}} · {{site.hours}}</span>
     </div>
   </div>
 </section>
@@ -39,10 +39,10 @@
         </ol>
 
         <dl class="kv mt-24">
-          <div><dt>전화 상담</dt><dd>기입 예정</dd></div>
-          <div><dt>카카오톡 채널</dt><dd>개설 준비 중</dd></div>
-          <div><dt>운영 시간</dt><dd>평일 09:00–18:00<br><span class="small">주말·공휴일은 장애 대응만</span></dd></div>
-          <div><dt>소재지</dt><dd>부산광역시</dd></div>
+          <div><dt>전화 상담</dt><dd>{{site.company.phone|기입 예정}}</dd></div>
+          <div><dt>카카오톡 채널</dt><dd>{{site.channels.kakao@채널 열기|개설 준비 중}}</dd></div>
+          <div><dt>운영 시간</dt><dd>{{site.hours}}<br><span class="small">주말·공휴일은 장애 대응만</span></dd></div>
+          <div><dt>소재지</dt><dd>{{site.company.address|부산광역시}}</dd></div>
         </dl>
 
         <div class="note-box mt-24">
