@@ -1,0 +1,293 @@
+<!--meta
+{
+  "path": "/solutions/kakao/",
+  "title": "카카오톡 수집 — 대화를 업무 기록으로 | G2ROW",
+  "desc": "대화 수집·검색·일별 요약·키워드 알림. 가져오기 방식 기본, 상시 수집은 고객사 단말에서. 약관 검토 중.",
+  "nav": "solutions"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><a href="/solutions/">솔루션</a><span aria-hidden="true">/</span><span>카카오톡 수집</span>
+    </nav>
+    <h1 class="page-head__title">지시가 대화방에서 사라지지 않게.</h1>
+    <p class="page-head__desc">오간 말을 모아 검색하고, 하루치를 지시·결정·요청으로 요약합니다.</p>
+    <div class="page-head__meta">
+      <span class="sol-state sol-state--review">검토 중</span>
+      <span class="chip">사내 운영 중</span>
+      <span class="chip">상품화 검토 중</span>
+      <span class="chip">가격은 상담 후 안내</span>
+    </div>
+    <p class="sol-note">사내에서는 매일 수집·백업으로 돌리고 있습니다. 다만 고객용 상품으로 파는 것은 카카오 이용약관과 개인정보 검토가 끝나지 않아 보류 중입니다.</p>
+    <div class="sol-cta">
+      <a class="btn btn--navy" href="/contact/?item=sol-kakao">도입·체험 상담</a>
+      <a class="btn btn--ghost" href="#trial">체험 방식 보기</a>
+    </div>
+    <nav class="catnav" aria-label="솔루션 10종">
+  <ul>
+    <li><a href="/solutions/">전체</a></li>
+    <li><a href="/solutions/wms/">창고관리</a></li>
+    <li><a href="/solutions/location/">로케이션</a></li>
+    <li><a href="/solutions/lims/">LIMS</a></li>
+    <li><a href="/solutions/erp/">ERP</a></li>
+    <li><a href="/solutions/mes/">MES</a></li>
+    <li><a href="/solutions/ontology/">온톨로지</a></li>
+    <li><a href="/solutions/kakao/">카카오톡</a></li>
+    <li><a href="/solutions/counsel/">상담썬</a></li>
+    <li><a href="/solutions/cash/">자금</a></li>
+    <li><a href="/solutions/ai-hub/">AI 허브</a></li>
+  </ul>
+</nav>
+
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-plate" aria-label="현장 사진">
+  <div class="wrap">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-counsel.jpg" alt="헤드셋을 쓰고 상담 중인 직원" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>대화 수집</b><span>오간 말을 모아 검색하고 하루치를 요약합니다.</span></figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- ed:end -->
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>사내 운영 중</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>상품화 검토 중</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>가격 상담 후</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">약관·개인정보 검토 전이라 상품 판매는 보류 중입니다.</p>
+  </div>
+</section>
+
+
+<!-- ===================== 해결하는 문제 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">지금 어떻게 새는가</p>
+      <h2 class="h2">업무의 근거가 대화방 안에만 있습니다.</h2>
+    </header>
+    <div class="sol-problems">
+        <div class="sol-problem"><b>"그때 뭐라고 하셨지"</b><p>대화방을 위로 올려 찾습니다. 30분이 지나갑니다.</p></div>
+        <div class="sol-problem"><b>같은 지시가 여러 방에</b><p>누가 무엇을 하기로 했는지 아무도 모릅니다.</p></div>
+        <div class="sol-problem"><b>사람이 나가면 맥락이 사라집니다</b><p>대화와 함께 업무 근거가 없어집니다.</p></div>
+        <div class="sol-problem"><b>보고가 개인 톡으로 옵니다</b><p>팀 단위로 집계가 되지 않습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 주요 기능 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">무엇을 하는가</p>
+      <h2 class="h2">기능은 이만큼입니다.</h2>
+      <p class="lede">현장에서 실제로 쓰는 기능만 적었습니다. 여기 없는 것은 맞춤 범위에서 따로 봅니다.</p>
+    </header>
+    <div class="table-scroll reveal">
+      <table class="table">
+        <thead><tr><th scope="col">기능</th><th scope="col">설명</th><th scope="col">화면에서 보이는 것</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">대화 수집·적재</th><td data-label="설명">지정한 방을 주기적으로 수집해 발신자·시각·본문·첨부를 남깁니다.</td><td data-label="화면에서 보이는 것">방별 수집 상태</td></tr>
+          <tr><th scope="row">검색</th><td data-label="설명">키워드·기간·발신자, 첨부 파일명으로 찾습니다.</td><td data-label="화면에서 보이는 것">문장 단위 결과와 앞뒤 맥락</td></tr>
+          <tr><th scope="row">일별 요약</th><td data-label="설명">하루 대화를 지시·결정·요청으로 나눕니다.</td><td data-label="화면에서 보이는 것">요약 카드 3줄</td></tr>
+          <tr><th scope="row">키워드 알림</th><td data-label="설명">정한 단어가 나오면 담당자에게 알립니다.</td><td data-label="화면에서 보이는 것">알림 설정</td></tr>
+          <tr><th scope="row">첨부 보관</th><td data-label="설명">사진·문서를 따로 저장하고 원문 링크를 남깁니다.</td><td data-label="화면에서 보이는 것">첨부 목록</td></tr>
+          <tr><th scope="row">권한</th><td data-label="설명">방·사용자별로 열람 범위를 나눕니다.</td><td data-label="화면에서 보이는 것">권한 설정</td></tr>
+          <tr><th scope="row">보존기간</th><td data-label="설명">기간을 정해 자동으로 지웁니다.</td><td data-label="화면에서 보이는 것">보존 설정</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 화면 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">화면</p>
+      <h2 class="h2">어떤 화면인지.</h2>
+      <p class="lede">고객사 데이터가 들어 있지 않은 샘플 화면으로 보여 드립니다.</p>
+    </header>
+    <div class="grid grid--2">
+        <article class="card reveal"><h3 class="card__title">대화 목록</h3><p class="card__desc">방·기간·발신자로 거릅니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">검색 결과</h3><p class="card__desc">문장 단위로 나오고 앞뒤 맥락을 함께 봅니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">일별 요약</h3><p class="card__desc">지시·결정·요청 세 칸으로 나눠 봅니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">수집 상태</h3><p class="card__desc">마지막 수집 시각과 실패 알림. 멈추면 바로 압니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 체험 ===================== -->
+<section class="section section--tint" id="trial">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">체험</p>
+      <h2 class="h2">먼저 보고 정하십시오.</h2>
+      <p class="lede">세 가지 방식이 있습니다. 지금 바로 되는 것과, 계정을 따로 만든 뒤 되는 것을 나눠 적었습니다.</p>
+    </header>
+    <div class="grid grid--3">
+        <article class="card reveal"><h3 class="card__title">상담 자리에서</h3><p class="card__desc">샘플 대화 200건으로 만든 화면을 상담 자리에서 보여 드립니다. 고객 대화는 쓰지 않습니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">샘플 시나리오</h3><p class="card__desc">키워드로 찾고, 하루치 요약을 만드는 것까지 눌러 봅니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">실접속 데모</h3><p class="card__desc">실접속 데모는 제공하지 않습니다. 계정과 상시 수집은 약관 검토가 끝난 뒤에 논의하고, 지금은 가져오기 방식만 상담합니다.</p></article>
+    </div>
+    <div class="note-box mt-24">
+      <b>데모 원칙</b> — 공개 화면에는 고객사 데이터를 넣지 않습니다. 실접속 체험은 ERP·AI 허브·자금 대시보드 3종만 3일간 열어 드리고(매주 1회 초기화, 상담 신청 뒤 계정 안내), 나머지는 샘플 시나리오와 영상으로 보여 드립니다.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 도입 3단 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">도입 범위</p>
+      <h2 class="h2">세 단으로 나눕니다.</h2>
+      <p class="lede">금액과 기간은 예상 범위입니다. 범위를 확인한 뒤 견적서로 확정합니다.</p>
+    </header>
+    <div class="plans">
+        <article class="plan reveal">
+          <p class="plan__step">체험</p>
+          <h3 class="plan__title">샘플 대화 검색·요약</h3>
+          <p class="plan__price">0원</p>
+          <p class="plan__sub">무료 · 기간 제한 없음</p>
+          <ul class="plan__list"><li>샘플 200건</li><li>검색·요약</li><li>권한 예시</li></ul>
+        </article>
+        <article class="plan plan--featured reveal">
+          <p class="plan__step">기본 구축 · 검토 중</p>
+          <h3 class="plan__title">가져오기 방식</h3>
+          <p class="plan__price plan__price--text">상담 후 안내</p>
+          <p class="plan__sub">기간 2~3주 · 예상 범위, 확정 견적은 상담 후 안내</p>
+          <ul class="plan__list"><li>대화 백업 파일 가져오기</li><li>검색·요약</li><li>권한·보존 설정</li></ul>
+        </article>
+        <article class="plan reveal">
+          <p class="plan__step">맞춤 개발 · 검토 중</p>
+          <h3 class="plan__title">상시 수집·연계</h3>
+          <p class="plan__price plan__price--text">상담 후 안내</p>
+          <p class="plan__sub">기간 4~6주 · 예상 범위, 확정 견적은 상담 후 안내</p>
+          <ul class="plan__list"><li>고객사 단말에서 수집</li><li>AI 허브 연계</li><li>보고서 자동 생성</li></ul>
+        </article>
+    </div>
+    <p class="sol-note">월 유지관리는 범위가 정해진 뒤 안내합니다. 약관·개인정보 검토 결과에 따라 구성이 달라집니다.</p>
+  </div>
+</section>
+
+<!-- ===================== 직접 개발 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">구매 후</p>
+      <h2 class="h2">이어서 만드실 때 드리는 것.</h2>
+      <p class="lede">납품으로 끝내지 않습니다. 고객사가 직접 고치고 늘릴 수 있게 문서와 교육을 함께 넘깁니다.</p>
+    </header>
+    <div class="table-scroll reveal">
+      <table class="table">
+        <thead><tr><th scope="col">제공</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">소스</th><td data-label="내용">수집 스키마와 백업 스크립트를 드립니다. 소스 귀속은 계약에서 정합니다.</td></tr>
+          <tr><th scope="row">문서</th><td data-label="내용">수집 스키마, 백업 스크립트, 요약 프롬프트 템플릿.</td></tr>
+          <tr><th scope="row">교육</th><td data-label="내용">원격 1회(2시간). 수집 상태 확인과 복구.</td></tr>
+          <tr><th scope="row">확장</th><td data-label="내용">문자·슬랙 같은 다른 채널은 같은 스키마로 붙입니다.</td></tr>
+          <tr><th scope="row">제한</th><td data-label="내용">상시 수집은 고객사 단말·계정에서만 운영합니다. 저희가 대신 수집하지 않습니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 맞지 않는 경우 · 고객 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="label">이런 고객에게</p>
+        <h2 class="h2 mt-12">맞는 곳과, 맞지 않는 곳.</h2>
+        <ul class="checklist mt-24">
+          <li>지시를 메신저로 하는 5~30인 조직</li><li>대화가 업무의 근거가 되는 곳</li><li>담당자 교체가 잦은 곳</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="note-box note-box--warn">
+          <b>맞지 않는 경우</b> — 고객 상담 내용이나 의료·금융 정보가 섞이는 방. 이 경우 수집 범위를 분리해야 합니다.
+        </div>
+        <p class="lede mt-24">사내에서 매일 수집·백업으로 운영 중입니다. 수집이 멈춘 적이 있어 상태 감시와 자동 재시작을 함께 넣었습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">FAQ</p>
+      <h2 class="h2">자주 묻는 것.</h2>
+    </header>
+        <div class="faq">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1">
+          모든 방을 다 모으나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-1"><p>지정한 방만 모읍니다. 전부 모으지 않습니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2">
+          개인 톡도 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-2"><p>권한과 동의가 먼저입니다. 참여자 고지 절차를 함께 설계합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3">
+          얼마나 보관하나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-3"><p>기본 3개월, 설정으로 바꿉니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4">
+          카카오가 막으면 어떻게 하나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-4"><p>가져오기(대화 백업) 방식으로 대체합니다. 상시 수집이 안 되면 그 방식만 씁니다.</p></div>
+      </div>
+    </div>
+    <p class="sol-related">함께 보기 <a class="link-arrow" href="/solutions/ai-hub/">AI 허브</a><a class="link-arrow" href="/solutions/counsel/">상담썬</a><a class="link-arrow" href="/education/automation/">업무 자동화 교육</a></p>
+  </div>
+</section>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="카카오톡 수집 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">카카오톡 수집</p>
+      <p class="pcta__price">상담 후 안내<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+
+

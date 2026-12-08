@@ -1,26 +1,195 @@
 {
   "_설명": [
-    "사이트 메뉴. 여기 순서대로 PC 메뉴·모바일 메뉴·푸터 링크가 만들어집니다.",
-    "key     : 현재 페이지 표시용. 페이지 meta 의 nav 값과 같으면 그 메뉴가 강조됩니다.",
-    "label   : 기본 이름. mobile_label / footer.label 이 있으면 그 자리에서는 그 이름을 씁니다.",
-    "header  : false 면 PC 메뉴에서 뺍니다.   mobile : false 면 모바일 메뉴에서 뺍니다.",
-    "footer  : 푸터 묶음(group) 이름. 없으면 푸터에 넣지 않습니다. 묶음 제목은 footer.html 에 있습니다.",
-    "type    : \"brochure\" 는 링크가 아니라 '안내서 받기' 창을 여는 버튼입니다."
+    "사이트 메뉴. 여기만 고치면 65개 페이지의 PC 메뉴·모바일 메뉴·푸터 링크가 함께 바뀝니다 (python tools/build.py).",
+    "nav       : 상단 메뉴 5칸. key 는 페이지 meta 의 nav 와 같으면 그 칸이 '현재 메뉴'로 강조됩니다.",
+    "  items   : 하위 메뉴. desc 가 있으면 PC 드롭다운에 굵은 제목 + 작은 설명으로 나옵니다.",
+    "            mobile_label 이 있으면 모바일 메뉴에서는 그 이름을 씁니다.",
+    "  mobile_id : 모바일 메뉴 접기/펴기용 id (영문·숫자·-). 칸마다 달라야 합니다.",
+    "cta       : 상단 오른쪽 버튼 · 모바일 메뉴 맨 아래 버튼.",
+    "footer    : 푸터의 링크 묶음. type 이 brochure 이면 링크가 아니라 '안내서 받기' 창을 여는 버튼입니다.",
+    "            푸터의 '연락' 묶음과 회사 정보는 site.json 에서 바꿉니다."
   ],
   "cta": {
-    "label": "30분 상담 신청",
-    "href": "/contact/"
+    "label": "AX 사례집",
+    "href": "/ax-cases/"
   },
-  "items": [
-    { "key": "education",   "href": "/education/",          "label": "교육",     "footer": { "group": "사업", "label": "AX 교육 (4주)" } },
-    { "key": "consulting",  "href": "/consulting/",         "label": "컨설팅",   "footer": { "group": "사업", "label": "AX 컨설팅" } },
-    { "key": "build",       "href": "/build/",              "label": "구축",     "footer": { "group": "사업", "label": "AX 구축" } },
-    { "key": "maintenance", "href": "/maintenance/",        "label": "유지관리", "footer": { "group": "사업" } },
-    { "key": "cases",       "href": "/cases/",              "label": "사례",     "mobile_label": "사례·후기", "footer": { "group": "안내", "label": "사례·후기" } },
-    { "key": "solutions",   "href": "/solutions/",          "label": "솔루션",   "footer": { "group": "안내" } },
-    { "key": "hardware",    "href": "/solutions/#hardware", "label": "장비",     "footer": { "group": "안내" } },
-    { "type": "brochure",   "label": "교육·솔루션 안내서 받기", "header": false, "mobile": false, "footer": { "group": "안내" } },
-    { "key": "contact",     "href": "/contact/",            "label": "상담·신청", "header": false, "footer": { "group": "안내" } },
-    { "key": "privacy",     "href": "/privacy/",            "label": "개인정보처리방침", "header": false, "mobile": false, "footer": { "group": "안내" } }
+  "nav": [
+    {
+      "key": "education",
+      "label": "교육",
+      "href": "/education/",
+      "items": [
+        {
+          "href": "/education/?type=intro",
+          "label": "입문·스킬",
+          "desc": "온라인 · 준비 중",
+          "mobile_label": "입문·스킬 (온라인)"
+        },
+        {
+          "href": "/education/?type=corp",
+          "label": "기업 실무",
+          "desc": "오프라인 10과정",
+          "mobile_label": "기업 실무 (오프라인)"
+        },
+        {
+          "href": "/education/?type=industry",
+          "label": "업종별 실무",
+          "desc": "업종 6과정"
+        }
+      ],
+      "mobile_id": "mm-edu"
+    },
+    {
+      "key": "solutions",
+      "label": "솔루션",
+      "href": "/solutions/",
+      "items": [
+        {
+          "href": "/solutions/?type=industry",
+          "label": "업종별 패키지",
+          "desc": "업종 6종",
+          "mobile_label": "업종별 패키지 6"
+        },
+        {
+          "href": "/solutions/?type=module",
+          "label": "기능 모듈",
+          "desc": "기능 10종 · 묶음 2",
+          "mobile_label": "기능 모듈 10"
+        }
+      ],
+      "mobile_id": "mm-sol"
+    },
+    {
+      "key": "hardware",
+      "label": "장비",
+      "href": "/gear/",
+      "items": [
+        {
+          "href": "/gear/server/",
+          "label": "서버"
+        },
+        {
+          "href": "/gear/pc/",
+          "label": "PC·워크스테이션"
+        },
+        {
+          "href": "/gear/laptop/",
+          "label": "노트북"
+        },
+        {
+          "href": "/gear/tablet-mobile/",
+          "label": "태블릿·모바일"
+        },
+        {
+          "href": "/gear/pda/",
+          "label": "PDA (산업용 단말)"
+        },
+        {
+          "href": "/gear/network/",
+          "label": "네트워크·주변기기"
+        },
+        {
+          "href": "/server-setup/",
+          "label": "서버셋팅 (설치·세팅)"
+        }
+      ],
+      "mobile_id": "mm-gear"
+    },
+    {
+      "key": "services",
+      "label": "서비스",
+      "href": "/consulting/",
+      "items": [
+        {
+          "href": "/consulting/",
+          "label": "컨설팅"
+        },
+        {
+          "href": "/development/",
+          "label": "개발"
+        },
+        {
+          "href": "/maintenance/",
+          "label": "유지보수"
+        }
+      ],
+      "mobile_id": "mm-svc"
+    },
+    {
+      "key": "company",
+      "label": "AX 후기·사례",
+      "href": "/cases/",
+      "items": [
+        {
+          "href": "/cases/",
+          "label": "사례·후기"
+        },
+        {
+          "href": "/ax-cases/",
+          "label": "AX 사례집"
+        }
+      ],
+      "mobile_id": "mm-co"
+    }
+  ],
+  "footer": [
+    {
+      "title": "사업",
+      "links": [
+        {
+          "href": "/education/",
+          "label": "교육"
+        },
+        {
+          "href": "/solutions/",
+          "label": "솔루션"
+        },
+        {
+          "href": "/gear/",
+          "label": "장비"
+        },
+        {
+          "href": "/server-setup/",
+          "label": "서버셋팅"
+        }
+      ]
+    },
+    {
+      "title": "서비스·회사",
+      "links": [
+        {
+          "href": "/consulting/",
+          "label": "컨설팅"
+        },
+        {
+          "href": "/development/",
+          "label": "개발"
+        },
+        {
+          "href": "/maintenance/",
+          "label": "유지보수"
+        },
+        {
+          "href": "/cases/",
+          "label": "사례·후기"
+        },
+        {
+          "href": "/ax-cases/",
+          "label": "AX 사례집"
+        },
+        {
+          "href": "/#about",
+          "label": "회사 소개"
+        },
+        {
+          "type": "brochure",
+          "label": "교육·솔루션 안내서 받기"
+        },
+        {
+          "href": "/privacy/",
+          "label": "개인정보처리방침"
+        }
+      ]
+    }
   ]
 }

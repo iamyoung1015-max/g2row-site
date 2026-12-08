@@ -1,0 +1,86 @@
+/* =========================================================================
+   상품 상세 표준 템플릿 — D-2 핵심 3줄 · D-9 하단 고정 CTA (2026-12-07 2차)
+   ========================================================================= */
+.pfacts {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.pfacts__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding-block: 22px 0;
+}
+.pfacts__cell {
+  min-width: 0;
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+.pfacts__cell:first-child { border-left: 0; padding-left: 0; }
+.pfacts dt {
+  font-size: 14.5px; font-weight: 700; letter-spacing: .02em; color: var(--muted);
+}
+.pfacts dd {
+  margin: 6px 0 0;
+  font-size: clamp(18px, 1.9vw, 22px); font-weight: 800; letter-spacing: -.03em;
+  line-height: 1.32; color: var(--navy-800);
+}
+.pfacts__cell--price dd { color: var(--blue-700); }
+.pfacts__note {
+  margin: 0; padding-block: 12px 20px;
+  font-size: 14.5px; line-height: 1.6; color: var(--muted);
+}
+/* 머리말·사진 다음 첫 섹션은 위 여백을 줄인다(핵심 3줄 뒤) */
+.pfacts + .section { padding-top: clamp(40px, 4.5vw, 64px); }
+.pfacts + .section--tight { padding-top: clamp(32px, 3.4vw, 48px); }
+@media (max-width: 720px) {
+  .pfacts__grid { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 14px 0; }
+  .pfacts__cell {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+    padding: 10px 0; border-left: 0; border-top: 1px solid var(--line);
+  }
+  .pfacts__cell:first-child { border-top: 0; }
+  .pfacts dd { margin: 0; font-size: 17.5px; text-align: right; }
+}
+
+/* 하단 고정 CTA 바 — 스크롤하면 붙는다 */
+.pcta {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+  background: #fff;
+  border-top: 1px solid var(--line-strong);
+  box-shadow: 0 -10px 30px -22px rgba(11, 30, 51, .55);
+  transition: transform .22s ease;
+}
+body.is-sticky-ready .pcta { transform: translateY(102%); }
+body.is-sticky-ready .pcta.is-on { transform: none; }
+.pcta__inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 72px; padding-block: 11px;
+}
+.pcta__info { min-width: 0; }
+.pcta__name {
+  font-size: 16px; font-weight: 700; letter-spacing: -.02em; color: var(--navy-800);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pcta__price {
+  margin-top: 2px; font-size: 16.5px; font-weight: 700; letter-spacing: -.02em; color: var(--blue-700);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pcta__price span {
+  margin-left: 8px; font-size: 14.5px; font-weight: 500; letter-spacing: 0; color: var(--muted);
+}
+.pcta__btn { flex: none; min-height: 48px; padding: 0 26px; }
+/* 본문·푸터가 바에 가리지 않게 */
+body:has(.pcta), body.is-sticky-ready { padding-bottom: 72px; }
+body:has(.pcta) .fab-stack, body.is-sticky-ready .fab-stack { bottom: calc(72px + 14px); }
+@media (max-width: 720px) {
+  .pcta__inner { min-height: 64px; gap: 10px; padding-block: 9px; }
+  .pcta__name { font-size: 16px; }
+  .pcta__price { font-size: 16px; }
+  .pcta__price span { display: none; }
+  .pcta__btn { min-height: 46px; padding: 0 20px; font-size: 16px; }
+  body:has(.pcta), body.is-sticky-ready { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  body:has(.pcta) .fab-stack, body.is-sticky-ready .fab-stack { bottom: calc(64px + 14px + env(safe-area-inset-bottom)); }
+}
+

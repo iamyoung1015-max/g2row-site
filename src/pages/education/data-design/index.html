@@ -1,0 +1,397 @@
+<!--meta
+{
+  "path": "/education/data-design/",
+  "title": "업무 데이터 설계 — 엑셀과 서식을 데이터 구조로 | G2ROW 교육",
+  "desc": "총 8시간. 한 줄은 한 사건, 이름과 코드, 입력 양식, 집계 정의까지. 지금 쓰는 엑셀에서 표 하나를 다시 그려 가져갑니다. 일정과 비용은 상담 후 안내합니다.",
+  "nav": "education",
+  "bodyclass": "page-education"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><a href="/education/">교육</a><span aria-hidden="true">/</span><span>업무 데이터 설계</span>
+    </nav>
+    <h1 class="page-head__title">업무 데이터 설계</h1>
+    <p class="page-head__desc">
+      엑셀과 종이 서식을, 담당자가 바뀌어도 같은 값이 나오는 데이터 구조로 바꾸는 과정입니다.
+    </p>
+    <div class="page-head__meta">
+      <span class="chip chip--solid">총 8시간 · 4시간 × 2일</span>
+      <span class="chip">실무자·관리자</span>
+      <span class="chip">내 엑셀로 실습</span>
+      <span class="chip">일정·비용은 상담 후 안내</span>
+    </div>
+
+    <div class="sol-cta">
+      <a class="btn btn--navy" href="/contact/?course=data-design">상담 신청</a>
+      <a class="btn btn--ghost" href="/education/">교육 과정 전체 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-plate" aria-label="현장 사진">
+  <div class="wrap">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-desk.jpg" alt="회의실 책상 위의 노트와 노트북" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>데이터 설계</b><span>엑셀과 서식을 같은 값이 나오는 표로 다시 그립니다.</span></figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- ed:end -->
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>실무자·관리자</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>총 8시간 · 2일</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>일정·비용 상담</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">일정과 금액은 상담에서 정합니다.</p>
+  </div>
+</section>
+
+
+<!-- 이 과정이 끝나면 -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="split split--wide">
+      <div class="reveal">
+        <p class="label">이 과정이 끝나면</p>
+        <h2 class="h2 mt-16">표를 고치는 일이, 규칙을 정하는 일이 됩니다.</h2>
+        <p class="lede mt-16">
+          새 시스템을 사지 않아도 됩니다. 지금 쓰는 엑셀을 그대로 펴 놓고,
+          한 줄에 한 사건만 남도록 다시 그립니다. 무엇을 어떤 형식으로 남길지 정해 두면,
+          집계는 손으로 다시 만들지 않아도 됩니다.
+        </p>
+      </div>
+      <div class="reveal">
+        <ul class="checklist">
+          <li>우리 업무에 맞춘 <b>열 정의서</b> — 무엇을 어떤 형식으로 남기는지</li>
+          <li>거래처·품목·공정을 한 이름으로 부르는 <b>기준정보 코드표</b></li>
+          <li>누가 봐도 같은 값을 넣는 <b>입력 양식과 작성 규칙</b></li>
+          <li>보고서를 표에서 뽑아내는 <b>집계 정의서</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 대상 -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">대상</p>
+      <h2 class="h2">표를 만들고, 그 표로 보고하는 사람.</h2>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <h3 class="card__title">여러 사람이 같은 엑셀을 돌려 쓰는 담당자</h3>
+        <p class="card__desc">파일이 갈라지고, 합치는 데 반나절이 걸립니다. 어느 것이 최신인지도 서로 다르게 압니다.</p>
+      </article>
+      <article class="card reveal">
+        <h3 class="card__title">매달 같은 집계를 다시 만드는 관리자</h3>
+        <p class="card__desc">보고용 숫자를 매번 손으로 맞춥니다. 지난달과 이번 달 기준이 달라 비교가 되지 않습니다.</p>
+      </article>
+      <article class="card reveal">
+        <h3 class="card__title">시스템 도입 전 정리가 필요한 기획 담당</h3>
+        <p class="card__desc">ERP·그룹웨어를 바꾸기 전에 기준정보와 코드부터 정해야 합니다. 이전 작업의 절반이 여기서 갈립니다.</p>
+      </article>
+    </div>
+
+    <div class="panel mt-24 reveal">
+      <p class="panel__title">새 표를 만드는 과정이 아닙니다.</p>
+      <p class="panel__desc">지금 쓰는 표를 그대로 가져와, 고칠 곳만 고칩니다. 표를 쓰는 사람이 함께 오시면 더 좋습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 왜 필요한가 -->
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="label">왜 필요한가</p>
+        <h2 class="h2 mt-16">새는 곳은 계산이 아니라 표의 생김새입니다.</h2>
+        <p class="lede mt-16">
+          함수를 더 배워도 해결되지 않는 문제가 있습니다. 표가 사건 단위로 되어 있지 않으면,
+          나중에 무엇을 물어도 답이 나오지 않습니다.
+        </p>
+      </div>
+      <div class="reveal">
+        <ul class="checklist">
+          <li><b>한 칸에 두 사건</b> — &ldquo;A외 2건&rdquo;, &ldquo;3,000/2,500&rdquo;처럼 적어 둔 칸은 나중에 쪼갤 수 없습니다.</li>
+          <li><b>같은 대상, 다른 이름</b> — 거래처명 표기가 제각각이고 품목 코드가 없으면 합치기와 비교가 되지 않습니다.</li>
+          <li><b>수식에만 있는 계산</b> — 복사하는 순간 깨지고, 그 숫자가 왜 그런지 설명할 사람이 없습니다.</li>
+          <li><b>덮어쓰는 기록</b> — 언제 누가 무엇을 바꿨는지 남지 않아, 문제가 생겼을 때 되짚을 수 없습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 커리큘럼 -->
+<section class="section section--line">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">커리큘럼</p>
+      <h2 class="h2">다섯 모듈, 8시간.</h2>
+      <p class="lede">모듈마다 설명은 앞부분에만 두고, 나머지는 참가자 자기 표로 직접 합니다. 순서와 시간은 회사 상황에 맞춰 조정합니다.</p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>업무 데이터 설계 — 총 8시간 (4시간 × 2일). 참가자 회사의 표로 실습합니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">모듈</th>
+            <th scope="col">시간</th>
+            <th scope="col">하는 일</th>
+            <th scope="col">손에 남는 것</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1. 지금 표를 그대로 펴 놓기</th>
+            <td data-label="시간" class="num">1.5시간</td>
+            <td data-label="하는 일">쓰는 엑셀 2~3개를 가져와 열 이름, 행 수, 예외를 그대로 적습니다. 어디서 손이 멈추는지 표시합니다.</td>
+            <td data-label="손에 남는 것">내 표의 현재 상태 목록</td>
+          </tr>
+          <tr>
+            <th scope="row">2. 한 줄은 한 사건</th>
+            <td data-label="시간" class="num">2시간</td>
+            <td data-label="하는 일">쪼개야 하는 표와 그대로 둘 표를 가릅니다. 한 칸에 여러 값이 든 곳을 찾아 사건 단위로 다시 그립니다.</td>
+            <td data-label="손에 남는 것">사건 단위로 다시 그린 표 1개</td>
+          </tr>
+          <tr>
+            <th scope="row">3. 이름과 코드</th>
+            <td data-label="시간" class="num">1.5시간</td>
+            <td data-label="하는 일">거래처·품목·공정에 같은 이름을 붙이고, 분류-순번 형태의 코드 체계를 정합니다.</td>
+            <td data-label="손에 남는 것">기준정보 코드표</td>
+          </tr>
+          <tr>
+            <th scope="row">4. 표준 양식</th>
+            <td data-label="시간" class="num">1.5시간</td>
+            <td data-label="하는 일">입력용 표와 보관용 표를 나누고, 필수 항목·허용값·빈칸 규칙을 정합니다.</td>
+            <td data-label="손에 남는 것">입력 양식 1부와 작성 규칙</td>
+          </tr>
+          <tr>
+            <th scope="row">5. 집계와 리포트</th>
+            <td data-label="시간" class="num">1.5시간</td>
+            <td data-label="하는 일">손으로 만들던 보고서를 표에서 다시 뽑아 봅니다. 집계 기준을 문서로 남깁니다.</td>
+            <td data-label="손에 남는 것">집계 정의서와 리포트 1장</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small mt-16">엑셀 함수나 피벗 사용법을 가르치는 과정이 아닙니다. 도구는 이미 아신다고 보고, 표의 구조를 다룹니다.</p>
+  </div>
+</section>
+
+<!-- 산출물 -->
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="label">산출물</p>
+        <h2 class="h2 mt-16">수료할 때 가져가는 다섯 가지.</h2>
+        <p class="lede mt-16">모두 참가자 회사의 실제 업무로 만든 것입니다. 예제 파일이 아닙니다.</p>
+      </div>
+      <div class="reveal">
+        <ul class="dotlist">
+          <li><b>열 정의서</b> — 표마다 어떤 열이 있고, 어떤 형식으로 넣는지.</li>
+          <li><b>기준정보 코드표</b> — 거래처·품목·공정의 이름과 코드.</li>
+          <li><b>입력 양식과 작성 규칙</b> — 처음 맡은 사람도 같은 값을 넣도록.</li>
+          <li><b>집계 정의서</b> — 보고서 숫자가 어디서 나오는지.</li>
+          <li><b>이전 순서표</b> — 기존 엑셀을 어떤 순서로 옮길지, 3개월 계획.</li>
+        </ul>
+        <div class="note-box mt-24">
+          <b>수료 후 첫 주에 할 일</b> — 표 하나만 골라 새 양식으로 한 달치를 옮겨 보십시오. 전부 바꾸려 하면 멈춥니다.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 사전 준비 -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">사전 준비</p>
+      <h2 class="h2">가져오실 것과, 저희가 준비할 것.</h2>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">참가자</span></div>
+        <h3 class="card__title mt-12">이 세 가지만 있으면 됩니다.</h3>
+        <ul class="checklist mt-12">
+          <li>지금 쓰는 엑셀 2~3개 — 단가·개인정보는 가린 사본으로</li>
+          <li>최근에 만든 보고서 1부</li>
+          <li>표를 함께 쓰는 사람이 누구인지 한 줄로 정리</li>
+          <li>노트북 (엑셀이 열리는 환경)</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">G2ROW</span></div>
+        <h3 class="card__title mt-12">양식과 예시는 저희가 갖고 갑니다.</h3>
+        <ul class="checklist mt-12">
+          <li>열 정의서·코드표·집계 정의서 양식</li>
+          <li>제조·검사·물류 업무의 표본 데이터</li>
+          <li>사건 단위로 다시 그린 표 예시 (전후 비교)</li>
+          <li>과정 자료 PDF — 수료 후에도 같은 양식으로 쓰실 수 있게</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="small mt-16">회사 데이터는 교육장 밖으로 나가지 않습니다. 실습 파일은 과정이 끝나면 참가자 쪽으로만 남기고, 저희 쪽에는 남기지 않습니다.</p>
+  </div>
+</section>
+
+<!-- 실기·평가 -->
+<section class="section section--line">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">실기와 평가</p>
+      <h2 class="h2">사람을 가르는 시험이 아닙니다.</h2>
+      <p class="lede">혼자서도 같은 표를 다시 만들 수 있는지 확인하는 절차입니다. 기준에 못 미치는 부분은 그 자리에서 같이 고칩니다.</p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>평가 항목 — 모두 참가자 회사의 표로 확인합니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">보는 것</th>
+            <th scope="col">확인 방법</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">한 줄이 한 사건인가</th>
+            <td data-label="보는 것">한 칸에 여러 값이 남아 있지 않은지</td>
+            <td data-label="확인 방법">다시 그린 표를 함께 보고 짚기</td>
+          </tr>
+          <tr>
+            <th scope="row">이름이 하나인가</th>
+            <td data-label="보는 것">같은 대상이 두 이름으로 불리지 않는지</td>
+            <td data-label="확인 방법">코드표와 표 대조</td>
+          </tr>
+          <tr>
+            <th scope="row">다른 사람이 넣을 수 있는가</th>
+            <td data-label="보는 것">양식과 규칙만 보고 같은 값을 넣을 수 있는지</td>
+            <td data-label="확인 방법">옆 사람 표에 3줄 입력해 보기</td>
+          </tr>
+          <tr>
+            <th scope="row">집계를 설명할 수 있는가</th>
+            <td data-label="보는 것">보고서 숫자의 출처를 말로 설명할 수 있는지</td>
+            <td data-label="확인 방법">구두 확인 5분</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="wrap wrap--narrow">
+    <header class="section__head reveal">
+      <p class="label">자주 묻는 질문</p>
+      <h2 class="h2">결정 전에 확인하실 것들.</h2>
+    </header>
+
+    <div class="faq reveal">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="dd-faq-1">
+          엑셀만 알아도 들을 수 있나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="dd-faq-1">
+          <p>네. 함수나 매크로를 가르치지 않습니다. 표를 만들고 쓰는 일이 익숙하면 충분합니다.</p>
+          <p>다만 파일을 열고 저장하고 이름을 바꾸는 정도는 직접 하실 수 있어야 합니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="dd-faq-2">
+          회사 데이터를 가져가도 되나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="dd-faq-2">
+          <p>가져오시는 파일은 <b>단가·개인정보를 가린 사본</b>으로 준비해 주십시오. 구조를 보는 데는 이름과 숫자가 필요 없습니다.</p>
+          <p>실습 파일은 교육장 서버에 올리지 않고, 과정이 끝나면 참가자 쪽에만 남깁니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="dd-faq-3">
+          이미 ERP를 쓰고 있는데 필요한가요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="dd-faq-3">
+          <p>ERP가 있어도 기준정보와 코드가 어긋나 있으면 같은 문제가 생깁니다. 오히려 도입 전에 정리해 두면 이전 작업이 줄어듭니다.</p>
+          <p>이미 쓰고 계시면, 그 시스템의 항목 정의를 기준으로 표를 맞추는 방식으로 진행합니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="dd-faq-4">
+          표가 너무 많은데 어디부터 해야 하나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="dd-faq-4">
+          <p>수업에서는 2~3개만 골라 끝냅니다. 나머지는 이전 순서표로 정리해 드립니다.</p>
+          <p>고르는 기준은 간단합니다. <b>한 달에 두 번 이상 만들고, 두 사람 이상이 손대는 표</b>부터 시작합니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 다음 과정 -->
+<section class="section section--tight">
+  <div class="wrap wrap--narrow">
+    <div class="panel reveal">
+      <p class="panel__title">표를 정리한 다음</p>
+      <p class="panel__desc">
+        정리한 표를 업무 시스템으로 옮기려면 <a href="/education/erp-lims/">ERP·LIMS 실무</a>로,
+        사람 손을 줄이는 쪽은 <a href="/education/automation/">업무 자동화</a>로 이어집니다.
+        과정 전체는 <a href="/education/">교육 목록</a>에서 보실 수 있습니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="업무 데이터 설계 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">업무 데이터 설계</p>
+      <p class="pcta__price">상담 후 안내<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+
+

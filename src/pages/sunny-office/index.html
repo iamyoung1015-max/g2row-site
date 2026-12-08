@@ -1,0 +1,890 @@
+<!--meta
+{
+  "path": "/sunny-office/",
+  "title": "써니 오피스 — 회사 서버에서 도는 업무용 AI 비서 | G2ROW",
+  "desc": "회사 서버에 설치하는 업무용 AI 비서. 말로 시키면 메일·일정·ERP를 조회해 답하고, 되돌릴 수 없는 일은 승인 후 실행합니다. 4주 교육과 함께 도입합니다. 50명 기준 3,000만원(부가세 별도)."
+}
+-->
+<!--
+  ============================================================================
+  확정 전 문구 자리 (대표 확인 후 이 주석 안의 표시를 찾아 한 곳씩 고친다)
+  ----------------------------------------------------------------------------
+  CONFIRM:COHORT     1기 개강일 — 지금은 날짜 없이 "1기 모집 중"만 표기 (H-09)
+  CONFIRM:CREDIT     교육비 30% 크레딧 — 문구 자체를 넣지 않았다. H-09 카드 아래 주석 참조
+  CONFIRM:SLA        유지보수 우선 22% · 전담 28% — 페이지에는 기본 18%만 표기 (H-08)
+  CONFIRM:BROCHURE   써니 오피스 도입 안내서 PDF — 아직 없다. 지금은 기존
+                     "AX 교육·솔루션 안내서" 모달로 연결한다 (H-14)
+  CONFIRM:VIDEO      화면 시연 영상 — 없음. 캡처 4장으로 대신한다 (H-06)
+  고치지 말 것: 금액·조건은 work/sunny-office/SUNNY-OFFICE-교육-SW-하드웨어-분리와-가격.md
+  부록 A와 같아야 한다.
+  ============================================================================
+-->
+
+<!-- ===================== H-01 히어로 ===================== -->
+<section class="sunny-hero" id="top">
+  <div class="wrap">
+    <div class="sunny-hero__grid">
+      <div>
+        <p class="hero__eyebrow"><i aria-hidden="true"></i>써니 오피스 · 구축형 업무 AI 비서</p>
+        <h1 class="hero__title sunny-hero__title">회사 서버에서 도는 AI 비서.<br><em>말로 시키면 조회하고,<br>승인하면 실행합니다.</em></h1>
+        <p class="hero__sub sunny-hero__sub">
+          메일·일정·ERP를 조회해 답하고, 메일 발송이나 삭제처럼 되돌릴 수 없는 일은
+          사람이 승인해야 실행합니다. 데이터는 회사 밖으로 나가지 않습니다.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="/contact/?item=sunny-office">도입 상담 신청</a>
+          <button class="btn btn--onDark" type="button" data-brochure-open>안내서 받기 (PDF)</button>
+        </div>
+
+        <ul class="sunny-facts">
+          <li class="sunny-fact"><b>구축 4~7일</b></li>
+          <li class="sunny-fact"><b>50명 기준 3,000만원</b></li>
+          <li class="sunny-fact"><b>연 유지보수 18%</b></li>
+        </ul>
+
+        <p class="sunny-hero__note">설치형(온프레미스)이 기본입니다. 10명 이하이거나 구축 예산이 없으시면 월 구독으로 시작할 수 있습니다.</p>
+      </div>
+
+      <figure class="sunny-hero__shot">
+        <div class="sunny-phone">
+          <div class="sunny-phone__screen">
+            <picture>
+              <source srcset="/assets/img/sunny/SCR-101.webp" type="image/webp">
+              <img src="/assets/img/sunny/SCR-101.png" alt="스마트폰 앱의 비서 대화 화면 — 오늘 일정과 마감 임박 항목, 미니앱 보드를 카드로 보여 주는 모습" width="780" height="1688" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <figcaption>제품 화면 (시안 화면) — 실제 조직명과 수치는 예시입니다.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-spread" aria-label="현장 사진">
+  <div class="wrap">
+    <div class="ed-spread__grid">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-meeting.jpg" alt="회의실에서 문서와 노트북을 두고 이야기하는 팀" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>도입 현장</b><span>업무를 정리한 뒤 비서에게 맡길 일을 고릅니다.</span></figcaption>
+      </figure>
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-desk.jpg" alt="회의실 책상 위의 노트와 노트북" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>4주 실무</b><span>교육과 도입을 같은 4주 안에 맞춥니다.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ed:end -->
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>업무 AI 비서를 세우려는 기업</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>4주 교육 + 설치</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>1인 300만 원부터</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">50명 기준 도입 3,000만 원(부가세 별도). 교육만 받으실 수도 있습니다.</p>
+  </div>
+</section>
+
+
+<!-- ===================== H-02 지금의 문제 ===================== -->
+<section class="section" id="problem">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">지금</p>
+      <h2 class="h2">챗봇은 늘었는데, 업무는 그대로입니다.</h2>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.2c0 3.7-3.5 6.7-7.8 6.7-1 0-2-.15-2.9-.42L5 20l1.2-3.1C4.8 15.7 4.3 14 4.3 12.2c0-3.7 3.5-6.7 7.9-6.7s7.8 3 7.8 6.7Z"/><path d="M8.8 12.2h.01M12 12.2h.01M15.2 12.2h.01"/></svg>
+        </span>
+        <h3 class="card__title">물어보는 데서 끝납니다</h3>
+        <p class="card__desc">사내 문서를 읽고 답은 해 줍니다. 일정을 잡고, 메일을 보내고, 품의를 올리는 일은 여전히 사람이 합니다.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9.5a3.5 3.5 0 0 0 .6-6.95A5 5 0 0 0 7.7 9.1 4.5 4.5 0 0 0 7 18Z"/><path d="m4 4 16 16"/></svg>
+        </span>
+        <h3 class="card__title">자료를 밖으로 보낼 수 없습니다</h3>
+        <p class="card__desc">검사 성적서, 거래처 단가, 설비 이력. 외부 클라우드에 붙이자는 말이 회의에서 나오면 거기서 멈춥니다.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h16"/><path d="M4 12h16"/><path d="M4 17.5h9"/><circle cx="18" cy="17.5" r="2"/></svg>
+        </span>
+        <h3 class="card__title">누가 무엇을 시켰는지 남지 않습니다</h3>
+        <p class="card__desc">개인 계정으로 쓴 기록은 회사에 남지 않습니다. 잘못 실행됐을 때 되짚을 방법도 없습니다.</p>
+      </article>
+    </div>
+
+    <div class="panel mt-24 reveal">
+      <p class="panel__title">세 가지 모두 모델의 문제가 아니라 실행 환경의 문제입니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-03 무엇인가 ===================== -->
+<section class="section section--tint" id="what">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label">써니 오피스</p>
+      <h2 class="h2 mt-16">한 회사가 통째로 쓰는 비서 한 명.</h2>
+    </div>
+
+    <div class="sunny-what mt-24">
+      <ol class="sunny-def reveal">
+          <li>
+            <b>회사 단위로 따로 설치합니다</b>
+            <p>전용 클라우드, 사내 서버, 하이브리드, 외부 통신이 없는 에어갭 중에서 고릅니다. 고객 데이터는 그 회사 안에만 있습니다.</p>
+          </li>
+          <li>
+            <b>말로 시키면 일이 끝납니다</b>
+            <p>답변만 주지 않습니다. 일정 등록, 메일 초안, 보고서 작성, 자료 조회, 전화 응대까지 실행합니다.</p>
+          </li>
+          <li>
+            <b>되돌릴 수 없는 일은 승인을 받습니다</b>
+            <p>메일 발송·삭제·결재 상신은 승인 카드를 확인한 뒤 실행하고, 누가 시키고 누가 승인했는지 기록으로 남깁니다.</p>
+          </li>
+          <li>
+            <b>현장 표를 그 자리에서 만듭니다</b>
+            <p>출하 검사 일보 같은 표를 10분 안에 만들어 부서에 배포합니다. 링크로 공유하고 권한별로 나눠 봅니다.</p>
+          </li>
+          <li>
+            <b>직원에게 주는 업무용 단말까지 묶습니다</b>
+            <p>개인 폰과 분리된 단말에 업무 앱과 관리(MDM)를 얹어 월 단위로 임대합니다.</p>
+          </li>
+        </ol>
+
+      <figure class="sunny-shot reveal">
+        <picture>
+          <source srcset="/assets/img/sunny/SCR-202.webp" type="image/webp">
+          <img src="/assets/img/sunny/SCR-202.png" alt="관리 콘솔 대시보드 — 활성 사용자, 대화 수, 통화, 미니앱 실행 수와 최근 감사 이벤트를 한 화면에 보여 주는 시안" width="1600" height="1125" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>관리 콘솔에서 조직·권한·사용량을 한 화면에서 봅니다. (시안 화면)</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-04 어떻게 일하는가 ===================== -->
+<section class="section" id="how">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">동작</p>
+      <h2 class="h2">명령 한 줄이 처리되는 다섯 단계.</h2>
+      <p class="lede">AI가 회사 시스템을 직접 건드리는 구조이기 때문에, 어디까지 혼자 하고 어디서 사람을 부르는지를 정해 두었습니다.</p>
+    </header>
+
+    <ol class="steps sunny-steps--5">
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">1</span>
+        <h3 class="step__title">요청</h3>
+        <p class="step__desc">앱·웹·전화로 말합니다. 예: &lsquo;이번 주 납기 임박 건 알려줘.&rsquo;</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">2</span>
+        <h3 class="step__title">조회</h3>
+        <p class="step__desc">권한이 있는 범위에서만 찾습니다. ERP·공유 폴더·문서를 가져오지 않고 그 자리에서 읽습니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">3</span>
+        <h3 class="step__title">정리</h3>
+        <p class="step__desc">무엇을 할지 순서로 만들고, 되돌릴 수 없는 단계가 있으면 멈춥니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">4</span>
+        <h3 class="step__title">승인</h3>
+        <p class="step__desc">받는 사람·제목·첨부·금액을 카드로 보여 주고 확인을 받습니다. 승인 토큰은 5분이면 만료됩니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">5</span>
+        <h3 class="step__title">실행·기록</h3>
+        <p class="step__desc">실행하고 결과를 남깁니다. 감사 로그는 수정·삭제가 되지 않습니다.</p>
+      </li>
+    </ol>
+
+    <div class="table-scroll mt-32 reveal">
+      <table class="table">
+        <caption>무엇을 바로 하고, 무엇을 승인받는지 — 모든 실행은 감사 로그에 남습니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">예</th>
+            <th scope="col">처리</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">조회</th>
+            <td data-label="예">일정·재고·성적서·문서 조회</td>
+            <td data-label="처리">바로 실행, 기록만 남김</td>
+          </tr>
+          <tr>
+            <th scope="row">실행 (되돌릴 수 있음)</th>
+            <td data-label="예">일정 등록, 메일·보고서 초안, 미니앱 생성</td>
+            <td data-label="처리">실행 후 취소 가능, 기록</td>
+          </tr>
+          <tr>
+            <th scope="row">승인 필요 (되돌릴 수 없음)</th>
+            <td data-label="예">메일 발송, 전화 발신, 삭제, 결재 상신, 권한 변경</td>
+            <td data-label="처리">사람이 승인해야 실행, 사유까지 기록</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small mt-16">AI가 스스로 판단해 외부로 보내는 일은 없습니다. 발신은 언제나 사람이 합니다.</p>
+  </div>
+</section>
+
+<!-- ===================== H-05 기능 7묶음 ===================== -->
+<section class="section section--line" id="features">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">구성</p>
+      <h2 class="h2">기능 목록이 아니라, 끝나는 일로 적었습니다.</h2>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.2c0 3.7-3.5 6.7-7.8 6.7-1 0-2-.15-2.9-.42L5 20l1.2-3.1C4.8 15.7 4.3 14 4.3 12.2c0-3.7 3.5-6.7 7.9-6.7s7.8 3 7.8 6.7Z"/><path d="M8.8 12.2h.01M12 12.2h.01M15.2 12.2h.01"/></svg>
+        </span>
+        <h3 class="card__title">대화형 비서</h3>
+        <p class="card__desc">말로 시키면 조회·초안·실행까지. 앱·웹·전화 세 채널에서 같은 비서를 씁니다.</p>
+        <div class="card__tags"><span class="tag">조회·초안·실행</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><circle cx="17" cy="9.5" r="2.2"/><path d="M15.4 14.2c2.9-.4 5.1 1.4 5.1 4.3"/></svg>
+        </span>
+        <h3 class="card__title">팀 협업방</h3>
+        <p class="card__desc">사람 여럿과 부서별 AI(영업·ERP·품질), 팀장 AI가 한 방에서 정리합니다. 승인 카드도 방에서 처리합니다.</p>
+        <div class="card__tags"><span class="tag">부서 AI·승인</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><path d="M13.5 17h7M17 13.5v7"/></svg>
+        </span>
+        <h3 class="card__title">미니앱 스튜디오</h3>
+        <p class="card__desc">출하 검사 일보, 지원사업 마감 보드 같은 표를 10분 안에 만들어 링크로 배포합니다.</p>
+        <div class="card__tags"><span class="tag">표·배포·권한</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h5.5a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.6H5V4.5Z"/><path d="M19 4.5h-4.5a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.6H19V4.5Z"/><path d="M7.5 8h2.5M7.5 11h2.5"/></svg>
+        </span>
+        <h3 class="card__title">지식 허브</h3>
+        <p class="card__desc">사내 매뉴얼·성적서·계약서를 옮기지 않고 색인합니다. 권한이 있는 사람에게만 같은 답을 줍니다.</p>
+        <div class="card__tags"><span class="tag">색인·권한 상속</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 14.5 7 17a3.2 3.2 0 0 1-4.5-4.5l3-3A3.2 3.2 0 0 1 10 9.3"/><path d="M14.5 9.5 17 7a3.2 3.2 0 0 1 4.5 4.5l-3 3a3.2 3.2 0 0 1-4.5.2"/><path d="m9.8 14.2 4.4-4.4"/></svg>
+        </span>
+        <h3 class="card__title">커넥트</h3>
+        <p class="card__desc">Gmail·캘린더·Slack·Notion·Microsoft 365, 사내 ERP, 공유 폴더와 NAS를 연결합니다.</p>
+        <div class="card__tags"><span class="tag">연동 8종</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.8"/><circle cx="15" cy="12" r="1.8"/><circle cx="8" cy="17" r="1.8"/></svg>
+        </span>
+        <h3 class="card__title">콘솔</h3>
+        <p class="card__desc">조직·역할·권한, 부서별 월 한도, 모델 선택, 비서 말투와 금지 행동을 설정합니다.</p>
+        <div class="card__tags"><span class="tag">권한·한도·감사</span></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.2"/><path d="M10.5 5.6h3"/><path d="M11 18.4h2"/></svg>
+        </span>
+        <h3 class="card__title">단말·전화</h3>
+        <p class="card__desc">업무용 단말 임대에 관리(MDM)를 포함합니다. 전화 응대와 발신 대행은 기능에 들어 있고, 회선은 통신사와 직접 계약합니다.</p>
+        <div class="card__tags"><span class="tag">임대·MDM·전화</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-06 화면 ===================== -->
+<section class="section section--tint" id="screens">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">화면</p>
+      <h2 class="h2">직원이 쓰는 화면과 관리자가 보는 화면.</h2>
+      <p class="lede">아래는 제작 시안입니다. 실제 도입 시 조직명·항목·권한에 맞춰 설정합니다.</p>
+    </header>
+
+    <div class="sunny-gallery">
+      <figure class="sunny-shot reveal">
+        <picture>
+          <source srcset="/assets/img/sunny/SCR-101.webp" type="image/webp">
+          <img src="/assets/img/sunny/SCR-101.png" alt="비서 대화 화면 — 일정 카드와 미니앱 보드, 문서 요약 카드가 대화 안에 이어지는 모습" width="780" height="1688" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>비서 대화</b>답변 카드에서 일정·문서·미니앱으로 바로 넘어갑니다. (시안 화면)</figcaption>
+      </figure>
+
+      <figure class="sunny-shot reveal">
+        <picture>
+          <source srcset="/assets/img/sunny/SCR-206.webp" type="image/webp">
+          <img src="/assets/img/sunny/SCR-206.png" alt="미니앱 스튜디오 화면 — 배포된 표 목록과 배포 권한, 새 미니앱 요청 입력란" width="1600" height="1125" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>미니앱 스튜디오</b>표를 만들고 배포 권한을 정합니다. (시안 화면)</figcaption>
+      </figure>
+
+      <figure class="sunny-shot reveal">
+        <picture>
+          <source srcset="/assets/img/sunny/SCR-204.webp" type="image/webp">
+          <img src="/assets/img/sunny/SCR-204.png" alt="역할·권한 화면 — 역할별로 조회·실행 권한을 체크 표로 정하는 모습" width="1600" height="1125" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>역할·권한</b>역할별로 무엇을 조회하고 무엇을 실행할 수 있는지 한 표에 정합니다. (시안 화면)</figcaption>
+      </figure>
+
+      <figure class="sunny-shot reveal">
+        <picture>
+          <source srcset="/assets/img/sunny/SCR-208.webp" type="image/webp">
+          <img src="/assets/img/sunny/SCR-208.png" alt="감사 로그 화면 — 사용자·부서·유형·내용·결과가 시간순으로 남는 표" width="1600" height="1125" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>감사 로그</b>누가 언제 무엇을 시켰고 결과가 어땠는지 남습니다. CSV로 내보냅니다. (시안 화면)</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-07 설치·보안 ===================== -->
+<section class="section" id="security">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">설치와 보안</p>
+      <h2 class="h2">데이터를 내보내지 않는 것이 기본값입니다.</h2>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">기본</span></div>
+        <h3 class="card__title mt-12">사내 서버 (온프레미스)</h3>
+        <p class="card__desc">고객이 마련한 서버나 당사가 판매한 PC에 설치합니다. 설치 4~7일. 데이터는 사무실 밖으로 나가지 않습니다.</p>
+      </article>
+
+      <article class="card reveal">
+        <h3 class="card__title">하이브리드</h3>
+        <p class="card__desc">ERP·그룹웨어는 그대로 두고 사내 게이트웨이만 얹습니다. 외부 AI를 쓰되 문서 원문은 나가지 않게 구성합니다.</p>
+      </article>
+
+      <article class="card reveal">
+        <h3 class="card__title">에어갭</h3>
+        <p class="card__desc">외부 통신을 0으로 두고 로컬 모델로 돌립니다. 망분리 대상 기관용이며 GPU 서버가 필요해 별도 견적입니다.</p>
+      </article>
+    </div>
+
+    <div class="split mt-40">
+      <div class="reveal">
+        <p class="label">보안</p>
+        <h3 class="h3 mt-12">심의에서 확인하는 다섯 가지.</h3>
+        <ul class="checklist mt-16">
+          <li><b>행 단위 권한</b> — 같은 표에서도 부서·본인 건만 보입니다.</li>
+          <li><b>감사 로그</b> — 실행 기록은 수정·삭제되지 않고, 해시 체인으로 변조를 검증합니다.</li>
+          <li><b>백업</b> — 1차 6시간 증분, 2차는 90일 보관(변경 불가). 월 1회 복구 리허설.</li>
+          <li><b>권한 최소화</b> — 새 계정은 조회 권한으로 시작하고, 필요한 것만 엽니다.</li>
+          <li><b>발신은 사람이</b> — AI는 요청만 만들고, 승인은 사람이 합니다.</li>
+        </ul>
+        <p class="small mt-16">보안 심의용 자료(구성도·권한표·백업 정책)는 상담 시 문서로 드립니다.</p>
+      </div>
+
+      <div class="reveal">
+        <figure class="sunny-diagram">
+          <svg viewBox="0 0 660 300" role="img" aria-labelledby="sunny-diagram-title">
+            <title id="sunny-diagram-title">사내 시스템과 써니 오피스는 사무실 안에 있고, 하이브리드 구성에서만 외부 AI를 쓰되 문서 원문은 보내지 않는다는 구성도</title>
+            <rect x="1" y="38" width="438" height="222" rx="14" fill="none" stroke="#d5e2f7" stroke-width="1.5" stroke-dasharray="6 5"/>
+            <text x="220" y="280" text-anchor="middle" font-size="13.5" fill="#5d6c80">회사 안 — 데이터가 남는 곳</text>
+
+            <rect x="20" y="86" width="152" height="108" rx="10" fill="#ffffff" stroke="#c7d5e8"/>
+            <text x="96" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#12294a">사내 시스템</text>
+            <text x="96" y="143" text-anchor="middle" font-size="13.5" fill="#46586f">ERP · 그룹웨어</text>
+            <text x="96" y="164" text-anchor="middle" font-size="13.5" fill="#46586f">파일서버 · NAS</text>
+
+            <rect x="236" y="62" width="176" height="156" rx="10" fill="#12294a"/>
+            <text x="324" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">써니 오피스</text>
+            <text x="324" y="143" text-anchor="middle" font-size="13.5" fill="#cfdcee">권한 범위 조회</text>
+            <text x="324" y="164" text-anchor="middle" font-size="13.5" fill="#cfdcee">승인 · 실행 · 기록</text>
+            <text x="324" y="189" text-anchor="middle" font-size="12.5" fill="#9db2cc">사내 서버 설치 (기본)</text>
+
+            <rect x="470" y="86" width="170" height="108" rx="10" fill="#f7f9fd" stroke="#c7d5e8" stroke-dasharray="5 4"/>
+            <text x="555" y="118" text-anchor="middle" font-size="14.5" font-weight="700" fill="#46586f">외부 AI</text>
+            <text x="555" y="143" text-anchor="middle" font-size="12.5" fill="#5d6c80">하이브리드에서만</text>
+            <text x="555" y="164" text-anchor="middle" font-size="12.5" fill="#5d6c80">원문은 보내지 않음</text>
+
+            <path d="M174 140h56" stroke="#8a99ac" stroke-width="1.6"/>
+            <path d="m224 135.5 7 4.5-7 4.5z" fill="#8a99ac"/>
+            <path d="M416 140h50" stroke="#8a99ac" stroke-width="1.6" stroke-dasharray="4 4"/>
+            <path d="m460 135.5 7 4.5-7 4.5z" fill="#8a99ac"/>
+            <text x="441" y="128" text-anchor="middle" font-size="12" fill="#5d6c80">원문 미전송</text>
+          </svg>
+          <figcaption>구성도 — 기본값은 사내 서버 설치입니다. 하이브리드는 문서 원문을 외부로 보내지 않는 선에서 외부 모델을 씁니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-08 3층 구조와 가격 ===================== -->
+<section class="section section--tint" id="price">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">구성과 금액</p>
+      <h2 class="h2">교육, 소프트웨어, 장비 — 세 부분으로 나뉩니다.</h2>
+      <p class="lede">한 덩어리로 견적하지 않습니다. 회계 처리도, 해지 조건도, 쓸 수 있는 예산 항목도 서로 다르기 때문입니다.</p>
+    </header>
+
+    <ul class="checklist reveal">
+      <li>교육은 사람에게 남고, 설치는 회사 시스템에 남습니다.</li>
+      <li>장비가 필요한 경우에만 장비 값을 받습니다.</li>
+          </ul>
+
+    <div class="table-scroll mt-24 reveal sunny-table">
+      <table class="table">
+        <caption>3층 구성과 금액 — 표시된 모든 금액은 별도입니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">무엇을 받나</th>
+            <th scope="col">대상</th>
+            <th scope="col">가격</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="rowgroup" rowspan="3">① 교육</th>
+            <td data-label="무엇을 받나">1일 입문 과정</td>
+            <td data-label="대상">담당자</td>
+            <td data-label="가격">인당 80만원 (최소 8명)</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">4주 실무 과정 — 주 1회 4시간, 서버 1대 세팅, 3개월 운영 지원</td>
+            <td data-label="대상">담당자 8~10명</td>
+            <td data-label="가격">1인 300만원 / 같은 회사 추가 1인 100만원</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">8~12주 전사 확산 + 관리자 과정</td>
+            <td data-label="대상">전 부서</td>
+            <td data-label="가격">별도 견적</td>
+          </tr>
+
+          <tr>
+            <th scope="rowgroup" rowspan="4">② 소프트웨어</th>
+            <td data-label="무엇을 받나">써니 오피스 구축 — 설치 4~7일, 초기 설정, 관리자 매뉴얼</td>
+            <td data-label="대상">50명 규모</td>
+            <td data-label="가격">3,000만원</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">써니 오피스 구축 — 설치 4~7일, 초기 설정, 관리자 매뉴얼</td>
+            <td data-label="대상">200명 규모</td>
+            <td data-label="가격">6,000만원</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">연 유지보수 — 반기 업데이트, 장애 대응, 원격 지원</td>
+            <td data-label="대상">50명 규모</td>
+            <td data-label="가격">연 540만원 (구축비의 18%)</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">연 유지보수 — 반기 업데이트, 장애 대응, 원격 지원</td>
+            <td data-label="대상">200명 규모</td>
+            <td data-label="가격">연 1,080만원 (18%)</td>
+          </tr>
+
+          <tr>
+            <th scope="rowgroup" rowspan="3">③ 장비</th>
+            <td data-label="무엇을 받나">서버·NAS·미니PC (구매, 회사 자산)</td>
+            <td data-label="대상">필요 시</td>
+            <td data-label="가격">814,270원부터</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">업무 단말 (임대, 24개월 약정, 관리 포함)</td>
+            <td data-label="대상">필요 인원</td>
+            <td data-label="가격">월 79,000원/인</td>
+          </tr>
+          <tr>
+            <td data-label="무엇을 받나">업무 단말 + 회선 (임대, 24개월)</td>
+            <td data-label="대상">필요 인원</td>
+            <td data-label="가격">월 89,000원/인</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="dotlist mt-16">
+      <li>50명 이하도 구축비는 같습니다(최소 단위). 규모가 작으면 월 구독이나 3년 할부로 안내합니다.</li>
+      <li>NAS·에어갭·커넥터 맞춤 구축은 사양과 범위를 확인한 뒤 별도 견적입니다.</li>
+      <li>정부지원사업(스마트공장·혁신바우처·AI바우처)은 구축비에 신청할 수 있습니다. 교육비는 별도 예산으로 처리하셔야 정산이 깔끔합니다.</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- ===================== H-09 교육 ===================== -->
+<section class="section" id="education">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">교육</p>
+      <h2 class="h2">도구를 사는 것과 쓰는 것은 다릅니다.</h2>
+      <p class="lede">설치만 하고 끝내면 3개월 뒤에 아무도 쓰지 않습니다. 저희가 가장 자주 본 실패입니다. 그래서 교육을 먼저 둡니다.</p>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">입문</span><span class="tag">1일 · 6시간</span></div>
+        <h3 class="card__title mt-12">입문 · 1일</h3>
+        <p class="shop__price">인당 80만원<small>최소 8명</small></p>
+        <p class="card__desc">6시간. 내 업무 1건을 AI로 처리해 보고 가져갑니다.</p>
+        <p class="card__meta">산출물 — 업무 1건 시연</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">실무</span><span class="tag">4주 · 16시간</span></div>
+        <h3 class="card__title mt-12">실무 · 4주</h3>
+        <p class="shop__price">1인 300만원<small>같은 회사 추가 1인 100만원 (최소 8명)</small></p>
+        <p class="card__desc">주 1회 4시간, 총 16시간. 서버 1대 세팅과 3개월 운영 지원 포함.</p>
+        <p class="card__meta">산출물 — 접속되는 업무 시스템 1개</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">전사 확산</span><span class="tag">8~12주</span></div>
+        <h3 class="card__title mt-12">전사 확산 · 8~12주</h3>
+        <p class="shop__price">별도 견적<small>인원·범위에 따라</small></p>
+        <p class="card__desc">부서별 실습과 관리자 과정. 구축형 계약이 전제입니다.</p>
+        <p class="card__meta">산출물 — 부서별 미니앱, 사내 운영 규정</p>
+      </article>
+    </div>
+
+    <!-- CONFIRM:CREDIT — 대표 확인 전에는 크레딧 문구를 넣지 않는다. 확정되면 이 자리에 한 줄로 넣는다.
+         (예: "교육 후 6개월 안에 구축 계약 시 교육비 30% 크레딧" — 숫자는 대표 확정 후에만) -->
+
+    <p class="small mt-24">교육 장소는 고객사에서 제공해 주시고, 방문 출장비는 별도입니다. 결석한 회차는 녹화본으로 대체합니다. <!-- CONFIRM:COHORT — 1기 개강일이 정해지면 이 문장 뒤에 날짜를 붙인다. --></p>
+
+    <div class="mt-24 reveal">
+      <p class="note-box"><b>1기 모집 중입니다.</b> 개강일과 편성은 상담에서 함께 확정합니다. 교육만 받으실 수도 있습니다.</p>
+    </div>
+
+    <div class="form__actions mt-24 reveal">
+      <a class="btn btn--ghost" href="/education/">AX 교육 과정 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-10 도입 절차 ===================== -->
+<section class="section section--line" id="process">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">진행</p>
+      <h2 class="h2">상담에서 시작해, 연 유지보수까지.</h2>
+    </header>
+
+    <ol class="steps sunny-steps--3">
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">1</span>
+        <h3 class="step__title">30분 상담</h3>
+        <p class="step__desc">지금 쓰는 업무와 불편한 점을 듣습니다. 자료가 없어도 됩니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">2</span>
+        <h3 class="step__title">업무 진단</h3>
+        <p class="step__desc">무엇부터 시스템으로 옮길지 우선순위를 정합니다. (필요한 경우)</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">3</span>
+        <h3 class="step__title">견적·계약</h3>
+        <p class="step__desc">교육·SW·장비를 나눠 견적합니다. 세금계산서로 진행합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">4</span>
+        <h3 class="step__title">설치</h3>
+        <p class="step__desc">4~7일. 계정·조직·권한·커넥터를 설정하고 관리자 매뉴얼을 인계합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">5</span>
+        <h3 class="step__title">교육</h3>
+        <p class="step__desc">담당자가 직접 쓰면서 자기 업무 하나를 완성합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">6</span>
+        <h3 class="step__title">운영</h3>
+        <p class="step__desc">첫 3개월은 점검과 원격 지원. 이후 연 유지보수(구축비의 18%)로 이어집니다.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== H-11 레퍼런스 ===================== -->
+<section class="section section--tint" id="cases">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">적용</p>
+      <h2 class="h2">우리 회사에서 먼저 썼고, 고객사 서버에 올려 봤습니다.</h2>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">자사 운영</span></div>
+        <h3 class="card__title mt-12">팩앤롤</h3>
+        <p class="card__desc">사내 AI 비서와 기록 허브를 매일 업무에 씁니다. 써니 오피스는 그 운영에서 확인된 기능만 골라 상품으로 정리한 것입니다.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">시험검사 기관</span><span class="tag">50명 규모</span><span class="tag">2026</span></div>
+        <h3 class="card__title mt-12">국내 시험검사 기관</h3>
+        <p class="card__desc">의뢰 접수부터 성적서 발급까지 16개 화면, 68개 API를 사내 서버에 구축했습니다. 식약처 림스(LIMS) 전송을 염두에 둔 구조이고, 이 구축 경험이 써니 오피스의 커넥트·권한 설계에 들어갔습니다.</p>
+      </article>
+    </div>
+
+    <div class="case__stats sunny-stats--4 mt-24 reveal">
+      <div class="case__stat"><b>16</b><span>업무 화면</span></div>
+      <div class="case__stat"><b>68</b><span>API</span></div>
+      <div class="case__stat"><b>사내 서버</b><span>설치</span></div>
+      <div class="case__stat"><b>3개월</b><span>운영 지원</span></div>
+    </div>
+
+    <div class="panel mt-32 reveal">
+      <p class="panel__title">지금 첫 도입사를 받고 있습니다.</p>
+      <p class="panel__desc">고객사 동의 전까지 기관명은 비공개로 표기합니다. 써니 오피스 자체의 도입 고객은 아직 없으며, 첫 사례가 나오면 이 자리에 넣습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-12 장비·단말 ===================== -->
+<section class="section" id="hardware">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">장비</p>
+      <h2 class="h2">필요한 만큼만.</h2>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card reveal">
+        <h3 class="card__title">구매 (회사 자산)</h3>
+        <p class="card__desc">서버·NAS·미니PC. 보급형 814,270원부터(2026-11-27 실측, 사양·시세에 따라 변동). NAS는 사양 확정 후 별도 견적.</p>
+      </article>
+
+      <article class="card reveal">
+        <h3 class="card__title">임대</h3>
+        <p class="card__desc">업무 단말 월 79,000원/인, 24개월 약정, 관리(MDM) 포함. 회선은 포함되지 않습니다(단말+회선 89,000원).</p>
+      </article>
+    </div>
+
+    <div class="sunny-pending mt-16 reveal">
+      <b>추천 장비</b>
+      <p>써니 오피스용 서버 3단 구성(음성 전용·업무 비서급 32B·대규모 70B)과 50명 규모 권장안은 <a href="/gear/server/">장비 · 서버</a>에, 지금 쓰는 장비에 설치만 하는 셋업은 <a href="/server-setup/">서버셋팅</a>에 정리해 두었습니다.</p>
+    </div>
+
+    <p class="small mt-16">구축형 계약에서 79,000원은 단말·MDM 임대료입니다. 소프트웨어 값은 라이선스 계약에 따로 있습니다.</p>
+
+  </div>
+</section>
+
+<!-- ===================== H-13 FAQ ===================== -->
+<section class="section section--line" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="section__head reveal">
+      <p class="label">질문</p>
+      <h2 class="h2">자주 받는 질문.</h2>
+    </header>
+
+    <div class="faq reveal">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="true" aria-controls="sunny-faq-1">
+          교육만 받을 수 있나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a is-open" id="sunny-faq-1">
+          <p>네. 1일 입문은 인당 80만원, 4주 실무는 1인 300만원부터입니다. 둘 다 최소 8명입니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-2">
+          설치 없이 구독으로는 안 되나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-2">
+          <p>10명 이하이거나 구축 예산이 없으시면 월 구독(인당 25,000원부터)으로 시작할 수 있습니다. 3년 쓰면 구축형과 비슷해지고, 5년이면 구축형이 쌉니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-3">
+          지원사업을 쓸 수 있나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-3">
+          <p>구축비는 스마트공장·혁신바우처·AI바우처로 신청하실 수 있습니다. 교육비는 별도 예산으로 처리하셔야 정산이 깔끔합니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-4">
+          데이터가 밖으로 나가나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-4">
+          <p>기본이 사내 서버 설치입니다. 외부 통신을 0으로 두는 에어갭 구성도 있습니다. 문서 원문은 외부로 보내지 않습니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-5">
+          AI가 잘못 실행하면 어떻게 되나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-5">
+          <p>메일 발송·삭제·결재처럼 되돌릴 수 없는 일은 승인 없이 실행되지 않습니다. 실행 전 미리보기와 10초 취소 창이 있고, 모든 실행은 감사 로그에 남습니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-6">
+          우리가 쓰는 ERP와 붙나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-6">
+          <p>붙습니다. ERP·그룹웨어는 그대로 두고 필요한 조회·입력만 연결합니다. 맞춤 커넥터는 200만원부터 별도 견적입니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-7">
+          설치에 뭐가 필요한가요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-7">
+          <p>서버 1대(사무실 PC로 충분한 경우가 많습니다)와 사내 네트워크, 관리자 계정입니다. 서버가 없으면 보급형 814,270원부터 구매하실 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="sunny-faq-8">
+          직원이 안 쓰면 어떻게 하나요?
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="sunny-faq-8">
+          <p>그래서 교육을 먼저 둡니다. 4주 동안 담당자가 자기 업무로 직접 만들고, 첫 3개월은 저희가 점검합니다. 사용률은 콘솔에서 부서별로 보입니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== H-14 자료·상담 ===================== -->
+<section class="section section--tight" id="brochure-cta">
+  <div class="wrap">
+    <div class="brochure-band reveal">
+      <div>
+        <p class="label label--sky">자료</p>
+        <h2 class="brochure-band__title mt-16">안내서를 먼저 받아 보세요.</h2>
+        <p class="brochure-band__desc">
+          구성·금액·교육 과정·진행 절차를 한 권으로 정리한 <b>AX 교육·솔루션 안내서</b>를 내려받으실 수 있습니다.
+          교육 16과정, 업종별 솔루션 6종과 기능 모듈 10종, 장비 7종, 서비스 3종을 담았습니다. 써니 오피스만 따로 정리한 도입 안내서는 준비 중입니다.
+        </p>
+        <ul class="brochure-band__list">
+          <li>지금 받으실 수 있는 자료 — 교육 16과정·업종별 솔루션 6·장비 7종·서비스 3종, 금액과 진행 절차</li>
+          <li>준비 중 — 써니 오피스 도입 안내서(3층 구성·교육 3과정·설치·보안·FAQ)</li>
+        </ul>
+      </div>
+
+      <div class="brochure-band__card">
+        <!-- CONFIRM:BROCHURE — 써니 오피스 도입 안내서 PDF가 나오면 아래 이름·안내문을 바꾸고
+             assets/docs/ 에 파일을 넣은 뒤 config.js 의 BROCHURE_URL 을 이 페이지용으로 분리한다. -->
+        <p class="brochure-band__card-title">AX 교육·솔루션 안내서</p>
+        <p class="brochure-band__card-meta">PDF · A4 8쪽 · 금액 표기<br>써니 오피스 도입 안내서는 준비 중입니다.</p>
+        <button class="btn btn--light btn--block" type="button" data-brochure-open>안내서 받기</button>
+        <p class="brochure-band__hint">성함과 연락처만 남기시면 바로 내려받으실 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 구조화 데이터 (화면 FAQ 8문항과 같은 내용) ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "써니 오피스",
+      "serviceType": "업무용 AI 비서 구축·교육",
+      "provider": {
+        "@type": "Organization",
+        "name": "팩앤롤",
+        "telephone": "+82-1855-0313",
+        "address": "부산광역시 남구 수영로 60 지산빌딩 3층"
+      },
+      "areaServed": "KR",
+      "offers": {
+        "@type": "Offer",
+        "price": "30000000",
+        "priceCurrency": "KRW",
+        "description": "50명 규모 구축형 라이선스. 연 유지보수 18% 별도."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "교육만 받을 수 있나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "네. 1일 입문은 인당 80만원, 4주 실무는 1인 300만원부터입니다. 둘 다 최소 8명입니다."}},
+        {"@type": "Question", "name": "설치 없이 구독으로는 안 되나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "10명 이하이거나 구축 예산이 없으시면 월 구독(인당 25,000원부터)으로 시작할 수 있습니다. 3년 쓰면 구축형과 비슷해지고, 5년이면 구축형이 쌉니다."}},
+        {"@type": "Question", "name": "지원사업을 쓸 수 있나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "구축비는 스마트공장·혁신바우처·AI바우처로 신청하실 수 있습니다. 교육비는 별도 예산으로 처리하셔야 정산이 깔끔합니다."}},
+        {"@type": "Question", "name": "데이터가 밖으로 나가나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "기본이 사내 서버 설치입니다. 외부 통신을 0으로 두는 에어갭 구성도 있습니다. 문서 원문은 외부로 보내지 않습니다."}},
+        {"@type": "Question", "name": "AI가 잘못 실행하면 어떻게 되나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "메일 발송·삭제·결재처럼 되돌릴 수 없는 일은 승인 없이 실행되지 않습니다. 실행 전 미리보기와 10초 취소 창이 있고, 모든 실행은 감사 로그에 남습니다."}},
+        {"@type": "Question", "name": "우리가 쓰는 ERP와 붙나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "붙습니다. ERP·그룹웨어는 그대로 두고 필요한 조회·입력만 연결합니다. 맞춤 커넥터는 200만원부터 별도 견적입니다."}},
+        {"@type": "Question", "name": "설치에 뭐가 필요한가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "서버 1대(사무실 PC로 충분한 경우가 많습니다)와 사내 네트워크, 관리자 계정입니다. 서버가 없으면 보급형 814,270원부터 구매하실 수 있습니다."}},
+        {"@type": "Question", "name": "직원이 안 쓰면 어떻게 하나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "그래서 교육을 먼저 둡니다. 4주 동안 담당자가 자기 업무로 직접 만들고, 첫 3개월은 저희가 점검합니다. 사용률은 콘솔에서 부서별로 보입니다."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="써니 오피스 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">써니 오피스</p>
+      <p class="pcta__price">1인 300만 원부터<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+

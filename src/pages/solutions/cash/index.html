@@ -1,0 +1,293 @@
+<!--meta
+{
+  "path": "/solutions/cash/",
+  "title": "자금 대시보드 — 언제 마이너스가 되는지 | G2ROW",
+  "desc": "은행·카드·세금계산서를 한 화면에 모아 자금 캘린더와 미수금 연령, 문서 만료를 보여 주는 조회 전용 대시보드. 화면 18개, 4~6주 800만 원부터.",
+  "nav": "solutions"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><a href="/solutions/">솔루션</a><span aria-hidden="true">/</span><span>자금 대시보드</span>
+    </nav>
+    <h1 class="page-head__title">잔액은 지금, 위험은 다음 주.</h1>
+    <p class="page-head__desc">통장·카드·세금계산서를 한 화면에 모아, 언제 부족해지는지 미리 봅니다. 이체는 하지 않습니다.</p>
+    <div class="page-head__meta">
+      <span class="sol-state sol-state--ver">구축 검증</span>
+      <span class="chip">화면 18개 · 조회 전용</span>
+      <span class="chip">800만 원부터</span>
+      <span class="chip">입력은 CSV 업로드</span>
+    </div>
+    <p class="sol-note">1차 18개 화면을 구현해 사내에서 돌리고 있습니다. 은행 자료는 CSV로 올리고, 실계좌 자동 연동은 아직 아닙니다.</p>
+    <div class="sol-cta">
+      <a class="btn btn--navy" href="/contact/?item=sol-cash">도입·체험 상담</a>
+      <a class="btn btn--ghost" href="#trial">체험 방식 보기</a>
+    </div>
+    <nav class="catnav" aria-label="솔루션 10종">
+  <ul>
+    <li><a href="/solutions/">전체</a></li>
+    <li><a href="/solutions/wms/">창고관리</a></li>
+    <li><a href="/solutions/location/">로케이션</a></li>
+    <li><a href="/solutions/lims/">LIMS</a></li>
+    <li><a href="/solutions/erp/">ERP</a></li>
+    <li><a href="/solutions/mes/">MES</a></li>
+    <li><a href="/solutions/ontology/">온톨로지</a></li>
+    <li><a href="/solutions/kakao/">카카오톡</a></li>
+    <li><a href="/solutions/counsel/">상담썬</a></li>
+    <li><a href="/solutions/cash/">자금</a></li>
+    <li><a href="/solutions/ai-hub/">AI 허브</a></li>
+  </ul>
+</nav>
+
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-plate" aria-label="현장 사진">
+  <div class="wrap">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-cash.jpg" alt="계산기와 서류가 놓인 정산 책상" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>자금</b><span>통장·카드·세금계산서를 한 화면에 모읍니다.</span></figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- ed:end -->
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>조회 전용 18개 화면</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>CSV 입력</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>800만 원부터</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">표시 금액은 부가세 별도 기준입니다.</p>
+  </div>
+</section>
+
+
+<!-- ===================== 해결하는 문제 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">지금 어떻게 새는가</p>
+      <h2 class="h2">잔액은 보이는데, 다음 주는 안 보입니다.</h2>
+    </header>
+    <div class="sol-problems">
+        <div class="sol-problem"><b>통장·카드·세금계산서를 따로 엽니다</b><p>합쳐서 보는 화면이 없습니다.</p></div>
+        <div class="sol-problem"><b>"다음 주에 얼마 나가서 언제 부족한지"를 모릅니다</b><p>잔액만 봅니다.</p></div>
+        <div class="sol-problem"><b>미수금이 목록으로 안 보입니다</b><p>오래된 것부터 손을 못 댑니다.</p></div>
+        <div class="sol-problem"><b>청구일이 겹치는 것을 당일에 압니다</b><p>카드 청구·부가세·등록면허세가 같은 날 몰립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 주요 기능 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">무엇을 하는가</p>
+      <h2 class="h2">기능은 이만큼입니다.</h2>
+      <p class="lede">현장에서 실제로 쓰는 기능만 적었습니다. 여기 없는 것은 맞춤 범위에서 따로 봅니다.</p>
+    </header>
+    <div class="table-scroll reveal">
+      <table class="table">
+        <thead><tr><th scope="col">기능</th><th scope="col">설명</th><th scope="col">화면에서 보이는 것</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">기초자료 수집</th><td data-label="설명">은행 CSV·카드·홈택스 자료를 올립니다. 은행별 양식을 알아봅니다.</td><td data-label="화면에서 보이는 것">끌어다 놓으면 인식</td></tr>
+          <tr><th scope="row">대사</th><td data-label="설명">세금계산서와 입금, 카드 이용과 청구를 맞춥니다.</td><td data-label="화면에서 보이는 것">대사율과 미매칭 건</td></tr>
+          <tr><th scope="row">자금 캘린더</th><td data-label="설명">예정 수입·지출과 일자별 잔액 곡선.</td><td data-label="화면에서 보이는 것">잔액이 꺾이는 날</td></tr>
+          <tr><th scope="row">고정비·필수지출</th><td data-label="설명">월 필수지출과 몇 개월분 여유가 있는지.</td><td data-label="화면에서 보이는 것">여유 개월 수</td></tr>
+          <tr><th scope="row">미수금 연령</th><td data-label="설명">30·60·90일 구간, 금액 큰 순.</td><td data-label="화면에서 보이는 것">오래된 미수 목록</td></tr>
+          <tr><th scope="row">문서 만료일</th><td data-label="설명">문서 13종의 발급·만료·신청·마감.</td><td data-label="화면에서 보이는 것">이번 달 만료</td></tr>
+          <tr><th scope="row">AI 인사이트</th><td data-label="설명">이번 주 위험과 결정 필요 항목.</td><td data-label="화면에서 보이는 것">위험 3~5건과 근거</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 화면 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">화면</p>
+      <h2 class="h2">어떤 화면인지.</h2>
+      <p class="lede">고객사 데이터가 들어 있지 않은 샘플 화면으로 보여 드립니다.</p>
+    </header>
+    <div class="grid grid--2">
+        <article class="card reveal"><h3 class="card__title">대시보드</h3><p class="card__desc">이번 주 잔액 곡선, 필수지출, 위험일.</p></article>
+        <article class="card reveal"><h3 class="card__title">업로드</h3><p class="card__desc">은행 CSV를 끌어다 놓고 은행별 설정을 저장합니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">정산·매칭</h3><p class="card__desc">미매칭 건과 후보를 나란히 두고 확정합니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">AI 인사이트</h3><p class="card__desc">위험 3~5건. 세 번 누르면 근거와 기준일까지 나옵니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 체험 ===================== -->
+<section class="section section--tint" id="trial">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">체험</p>
+      <h2 class="h2">먼저 보고 정하십시오.</h2>
+      <p class="lede">세 가지 방식이 있습니다. 지금 바로 되는 것과, 계정을 따로 만든 뒤 되는 것을 나눠 적었습니다.</p>
+    </header>
+    <div class="grid grid--3">
+        <article class="card reveal"><h3 class="card__title">상담 자리에서</h3><p class="card__desc">샘플 회사 데이터로 18개 화면을 보여 드립니다. 화면에 샘플 가정값이라고 적어 둡니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">샘플 시나리오</h3><p class="card__desc">잔액 곡선이 꺾이는 날을 찾고, 미수금에서 오래된 것부터 보는 것까지 넘깁니다.</p></article>
+        <article class="card reveal"><h3 class="card__title">실접속 데모 3일</h3><p class="card__desc">샘플 회사 데이터로 조회 전용 화면을 열어 드립니다. 상담 신청 뒤 계정을 안내하고, 매주 1회 초기화됩니다. 실계좌 연동은 고객이 직접 가입·인증서 등록을 해야 합니다.</p></article>
+    </div>
+    <div class="note-box mt-24">
+      <b>데모 원칙</b> — 공개 화면에는 고객사 데이터를 넣지 않습니다. 실접속 체험은 ERP·AI 허브·자금 대시보드 3종만 3일간 열어 드리고(매주 1회 초기화, 상담 신청 뒤 계정 안내), 나머지는 샘플 시나리오와 영상으로 보여 드립니다.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 도입 3단 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">도입 범위</p>
+      <h2 class="h2">세 단으로 나눕니다.</h2>
+      <p class="lede">금액과 기간은 예상 범위입니다. 범위를 확인한 뒤 견적서로 확정합니다.</p>
+    </header>
+    <div class="plans">
+        <article class="plan reveal">
+          <p class="plan__step">체험</p>
+          <h3 class="plan__title">샘플 데이터 18화면</h3>
+          <p class="plan__price">0원</p>
+          <p class="plan__sub">무료 · 기간 제한 없음</p>
+          <ul class="plan__list"><li>18개 화면</li><li>샘플 대사</li><li>안내서</li></ul>
+        </article>
+        <article class="plan plan--featured reveal">
+          <p class="plan__step">기본 구축 · 권장</p>
+          <h3 class="plan__title">업로드·대사·캘린더</h3>
+          <p class="plan__price">800만~2,000만 원</p>
+          <p class="plan__sub">기간 4~6주 · 예상 범위, 확정 견적은 상담 후 안내</p>
+          <ul class="plan__list"><li>CSV 업로드·자동 인식</li><li>대사·캘린더</li><li>미수·문서 만료</li></ul>
+        </article>
+        <article class="plan reveal">
+          <p class="plan__step">맞춤 개발</p>
+          <h3 class="plan__title">조회 연동·다법인</h3>
+          <p class="plan__price">2,000만 원부터</p>
+          <p class="plan__sub">기간 8~12주 · 예상 범위, 확정 견적은 상담 후 안내</p>
+          <ul class="plan__list"><li>조회 전용 자동 연동</li><li>다법인·그룹</li><li>승인 워크플로</li></ul>
+        </article>
+    </div>
+    <p class="sol-note">월 운영 20만 원부터 — 자료 수집 점검, 대사 규칙 관리입니다.</p>
+  </div>
+</section>
+
+<!-- ===================== 직접 개발 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">구매 후</p>
+      <h2 class="h2">이어서 만드실 때 드리는 것.</h2>
+      <p class="lede">납품으로 끝내지 않습니다. 고객사가 직접 고치고 늘릴 수 있게 문서와 교육을 함께 넘깁니다.</p>
+    </header>
+    <div class="table-scroll reveal">
+      <table class="table">
+        <thead><tr><th scope="col">제공</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">소스</th><td data-label="내용">사용권 기본, 소스 제공은 계약에서 정합니다.</td></tr>
+          <tr><th scope="row">문서</th><td data-label="내용">데이터 사전, 대사 규칙 문서, 화면 설계 목록, 지표 12종 정의.</td></tr>
+          <tr><th scope="row">교육</th><td data-label="내용">원격 2회(각 2시간). 업로드·대사·규칙.</td></tr>
+          <tr><th scope="row">확장</th><td data-label="내용">은행 양식이 늘면 인식 규칙을 추가합니다.</td></tr>
+          <tr><th scope="row">제한</th><td data-label="내용">이체·세금계산서 발급·증빙 변경은 만들지 않습니다. 조회만 합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 맞지 않는 경우 · 고객 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="label">이런 고객에게</p>
+        <h2 class="h2 mt-12">맞는 곳과, 맞지 않는 곳.</h2>
+        <ul class="checklist mt-24">
+          <li>월 매출 1억~50억</li><li>자금 담당이 대표 또는 1명</li><li>카드·세금계산서가 많은 곳</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="note-box note-box--warn">
+          <b>맞지 않는 경우</b> — 회계 프로그램을 이미 잘 쓰고 월말 결산만 보는 곳. 자금 계획이 필요 없으면 이 화면도 필요 없습니다.
+        </div>
+        <p class="lede mt-24">사내 재무 대시보드로 1차 18화면을 구현해 운영 중입니다. 고객사 데이터는 넣지 않고 샘플로 시연합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">FAQ</p>
+      <h2 class="h2">자주 묻는 것.</h2>
+    </header>
+        <div class="faq">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1">
+          은행과 자동으로 연동되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-1"><p>조회 전용 연동으로 가능합니다. 인증은 고객이 직접 합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2">
+          회계 프로그램과 뭐가 다른가요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-2"><p>기록보다 계획입니다. 앞으로의 잔액, 미수, 문서 만료를 봅니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3">
+          이체도 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-3"><p>안 됩니다. 조회만 합니다. 그 원칙을 계약에도 적습니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4">
+          숫자가 틀리면 어떻게 아나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-4"><p>세 번 누르면 근거와 기준일이 나옵니다. 어느 파일에서 왔는지 봅니다.</p></div>
+      </div>
+    </div>
+    <p class="sol-related">함께 보기 <a class="link-arrow" href="/solutions/erp/">통합 ERP</a><a class="link-arrow" href="/solutions/ai-hub/">AI 허브</a><a class="link-arrow" href="/consulting/">업무 진단 컨설팅</a></p>
+  </div>
+</section>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="자금 대시보드 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">자금 대시보드</p>
+      <p class="pcta__price">800만 원부터<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+
+

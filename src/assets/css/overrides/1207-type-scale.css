@@ -1,0 +1,86 @@
+/* =========================================================================
+   3차 — 본문 16px 하한 (보조 라벨·캡션은 14.5px)
+   ========================================================================= */
+.faq__a p,
+.faq__a li,
+.table,
+.kv dd,
+.hero__sub,
+.cta-band__desc,
+.mobile-menu__sub a,
+.card__desc,
+.pcard__desc,
+.plan__sub,
+.plan__list li,
+.ind-trait__d,
+.ind-feat__desc,
+.ind-ai__d,
+.sunny-what .sunny-def p,
+.acc summary,
+.tab,
+.filters__label,
+.fchip,
+.plist-note,
+.statbar__cap,
+.lp-about__cap,
+.sny__bubble,
+.sunny-shot figcaption b,
+.sunny-hero__note { font-size: 16px; }
+
+/* 표 머리글·작은 캡션은 14.5px 하한 */
+.table caption,
+.table thead th,
+.crumbs,
+.label,
+.tag,
+.small,
+.chip,
+.btn--sm,
+.pcard__price span { font-size: 14.5px; }
+
+/* 가격 카드의 작은 단위 글씨 — 14.5px 하한 */
+.plan__price small,
+.plan__price .unit { font-size: 14.5px; font-weight: 600; color: var(--muted); }
+
+/* 본문 문단·목록 16px 하한 (3차 토큰) */
+.checklist li,
+.dotlist li,
+.week__desc,
+.week__out,
+.step__desc,
+.panel__desc,
+.sol-problem p,
+.sol-note,
+.gear__lede,
+.ind-ai__t,
+.sunny-def p,
+.lp-card--row .lp-card__desc,
+.brochure-band__desc,
+.footer__desc,
+.site-footer,
+.footer__links a,
+.footer__links p,
+.link-arrow,
+.catnav a,
+.radio__label,
+.select-row label,
+.video__play b,
+.mobile-menu__sub a { font-size: 16px; }
+
+/* 홈·교육 페이지 전용으로 낮춰 두었던 푸터·지면 문단도 16px로 맞춘다 */
+.page-home .site-footer,
+.page-education .site-footer,
+.page-home .footer__desc,
+.page-education .footer__desc,
+.page-home .footer__links a,
+.page-education .footer__links a,
+.page-home .footer__links p,
+.page-education .footer__links p,
+.hero__facts dd,
+.lp-facts dd,
+.lp-stats dd { font-size: 16px; }
+
+/* 계산기 결과·표 안 숫자도 16px 하한 */
+.calc__sum,
+.calc dd { font-size: 16px; }
+

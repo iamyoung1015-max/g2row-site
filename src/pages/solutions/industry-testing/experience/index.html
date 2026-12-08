@@ -1,0 +1,388 @@
+<!--meta
+{
+  "path": "/solutions/industry-testing/experience/",
+  "title": "시험·검사·인증기관 체험 — 더미 데이터로 3단계 체험 | G2ROW",
+  "desc": "시험·검사·인증기관 표준기능 체크리스트·대시보드·현장 입력·AI 비서·예상 견적을 로그인 없이 체험하는 화면입니다. 모든 데이터는 더미이며 입력은 저장되지 않습니다.",
+  "nav": "solutions",
+  "bodyclass": "exp-page",
+  "noindex": true,
+  "extra": "exp"
+}
+-->
+<section class="exp-top">
+  <div class="exp-wrap exp-top__inner">
+    <nav class="pdp-tabs" aria-label="업종별 솔루션">
+      <a href="/solutions/industry-testing/">개요</a>
+      <a href="/solutions/industry-testing/experience/" aria-current="page">화면 체험</a>
+    </nav>
+    <div class="exp-top__row">
+      <p class="exp-top__badge">체험 모드 · 더미 데이터</p>
+      <p class="exp-top__meta">입력한 내용은 저장되지 않습니다 · 로그인 없이 · 고객사 실데이터 아님</p>
+    </div>
+    <nav class="exp-switch" aria-label="업종 전환">
+          <a href="/solutions/industry-testing/experience/" aria-current="page"><span>01</span>시험·검사·인증기관</a>
+          <a href="/solutions/industry-food/experience/"><span>02</span>식품·K-푸드 제조</a>
+          <a href="/solutions/industry-metal/experience/"><span>03</span>금속·가공 제조</a>
+          <a href="/solutions/industry-auto/experience/"><span>04</span>자동차부품 제조</a>
+          <a href="/solutions/industry-logistics/experience/"><span>05</span>수산·물류·콜드체인</a>
+          <a href="/solutions/industry-service/experience/"><span>06</span>B2B 장비·유지관리 서비스</a>
+    </nav>
+  </div>
+</section>
+
+<div class="exp-wrap exp-hero">
+  <p class="exp-hero__eyebrow">01 · 업종별 표준 체험</p>
+  <h1 class="exp-hero__title">시험·검사·인증기관 · 이렇게 돌아갑니다</h1>
+  <p class="exp-hero__desc">의뢰 접수부터 시료·시험일지·재시험·성적서·LIMS 전송·정산까지 잇습니다. 검사기관이 매일 쓰는 서식과 계산식을 화면으로 옮긴 구성입니다. 상단 탭에서 다른 업종으로 바로 넘어갈 수 있습니다.</p>
+  <ul class="exp-hero__flow">
+<li>의뢰 접수</li><li>시료 등록·라벨</li><li>시험 배정</li><li>시험 수행·일지</li><li>결과 검토(재시험)</li><li>성적서 작성·승인</li><li>발급·전송</li><li>정산</li>
+  </ul>
+</div>
+
+<div class="exp-wrap exp-stage">
+
+  <!-- ============================ STEP 1 -->
+  <section class="exp-sec" id="step1" aria-labelledby="step1-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">1</span>
+      <div>
+        <h2 class="exp-sec__title" id="step1-t">표준기능 체크리스트</h2>
+        <p class="exp-sec__desc">이 업종에서 필요한 화면만 켜 두세요. 켠 만큼 STEP 3의 예상 구성과 기간이 바뀝니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <button class="btn btn--ghost btn--sm" type="button" id="exp-reset">초기화</button>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="exp-check">
+          <label class="exp-check__item" data-name="의뢰·시료 접수" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-0" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">의뢰·시료 접수</span>
+              <span class="exp-check__desc">고객·시료·시험항목을 한 화면에서 받고 접수증을 발행합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="시험일지" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-1" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">시험일지</span>
+              <span class="exp-check__desc">장비·환경조건까지 남는 일지. 92종 서식을 항목 마스터로 채웁니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="결과 입력·계산식" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-2" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">결과 입력·계산식</span>
+              <span class="exp-check__desc">항목별 계산식으로 결과값을 만들고 기준 초과를 바로 표시합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="재시험·반려·첨삭" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-3" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">재시험·반려·첨삭</span>
+              <span class="exp-check__desc">반려 사유와 재시험 이력이 한 건에 쌓입니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="성적서 양식·버전" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-4" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">성적서 양식·버전</span>
+              <span class="exp-check__desc">기관별 양식을 버전으로 관리하고 발급본을 그대로 보관합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="결재선·전자승인" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="testing-5" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">결재선·전자승인</span>
+              <span class="exp-check__desc">1~3차 결재, 대결, 반려까지. 누가 언제 승인했는지 남습니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="감사로그·발급대장" data-group="opt" data-price="+150만 원~" data-add="150" data-weeks="1">
+            <input type="checkbox" value="testing-6" data-default="0">
+            <span>
+              <span class="exp-check__name">감사로그·발급대장</span>
+              <span class="exp-check__desc">열람·수정·발급 이력을 따로 남겨 심사에 대응합니다.</span>
+              <span class="exp-check__tag" data-g="opt">선택 · +150만 원~</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="LIMS 전송" data-group="opt" data-price="+250만 원~" data-add="250" data-weeks="2">
+            <input type="checkbox" value="testing-7" data-default="0">
+            <span>
+              <span class="exp-check__name">LIMS 전송</span>
+              <span class="exp-check__desc">성적서를 림스로 전송하고 실패 건만 사람이 봅니다.</span>
+              <span class="exp-check__tag" data-g="opt">선택 · +250만 원~</span>
+            </span>
+          </label>
+      </div>
+      <div class="exp-checkbar">
+        <p class="exp-checkbar__count">선택 <b id="bar-count">0</b>개</p>
+        <div class="exp-checkbar__facts" id="bar-facts"></div>
+        <button class="btn btn--navy btn--sm" type="button" id="bar-quote">예상 구성 보기</button>
+      </div>
+      <p class="exp-tip"><b>왜 체크부터 하나요</b> — 같은 업종이라도 지금 필요한 화면은 다릅니다. 체크한 목록을 상담에 그대로 가져가면, 범위를 처음부터 다시 묻지 않아도 됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 2 -->
+  <section class="exp-sec" id="step2" aria-labelledby="step2-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">2</span>
+      <div>
+        <h2 class="exp-sec__title" id="step2-t">실제 시스템 미니 화면</h2>
+        <p class="exp-sec__desc">대시보드 · 시험일지 입력 · AI 비서 3개 탭이 실제로 전환됩니다. 행을 누르고, 입력해 보세요.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <span class="chip">왼쪽 메뉴도 눌러집니다</span>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="app">
+        <div class="app__bar">
+          <span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="app__name">시험·검사·인증기관 · 표준 시스템 (축소판)</span>
+          <span class="app__tag">DEMO</span>
+        </div>
+        <div class="app__body">
+          <div class="app__side">
+            <p class="app__side-title">MENU</p>
+            <button class="app__sideitem" type="button" data-tab="dashboard" aria-selected="true"><i aria-hidden="true"></i>대시보드</button>
+            <button class="app__sideitem" type="button" data-tab="field" aria-selected="false"><i aria-hidden="true"></i>시험일지 입력</button>
+            <button class="app__sideitem" type="button" data-tab="ai" aria-selected="false"><i aria-hidden="true"></i>AI 비서</button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>기준정보<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>통계<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>설정<small>준비</small></button>
+          </div>
+          <div class="app__main">
+            <div class="app__tabs" role="tablist" aria-label="화면 선택">
+              <button class="app__tab" type="button" role="tab" data-tab="dashboard" aria-selected="true" id="tab-dashboard" aria-controls="panel-dashboard">대시보드</button>
+              <button class="app__tab" type="button" role="tab" data-tab="field" aria-selected="false" id="tab-field" aria-controls="panel-field">시험일지 입력</button>
+              <button class="app__tab" type="button" role="tab" data-tab="ai" aria-selected="false" id="tab-ai" aria-controls="panel-ai">AI 비서</button>
+            </div>
+
+            <!-- 대시보드 -->
+            <div class="app__view" data-panel="dashboard" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0">
+              <div class="app__crumb"><b>대시보드</b><span>2026-12-06 (일) 07:40 기준</span><span class="st st--ok">정상</span></div>
+              <div class="d-kpi">
+              <div class="d-kpi__card" data-tone="info">
+                <p class="d-kpi__label">오늘 접수</p>
+                <p class="d-kpi__value">3<small>건</small></p>
+                <p class="d-kpi__sub">어제 5건</p>
+              </div>
+              <div class="d-kpi__card">
+                <p class="d-kpi__label">진행 중</p>
+                <p class="d-kpi__value">12<small>건</small></p>
+                <p class="d-kpi__sub">배정 4 · 수행 8</p>
+              </div>
+              <div class="d-kpi__card" data-tone="warn">
+                <p class="d-kpi__label">납기 임박</p>
+                <p class="d-kpi__value">4<small>건</small></p>
+                <p class="d-kpi__sub">D-1 이내</p>
+              </div>
+              <div class="d-kpi__card" data-tone="ok">
+                <p class="d-kpi__label">이번 달 발급</p>
+                <p class="d-kpi__value">87<small>건</small></p>
+                <p class="d-kpi__sub">전월 92건</p>
+              </div>
+              </div>
+              <div class="d-2col">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">시험항목별 평균 소요(일)</span></div>
+                  <div class="panel__body">
+                    <div class="bars">
+                  <div class="bar"><span class="bar__label">미생물</span><span class="bar__track"><span class="bar__fill" data-w="68.6"></span></span><span class="bar__val">2.4</span></div>
+                  <div class="bar"><span class="bar__label">잔류농약</span><span class="bar__track"><span class="bar__fill" data-w="88.6"></span></span><span class="bar__val">3.1</span></div>
+                  <div class="bar"><span class="bar__label">중금속</span><span class="bar__track"><span class="bar__fill" data-w="51.4"></span></span><span class="bar__val">1.8</span></div>
+                  <div class="bar"><span class="bar__label">일반성분</span><span class="bar__track"><span class="bar__fill" data-w="34.3"></span></span><span class="bar__val">1.2</span></div>
+                  <div class="bar"><span class="bar__label">표시검사</span><span class="bar__track"><span class="bar__fill" data-w="17.1"></span></span><span class="bar__val">0.6</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">알림</span><span class="panel__sub">오늘</span></div>
+                  <div class="panel__body">
+                    <div class="alerts">
+                  <div class="alert" data-level="warn"><span class="alert__dot"></span><span class="alert__text">S-2412-008 미생물 시험 D-1 · 담당 배정됨</span><span class="alert__time">09:10</span></div>
+                  <div class="alert" data-level="bad"><span class="alert__dot"></span><span class="alert__text">S-2412-003 기준 초과 1건 — 재시험 필요</span><span class="alert__time">08:42</span></div>
+                  <div class="alert" data-level="ok"><span class="alert__dot"></span><span class="alert__text">성적서 12건 승인 완료 · 림스 전송 11건</span><span class="alert__time">08:05</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel mt-12">
+                <div class="panel__head"><span class="panel__title">오늘 처리할 일</span><span class="panel__sub">샘플 데이터</span></div>
+                <div class="exp-tablewrap">
+                  <table class="exp-table">
+                    <caption>표시된 회사·번호는 모두 예시(더미)입니다.</caption>
+                    <thead><tr><th scope="col">접수번호</th><th scope="col">의뢰처</th><th scope="col">시료</th><th scope="col">시험항목</th><th scope="col">상태</th><th scope="col">납기</th></tr></thead>
+                    <tbody>
+                  <tr><td data-label="접수번호" class="strong">S-2412-008</td><td data-label="의뢰처">샘플상사 A</td><td data-label="시료">음용수</td><td data-label="시험항목">미생물</td><td data-label="상태"><span class="st st--run">진행</span></td><td data-label="납기">12-07</td></tr>
+                  <tr><td data-label="접수번호" class="strong">S-2412-007</td><td data-label="의뢰처">샘플상사 B</td><td data-label="시료">식육가공품</td><td data-label="시험항목">잔류농약</td><td data-label="상태"><span class="st st--wait">대기</span></td><td data-label="납기">12-08</td></tr>
+                  <tr><td data-label="접수번호" class="strong">S-2412-006</td><td data-label="의뢰처">샘플상사 C</td><td data-label="시료">건강기능식품</td><td data-label="시험항목">중금속</td><td data-label="상태"><span class="st st--run">진행</span></td><td data-label="납기">12-07</td></tr>
+                  <tr><td data-label="접수번호" class="strong">S-2412-005</td><td data-label="의뢰처">샘플상사 A</td><td data-label="시료">과자류</td><td data-label="시험항목">일반성분</td><td data-label="상태"><span class="st st--ok">완료</span></td><td data-label="납기">12-06</td></tr>
+                  <tr><td data-label="접수번호" class="strong">S-2412-003</td><td data-label="의뢰처">샘플상사 D</td><td data-label="시료">어묵</td><td data-label="시험항목">미생물</td><td data-label="상태"><span class="st st--bad">보류</span></td><td data-label="납기">12-05</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- 현장 입력 -->
+            <div class="app__view" data-panel="field" role="tabpanel" id="panel-field" aria-labelledby="tab-field" tabindex="0" hidden>
+              <div class="app__crumb"><b>시험일지 입력</b><span>행을 누르면 오른쪽에 상세가 열립니다</span><span class="st st--run">입력 체험</span></div>
+              <div class="field-bar">
+                <button class="filter" type="button" data-filter="전체" aria-pressed="true">전체 <small>6</small></button>
+                <button class="filter" type="button" data-filter="대기" aria-pressed="false">대기</button>
+                <button class="filter" type="button" data-filter="진행" aria-pressed="false">진행</button>
+                <button class="filter" type="button" data-filter="완료" aria-pressed="false">완료</button>
+                <button class="filter" type="button" data-filter="보류" aria-pressed="false">보류</button>
+                <span class="field-bar__note">새로고침하면 처음 상태로 돌아갑니다</span>
+              </div>
+              <div class="field-grid">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">시험일지 입력</span><span class="panel__sub">6건 · 2026-12-06</span></div>
+                  <div class="exp-tablewrap">
+                    <table class="exp-table" id="field-table">
+                      <thead><tr><th scope="col" data-key="id">시료번호</th><th scope="col" data-key="item">시험항목</th><th scope="col" data-key="value" class="num">측정값</th><th scope="col" data-key="std">기준</th><th scope="col" data-key="judge">판정</th><th scope="col" data-key="status">상태</th></tr></thead>
+                      <tbody>
+                <tr data-status="진행"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-008</button></td><td data-label="시험항목">미생물(일반세균)</td><td class="num" data-label="측정값">2.1×10²</td><td data-label="기준">≤ 1×10²</td><td data-label="판정"><span class="st st--bad">부적합</span></td><td data-label="상태" data-col="status"><span class="st st--run">진행</span></td></tr>
+                <tr data-status="진행"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-006</button></td><td data-label="시험항목">중금속(납)</td><td class="num" data-label="측정값">0.02 ㎎/㎏</td><td data-label="기준">≤ 0.1 ㎎/㎏</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--run">진행</span></td></tr>
+                <tr data-status="대기"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-007</button></td><td data-label="시험항목">잔류농약 12종</td><td class="num" data-label="측정값">불검출</td><td data-label="기준">불검출</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--wait">대기</span></td></tr>
+                <tr data-status="완료"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-005</button></td><td data-label="시험항목">일반성분(수분)</td><td class="num" data-label="측정값">12.4 %</td><td data-label="기준">≤ 15 %</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                <tr data-status="보류"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-003</button></td><td data-label="시험항목">미생물(대장균)</td><td class="num" data-label="측정값">검출</td><td data-label="기준">불검출</td><td data-label="판정"><span class="st st--bad">부적합</span></td><td data-label="상태" data-col="status"><span class="st st--bad">보류</span></td></tr>
+                <tr data-status="완료"><td data-label="시료번호"><button class="rowbtn" type="button">S-2412-002</button></td><td data-label="시험항목">표시검사</td><td class="num" data-label="측정값">—</td><td data-label="기준">표시기준</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div class="fpanel" id="field-detail">
+                  <div class="fpanel__head"><span class="fpanel__title" id="field-detail-title">선택한 건</span><span class="st" id="field-detail-chip">대기</span></div>
+                  <div class="fpanel__body">
+                    <div id="field-detail-body"></div>
+                    <div class="fpanel__acts" id="field-acts">
+            <button class="fbtn" type="button" data-to="완료">승인 · 확정</button>            <button class="fbtn fbtn--ghost" type="button" data-to="진행">재시험 지시</button>            <button class="fbtn fbtn--ghost" type="button" data-to="보류">보류</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <form class="exp-form" id="field-form">
+              <div class="exp-form__f"><label for="f-id">시료번호</label><input id="f-id" name="id" type="text" placeholder="S-2412-009"></div>
+              <div class="exp-form__f"><label for="f-item">시험항목</label><select id="f-item" name="item"><option>미생물(일반세균)</option><option>중금속(납)</option><option>잔류농약 12종</option><option>일반성분(수분)</option></select></div>
+              <div class="exp-form__f"><label for="f-value">측정값</label><input id="f-value" name="value" type="text" placeholder="예: 4.2×10¹"></div>
+                <button class="fbtn" type="submit">기록 추가</button>
+              </form>
+              <p class="exp-tip"><b>여기서 해 보세요</b> — 행을 누르면 상세가 열리고, 오른쪽 버튼으로 상태를 바꿀 수 있습니다. 아래 폼에 값을 넣고 [기록 추가]를 누르면 목록 맨 위에 한 건이 생깁니다(저장되지 않습니다).</p>
+            </div>
+
+            <!-- AI 비서 -->
+            <div class="app__view" data-panel="ai" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" tabindex="0" hidden>
+              <div class="app__crumb"><b>AI 비서</b><span>업무 데이터에 질문</span><span class="st st--mute">시뮬레이션</span></div>
+              <div class="ai-chat">
+                <div class="ai-chat__head">
+                  <span class="ai-chat__ava" aria-hidden="true">써</span>
+                  <span class="ai-chat__name">써니 <small>업무 비서 · 시연</small></span>
+                </div>
+                <div class="ai-chat__log" id="ai-log" role="log" aria-live="polite">
+                  <div class="ai-msg">
+                    <span class="ai-chat__ava ai-chat__ava--sm" aria-hidden="true">써</span>
+                    <div class="ai-msg__b">안녕하세요, 시험·검사 업무 비서입니다. 접수·시험일지·성적서에서 궁금한 것을 물어보세요. (시연용 답변입니다)</div>
+                  </div>
+                </div>
+                <div class="ai-presets" role="group" aria-label="예시 질문">
+          <button class="ai-chip" type="button" data-i="0">오늘 납기 임박 건은?</button>          <button class="ai-chip" type="button" data-i="1">이번 달 재시험률은?</button>          <button class="ai-chip" type="button" data-i="2">성적서 초안 잡아줘</button>          <button class="ai-chip" type="button" data-i="3">작년에 같은 시험 한 적 있어?</button>
+                </div>
+                <form class="ai-chat__form" id="ai-form">
+                  <label class="sr-only" for="ai-input">질문 입력</label>
+                  <input id="ai-input" type="text" placeholder="예: 오늘 처리할 일 알려줘" autocomplete="off" maxlength="120">
+                  <button type="submit">보내기</button>
+                </form>
+                <p class="ai-chat__foot">시연용 답변입니다. 실제 AI 비서는 사내 규정·기록을 색인해 근거와 함께 답하고, 판정·발송은 사람이 승인합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 3 -->
+  <section class="exp-sec" id="step3" aria-labelledby="step3-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">3</span>
+      <div>
+        <h2 class="exp-sec__title" id="step3-t">예상 구성 · 견적 요약</h2>
+        <p class="exp-sec__desc">STEP 1에서 체크한 기능으로 계산했습니다. 금액은 범위 예시이고 부가세(VAT) 별도입니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <a class="btn btn--ghost btn--sm" href="#step1">기능 다시 고르기</a>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="quote">
+        <div class="quote__panel">
+          <div class="quote__head">
+            <p class="quote__title">시험·검사·인증기관 · 구성 요약</p>
+            <p class="quote__sub">체크한 기능 8개 중 선택한 항목</p>
+          </div>
+          <div class="quote__body">
+            <table class="quote-tbl">
+              <thead><tr><th scope="col">기능</th><th scope="col">구분</th><th scope="col" class="num">예상 범위</th></tr></thead>
+              <tbody id="quote-rows"></tbody>
+            </table>
+            <p class="quote__none" id="quote-none" hidden>체크한 기능이 없습니다. STEP 1에서 필요한 화면을 골라 주세요.</p>
+          </div>
+          <div class="quote__sum">
+            <p class="quote__line">기본 패키지 <b id="q-base">—</b></p>
+            <p class="quote__line">선택 모듈 <b id="q-opt">—</b></p>
+            <p class="quote__line">추가 개발 <b id="q-dev">—</b></p>
+            <p class="quote__line">예상 기간 <b id="q-weeks">—</b></p>
+            <p class="quote__line quote__line--big">예상 금액 <b id="q-total">—</b></p>
+          </div>
+          <div class="quote__acts">
+            <a class="btn btn--navy" href="/contact/?topic=ind-testing">이 구성으로 상담</a>
+            <a class="btn btn--ghost" href="/solutions/industry-testing/">상세 페이지로</a>
+            <p class="quote__vat">표시 금액은 범위 예시이며 확정 견적은 상담 후 안내합니다. 모든 금액은 부가세(VAT) 별도입니다. 서버·장비는 별도 견적입니다.</p>
+          </div>
+        </div>
+        <div class="exp-side">
+          <div class="exp-side__card">
+            <p class="exp-side__title">상담에서 정하는 것</p>
+            <ul class="exp-side__list">
+              <li><b>지금 쓰는 서식</b> — 엑셀·종이 양식 1~2개면 충분합니다.</li>
+              <li><b>범위 순서</b> — 이번에 옮길 화면과 다음으로 미룰 화면.</li>
+              <li><b>서버·장비</b> — 사내 서버, 미니PC, 클라우드 중 어디에 둘지.</li>
+              <li><b>일정</b> — 착수일과 중간 확인일, 교육일.</li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">이 업종으로 배우기</p>
+            <ul class="exp-side__list">
+              <li>같은 화면으로 실습하는 <b>업종 실무 교육</b>이 있습니다.</li>
+              <li><a class="link-arrow" href="/education/industry-testing/">교육 과정 보기</a></li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">체험 화면의 원칙</p>
+            <ul class="exp-side__list">
+              <li>모든 회사·사람·번호는 <b>예시(더미)</b>입니다.</li>
+              <li>입력은 브라우저 안에서만 쓰이고 <b>저장되지 않습니다</b>.</li>
+              <li>AI 답변은 <b>미리 만든 시나리오</b>입니다.</li>
+              <li>실제 화면·데이터는 상담 자리에서 따로 보여 드립니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="exp-data">{"slug": "testing", "name": "시험·검사·인증기관", "package": {"price": 2000, "weeks": [6, 8]}, "ai": {"presets": [{"q": "오늘 납기 임박 건은?", "a": "납기 임박(D-1 이내)은 4건입니다. 그중 미생물 2건이 가장 빠듯합니다.", "list": [["S-2412-008 음용수 · 미생물", "D-1", "진행"], ["S-2412-011 어묵 · 미생물", "D-1", "대기"], ["S-2412-006 건강기능식품 · 중금속", "D-1", "진행"], ["S-2412-014 음용수 · 일반성분", "D-2", "대기"]]}, {"q": "이번 달 재시험률은?", "a": "12월 누계 4.8%(87건 중 4건)입니다. 11월 6.1%보다 1.3%p 낮습니다. 재시험 사유는 미생물 3건, 중금속 1건입니다."}, {"q": "성적서 초안 잡아줘", "a": "S-2412-006 성적서 초안을 만들었습니다. 시료명·시험항목·결과값·기준을 일지에서 가져왔고, 결재선 1차(검토)로 올릴 수 있습니다.", "note": "체험 화면에서는 실제 문서가 만들어지지 않습니다."}, {"q": "작년에 같은 시험 한 적 있어?", "a": "동일 시료(어묵) 미생물 시험 3건이 있습니다. 최근 2026-08-19 결과는 '적합'(1.2×10¹)이었습니다.", "list": [["2026-08-19 어묵 · 일반세균", "적합", "1.2×10¹"], ["2026-04-02 어묵 · 대장균", "적합", "불검출"]]}], "keywords": [{"k": "납기", "i": 0}, {"k": "재시험", "i": 1}, {"k": "성적서", "i": 2}, {"k": "과거", "i": 3}, {"k": "작년", "i": 3}], "fallback": "이 화면은 시연용입니다. 실제 비서는 사내 규정·시험일지·성적서를 색인해 근거와 함께 답합니다. 범위와 금액은 [이 구성으로 상담]으로 문의해 주세요."}}</script>
+

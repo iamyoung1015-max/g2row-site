@@ -1,0 +1,512 @@
+<!--meta
+{
+  "path": "/server-setup/",
+  "title": "서버셋팅 — OS·보안·SSL·자동 백업·운영까지 | G2ROW",
+  "desc": "장비를 새로 사지 않고 지금 쓰는 PC·NAS·서버에 OS, AI 스택, 방화벽·SSL, 자동 백업, 상태 확인을 세팅합니다. 원격 기본 세팅 30만 원부터, 셋업 9종 확정 단가(부가세 별도), 3개월 운영 지원.",
+  "nav": "hardware",
+  "bodyclass": "page-gear"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><span>서버셋팅</span>
+    </nav>
+    <h1 class="page-head__title">사 온 서버가 일을 하려면, 세팅이 필요합니다.</h1>
+    <p class="page-head__desc">
+      OS와 드라이버, 방화벽과 SSL, 자동 백업, 상태 확인까지. 지금 쓰는 PC·NAS도 서버로 세울 수 있습니다.
+      장비값과 세팅비는 나눠서 적습니다.
+    </p>
+    <div class="page-head__meta">
+      <span class="chip">셋업 9종</span>
+      <span class="chip">원격 · 방문</span>
+      <span class="chip">3개월 운영 지원</span>
+      <span class="chip">확정 단가</span>
+    </div>
+
+    <div class="sol-cta">
+      <a class="btn btn--navy" href="/contact/?item=server-setup">상담 신청</a>
+      <a class="btn btn--ghost" href="/gear/">장비 전체 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 잡지형 컷 ===================== -->
+<section class="ed-spread" aria-label="서버셋팅 현장">
+  <div class="wrap">
+    <div class="ed-spread__grid">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-setup.jpg" alt="작업대 위에서 열어 놓은 소형 서버와 메모리, 공구" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>초기 구축</b><span>OS와 드라이버, 메모리와 저장장치부터 확인하고 올립니다.</span></figcaption>
+      </figure>
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-maintenance.jpg" alt="서버실 랙 앞에서 장비 상태를 확인하는 엔지니어" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>인계 뒤</b><span>설치로 끝내지 않고, 상태와 백업을 확인하며 넘깁니다.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>산 서버를 세팅</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>셋업 9종</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>30만 원부터</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">셋업 9종 확정 단가이며 부가세 별도입니다.</p>
+  </div>
+</section>
+
+
+<!-- ===================== 셋업 9종 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">셋업 항목</p>
+      <h2 class="h2">아홉 가지로 나눕니다.</h2>
+      <p class="lede">
+        필요한 것만 골라 받으실 수 있습니다. 장비값과 세팅비는 나눠서 적습니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>셋업 9종 기준 단가입니다. 현장 상태와 데이터 양에 따라 이 범위 안에서 정해집니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">내용</th>
+            <th scope="col">비용</th>
+            <th scope="col">소요</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">원격 기본 세팅</th>
+            <td data-label="내용">원격 접속·계정·공유 폴더·자동 시작·백업 스케줄</td>
+            <td data-label="예상 비용">30만 원</td>
+            <td data-label="소요">2시간</td>
+          </tr>
+          <tr>
+            <th scope="row">OS 설치·정품 인증</th>
+            <td data-label="내용">윈도우 11 프로 또는 Ubuntu 22.04/24.04, 드라이버</td>
+            <td data-label="예상 비용">15만~25만 원</td>
+            <td data-label="소요">반나절</td>
+          </tr>
+          <tr>
+            <th scope="row">웹앱·DB 설치</th>
+            <td data-label="내용">nginx·앱 서버·MariaDB·방화벽·SSL</td>
+            <td data-label="예상 비용">40만~60만 원</td>
+            <td data-label="소요">1일</td>
+          </tr>
+          <tr>
+            <th scope="row">AI 스택 설치 (CPU)</th>
+            <td data-label="내용">Ollama 등 로컬 모델, 임베딩, 문서 색인</td>
+            <td data-label="예상 비용">40만 원</td>
+            <td data-label="소요">1일</td>
+          </tr>
+          <tr>
+            <th scope="row">AI 스택 설치 (GPU)</th>
+            <td data-label="내용">드라이버·CUDA·vLLM, 모델 양자화·서비스 등록, 부하 시험</td>
+            <td data-label="예상 비용">120만~250만 원</td>
+            <td data-label="소요">2~3일</td>
+          </tr>
+          <tr>
+            <th scope="row">데이터 이전</th>
+            <td data-label="내용">엑셀·기존 DB·파일 이전, 항목 매핑</td>
+            <td data-label="예상 비용">30만 원~</td>
+            <td data-label="소요">1~3일</td>
+          </tr>
+          <tr>
+            <th scope="row">보안 설정</th>
+            <td data-label="내용">계정 분리, 포트 최소화, VPN·방화벽, 감사로그</td>
+            <td data-label="예상 비용">30만~50만 원</td>
+            <td data-label="소요">1일</td>
+          </tr>
+          <tr>
+            <th scope="row">방문 세팅</th>
+            <td data-label="내용">원격이 어렵거나 현장 장비를 직접 연결해야 할 때</td>
+            <td data-label="예상 비용">30만 원 + 출장비</td>
+            <td data-label="소요">1일</td>
+          </tr>
+          <tr>
+            <th scope="row">단말 초기 설정</th>
+            <td data-label="내용">PDA·태블릿 앱 설치, 프린터 연결, 라벨 규격</td>
+            <td data-label="예상 비용">대당 3만~5만 원</td>
+            <td data-label="소요">20분/대</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box mt-16">
+      <b>셋업은 무료가 아닙니다.</b>
+      장비를 함께 사는 경우에도 설치·세팅비를 따로 적습니다. 무료로 묶으면 나중에 무엇을 받은 것인지 서로 헷갈립니다.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 보안·방화벽·SSL ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">보안</p>
+      <h2 class="h2">열어 둔 문부터 닫습니다.</h2>
+      <p class="lede">
+        서버를 세울 때 가장 자주 빠지는 것이 계정과 포트입니다. 설치와 함께 정리하고, 무엇을 열었는지 적어 드립니다.
+      </p>
+    </header>
+
+    <div class="split reveal">
+      <div>
+        <ul class="checklist">
+          <li><b>계정 분리</b> — 관리자와 사용 계정을 나누고, 공용 계정을 없앱니다.</li>
+          <li><b>포트 최소화</b> — 필요한 포트만 열고, 나머지는 닫습니다. 열어 둔 목록을 문서로 남깁니다.</li>
+          <li><b>방화벽·VPN</b> — 외부에 공개할 포트와 사내에서만 쓸 포트를 나눕니다. 원격은 VPN을 우선합니다.</li>
+          <li><b>SSL 인증서</b> — 웹으로 여는 화면은 HTTPS로 맞춥니다. 갱신이 끊기지 않게 만료를 함께 적습니다.</li>
+          <li><b>감사로그</b> — 누가 언제 들어와 무엇을 바꿨는지 남깁니다. 규제 대응이 필요한 곳은 보관 기간을 따로 정합니다.</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="panel">
+          <p class="panel__title">이런 상태라면 먼저 봅니다</p>
+          <ul class="dotlist mt-12">
+            <li>관리자 계정을 여러 명이 같이 쓴다</li>
+            <li>공유기에서 포트를 열어 둔 기억만 있고, 무엇을 열었는지 모른다</li>
+            <li>인증서 만료로 화면에 경고가 뜬 적이 있다</li>
+            <li>원격 접속을 팀원 모두가 같은 비밀번호로 쓴다</li>
+            <li>백업 파일이 서버 안에만 있다</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 자동 백업 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">자동 백업</p>
+      <h2 class="h2">백업은 걸어 두는 것으로 끝나지 않습니다.</h2>
+      <p class="lede">
+        하루 1회, 7일 보관이 기본입니다. 복구를 한 번 해 보고 넘깁니다. 복구해 본 적 없는 백업은 백업이 아닙니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>백업 기본값 — 데이터 양과 보관 기간에 따라 조정합니다. 비용은 상담 후 안내합니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">기본</th>
+            <th scope="col">설명</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">DB 백업</th>
+            <td data-label="기본">1일 1회</td>
+            <td data-label="설명">정해진 시각에 자동으로 덤프하고, 성공·실패를 기록합니다.</td>
+          </tr>
+          <tr>
+            <th scope="row">파일 백업</th>
+            <td data-label="기본">1일 1회</td>
+            <td data-label="설명">업무 폴더와 첨부 파일을 같은 주기로 복사합니다.</td>
+          </tr>
+          <tr>
+            <th scope="row">보관</th>
+            <td data-label="기본">7일</td>
+            <td data-label="설명">최근 7일치를 남깁니다. 더 길게 보관하려면 저장 공간을 함께 봅니다.</td>
+          </tr>
+          <tr>
+            <th scope="row">복구 시험</th>
+            <td data-label="기본">설치 시 1회</td>
+            <td data-label="설명">실제로 되돌려 보고 걸린 시간을 적어 드립니다.</td>
+          </tr>
+          <tr>
+            <th scope="row">외부 보관</th>
+            <td data-label="기본">상담</td>
+            <td data-label="설명">서버와 다른 위치에 두려면 NAS·외부 저장소를 함께 구성합니다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box mt-16">
+      <b>복구를 약속하지는 않습니다.</b>
+      백업은 하고, 복구도 지원합니다. 다만 장비 손상과 데이터 상태에 따라 100% 복구를 보증하지는 않습니다. 그 판단이 서지 않도록 복구 시험 결과를 함께 드립니다.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 초기 구축 흐름 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">초기 구축</p>
+      <h2 class="h2">확인에서 인계까지.</h2>
+    </header>
+
+    <ol class="steps steps--lined">
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">1</span>
+        <h3 class="step__title">확인</h3>
+        <p class="step__desc">쓰실 업무와 인원, 지금 있는 장비의 사양과 전원·네트워크를 확인합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">2</span>
+        <h3 class="step__title">설치·이전</h3>
+        <p class="step__desc">OS와 드라이버, 앱과 DB를 올리고 기존 데이터를 옮깁니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">3</span>
+        <h3 class="step__title">시험·보안</h3>
+        <p class="step__desc">실제 업무로 시험하고, 계정·포트·SSL·백업을 정리합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">4</span>
+        <h3 class="step__title">인계·3개월 지원</h3>
+        <p class="step__desc">계정과 백업, 운영 방법을 문서로 넘기고 3개월은 운영 지원을 붙입니다.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 판정 기준 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">판정</p>
+      <h2 class="h2">우리 장비로 되는지.</h2>
+      <p class="lede">상담 전에 다섯 가지만 확인하시면 대부분 답이 나옵니다.</p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>되면 그대로 쓰고, 안 되면 필요한 부분만 바꿉니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">확인</th>
+            <th scope="col">되면</th>
+            <th scope="col">안 되면</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">RAM 8GB 이상</th>
+            <td data-label="되면">서버 역할이 가능합니다</td>
+            <td data-label="안 되면">증설하거나 교체합니다</td>
+          </tr>
+          <tr>
+            <th scope="row">SSD 256GB 이상</th>
+            <td data-label="되면">DB와 백업을 같이 둘 수 있습니다</td>
+            <td data-label="안 되면">SSD를 추가합니다</td>
+          </tr>
+          <tr>
+            <th scope="row">유선랜 포트</th>
+            <td data-label="되면">상시 서버로 적합합니다</td>
+            <td data-label="안 되면">USB 랜 어댑터를 씁니다</td>
+          </tr>
+          <tr>
+            <th scope="row">24시간 전원</th>
+            <td data-label="되면">운영할 수 있습니다</td>
+            <td data-label="안 되면">절전을 끄고 UPS를 붙입니다</td>
+          </tr>
+          <tr>
+            <th scope="row">GPU 8GB 이상</th>
+            <td data-label="되면">소형 모델을 돌릴 수 있습니다</td>
+            <td data-label="안 되면">CPU 추론이나 GPU 서버로 갑니다</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 플랫폼 지원 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">플랫폼</p>
+      <h2 class="h2">무엇에 올릴 수 있나.</h2>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>서버는 윈도우 안의 우분투, 또는 우분투 단독으로 올립니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">플랫폼</th>
+            <th scope="col">서버로</th>
+            <th scope="col">화면으로</th>
+            <th scope="col">비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Windows 11 프로</th>
+            <td data-label="서버로">가능</td>
+            <td data-label="화면으로">가능</td>
+            <td data-label="비고">WSL2 + Ubuntu 조합이 현행 표준입니다</td>
+          </tr>
+          <tr>
+            <th scope="row">Ubuntu 22.04 / 24.04</th>
+            <td data-label="서버로">권장</td>
+            <td data-label="화면으로">가능</td>
+            <td data-label="비고">nginx + systemd + MariaDB</td>
+          </tr>
+          <tr>
+            <th scope="row">Windows Server</th>
+            <td data-label="서버로">상담</td>
+            <td data-label="화면으로">—</td>
+            <td data-label="비고">라이선스 비용이 따로 듭니다</td>
+          </tr>
+          <tr>
+            <th scope="row">macOS</th>
+            <td data-label="서버로">권하지 않음</td>
+            <td data-label="화면으로">가능</td>
+            <td data-label="비고">서버 운영은 라이선스·원격 관리 제약이 있습니다</td>
+          </tr>
+          <tr>
+            <th scope="row">Android (태블릿·PDA)</th>
+            <td data-label="서버로">—</td>
+            <td data-label="화면으로">가능</td>
+            <td data-label="비고">모바일 화면, PDA 앱</td>
+          </tr>
+          <tr>
+            <th scope="row">iOS / iPadOS</th>
+            <td data-label="서버로">—</td>
+            <td data-label="화면으로">가능</td>
+            <td data-label="비고">모바일 화면, 서명·결재</td>
+          </tr>
+          <tr>
+            <th scope="row">Linux 데스크톱</th>
+            <td data-label="서버로">상담</td>
+            <td data-label="화면으로">상담</td>
+            <td data-label="비고">필요한 경우에만 검토합니다</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="small mt-16">
+      서버는 윈도우 안의 우분투, 또는 우분투 단독으로 올립니다. 맥과 아이폰은 화면으로만 씁니다. 서버를 맥으로 두는 구성은 권하지 않습니다.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 서버 관리 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="split split--wide">
+      <div class="reveal">
+        <p class="label">서버 관리</p>
+        <h2 class="h2 mt-12">세팅 뒤에도 같은 사람이 봅니다.</h2>
+        <p class="lede mt-16">
+          설치한 뒤에 무엇이 남는지가 더 중요합니다. 매일 켜져 있는지, 백업이 도는지, 디스크가 차오르는지 봐야 합니다.
+        </p>
+        <p class="lede">
+          셋업 후 3개월은 운영 지원을 붙입니다. 처음 한 달은 전화가 가장 많이 오는 시기라, 그때 같이 정리합니다.
+          그 뒤 월 단위 유지관리를 맡기실지는 쓰시면서 정하시면 됩니다.
+        </p>
+        <div class="mt-24">
+          <a class="btn btn--primary" href="/maintenance/">유지보수 안내</a>
+          <a class="btn btn--ghost" href="/gear/server/">서버 구성 보기</a>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="panel">
+          <p class="panel__title">이런 경우에 서버셋팅을 합니다</p>
+          <ul class="dotlist mt-12">
+            <li>좋은 PC가 한 대 남아 서버로 쓰고 싶다</li>
+            <li>NAS는 있는데 백업이 제대로 도는지 모르겠다</li>
+            <li>로컬 AI를 한번 돌려 보고 싶다. 장비는 아직 정하지 않았다</li>
+            <li>직원이 쓰던 PC를 새 사람에게 넘기면서 설정을 정리해야 한다</li>
+            <li>단말 10대를 같은 화면으로 맞춰야 한다</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">자주 묻는 것</p>
+      <h2 class="h2">다섯 가지만 확인해 주세요.</h2>
+    </header>
+
+        <div class="faq">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1">
+          원격으로만 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-1"><p>대부분 원격으로 됩니다. 현장 장비를 직접 연결해야 하거나 망이 막혀 있으면 방문 세팅으로 갑니다. 방문은 1일 30만 원에 출장비를 더합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2">
+          이미 쓰는 서버도 세팅해 주나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-2"><p>됩니다. 지금 상태를 먼저 확인하고, 데이터를 옮기지 않고 설정만 정리하는 것도 가능합니다. 다만 운영 중인 서버는 중단 시간을 먼저 정하고 진행합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3">
+          맥이나 맥미니도 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-3"><p>화면용으로는 됩니다. 서버로 두는 구성은 라이선스와 원격 관리 제약 때문에 권하지 않습니다. 맥에서 윈도우·우분투 가상 환경을 쓰는 정도는 상담합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4">
+          서버 없이도 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-4"><p>됩니다. PC 한 대에 DB와 앱을 올려 소규모로 운영할 수 있습니다. 다만 24시간 전원과 백업은 따로 챙겨야 합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5">
+          기존 데이터는 어떻게 옮기나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-5"><p>엑셀과 기존 DB를 읽어 항목을 맞춰 옮깁니다. 양과 형태에 따라 1~3일 걸리고, 옮긴 뒤 대조표를 드립니다.</p></div>
+      </div>
+    </div>
+</div>
+</section>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="서버셋팅 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">서버셋팅</p>
+      <p class="pcta__price">30만 원부터<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+
+

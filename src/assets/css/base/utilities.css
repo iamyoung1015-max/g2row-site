@@ -1,0 +1,21 @@
+/* =========================== 유틸 =========================== */
+.mt-0 { margin-top: 0 !important; }
+.mt-8 { margin-top: 8px; }
+.mt-12 { margin-top: 12px; }
+.mt-16 { margin-top: 16px; }
+.mt-20 { margin-top: 20px; }
+.mt-24 { margin-top: 24px; }
+.mt-32 { margin-top: 32px; }
+.mt-40 { margin-top: 40px; }
+.center { text-align: center; }
+.mx-auto { margin-inline: auto; }
+.text-muted { color: var(--muted); }
+.nowrap { white-space: nowrap; }
+.divider { height: 1px; background: var(--line); border: 0; margin-block: clamp(28px, 3.4vw, 46px); }
+.note-box {
+  padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px;
+  background: #fbfcfe; font-size: 14.5px; line-height: 1.66; color: var(--muted);
+}
+.note-box b { color: var(--navy-800); }
+.note-box--warn { background: #fdf8f4; border-color: #f0dfd2; }
+

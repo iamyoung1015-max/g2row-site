@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* G2ROW 스타일 목차 — 이 순서대로 합쳐져 site.<해시>.css 한 파일이 된다 (tools/build.py). */
+/* 새 CSS 파일을 만들면 여기에 @import 를 추가해야 한다(빠지면 빌드가 멈춤). 뒤에 있을수록 우선 적용. */
+/* overrides/ 는 날짜별로 앞 규칙을 덮어쓴 층이다. 순서를 바꾸면 화면이 달라진다. */
+
+/* 사이트 머리 주석 · Pretendard 자체 호스팅 */
+@import "base/fonts.css";
+
+/* 디자인 변수 (색·간격·글자) */
+@import "base/tokens.css";
+
+/* 초기화 · 기본 글자 */
+@import "base/reset.css";
+
+/* 상단바 */
+@import "layout/header.css";
+
+/* 버튼 */
+@import "components/buttons.css";
+
+/* 섹션 틀 */
+@import "layout/section.css";
+
+/* 홈 히어로 3장 롤링 */
+@import "pages/home-hero.css";
+
+/* 숫자 스트립 */
+@import "components/stats.css";
+
+/* 카드 그리드 */
+@import "components/cards.css";
+
+/* 절차 */
+@import "components/steps.css";
+
+/* 표 */
+@import "components/table.css";
+
+/* 가격 카드 */
+@import "components/pricing.css";
+
+/* 강조 패널 */
+@import "components/panel.css";
+
+/* FAQ */
+@import "components/faq.css";
+
+/* 목록 */
+@import "components/lists.css";
+
+/* 계산기 */
+@import "components/calc.css";
+
+/* 폼 */
+@import "components/form.css";
+
+/* 영상 */
+@import "components/video.css";
+
+/* CTA 밴드 */
+@import "components/cta-band.css";
+
+/* 2단 레이아웃 */
+@import "layout/split.css";
+
+/* 푸터 */
+@import "layout/footer.css";
+
+/* 페이드 등장 */
+@import "base/reveal.css";
+
+/* 유틸 */
+@import "base/utilities.css";
+
+/* 탭 · 상품 카드 */
+@import "components/tabs.css";
+
+/* 우측 하단 TOP · 도입문의 · AI 상담 버튼 */
+@import "components/fab.css";
+
+/* 써니 대화창 */
+@import "components/sunny.css";
+
+/* 안내서 받기 모달 */
+@import "components/brochure.css";
+
+/* 반응형 (화면 폭별 덮어쓰기) */
+@import "layout/responsive.css";
+
+/* 써니 오피스 상세 (12-05) */
+@import "pages/sunny-office.css";
+
+/* 랜딩·교육 개편 (12-05) */
+@import "pages/landing-education.css";
+
+/* 솔루션 몰 상태 배지·상세 */
+@import "components/solution-badge.css";
+
+/* 잡지형 사진 지면 (12-06) */
+@import "pages/editorial.css";
+
+/* 업종별 표준 솔루션 6종 (12-06) */
+@import "pages/industry-solutions.css";
+
+/* 12-07 IA 1차 개편 — 메뉴 5칸·드롭다운·목록 카드·진열대 */
+@import "overrides/1207-ia.css";
+
+/* 12-07 상품 상세 표준 템플릿·하단 고정 CTA */
+@import "overrides/1207-product-detail.css";
+
+/* 12-07 3차 — 본문 16px 하한 */
+@import "overrides/1207-type-scale.css";
+
+/* 12-07 AX 사례집 신설·랜딩 디테일 */
+@import "overrides/1207-landing-detail.css";
+
+/* 12-08 인라인 style 에서 옮긴 규칙 (항상 맨 뒤) */
+@import "overrides/1208-csp-inline.css";

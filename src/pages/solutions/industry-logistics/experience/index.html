@@ -1,0 +1,388 @@
+<!--meta
+{
+  "path": "/solutions/industry-logistics/experience/",
+  "title": "수산·물류·콜드체인 체험 — 더미 데이터로 3단계 체험 | G2ROW",
+  "desc": "수산·물류·콜드체인 표준기능 체크리스트·대시보드·현장 입력·AI 비서·예상 견적을 로그인 없이 체험하는 화면입니다. 모든 데이터는 더미이며 입력은 저장되지 않습니다.",
+  "nav": "solutions",
+  "bodyclass": "exp-page",
+  "noindex": true,
+  "extra": "exp"
+}
+-->
+<section class="exp-top">
+  <div class="exp-wrap exp-top__inner">
+    <nav class="pdp-tabs" aria-label="업종별 솔루션">
+      <a href="/solutions/industry-logistics/">개요</a>
+      <a href="/solutions/industry-logistics/experience/" aria-current="page">화면 체험</a>
+    </nav>
+    <div class="exp-top__row">
+      <p class="exp-top__badge">체험 모드 · 더미 데이터</p>
+      <p class="exp-top__meta">입력한 내용은 저장되지 않습니다 · 로그인 없이 · 고객사 실데이터 아님</p>
+    </div>
+    <nav class="exp-switch" aria-label="업종 전환">
+          <a href="/solutions/industry-testing/experience/"><span>01</span>시험·검사·인증기관</a>
+          <a href="/solutions/industry-food/experience/"><span>02</span>식품·K-푸드 제조</a>
+          <a href="/solutions/industry-metal/experience/"><span>03</span>금속·가공 제조</a>
+          <a href="/solutions/industry-auto/experience/"><span>04</span>자동차부품 제조</a>
+          <a href="/solutions/industry-logistics/experience/" aria-current="page"><span>05</span>수산·물류·콜드체인</a>
+          <a href="/solutions/industry-service/experience/"><span>06</span>B2B 장비·유지관리 서비스</a>
+    </nav>
+  </div>
+</section>
+
+<div class="exp-wrap exp-hero">
+  <p class="exp-hero__eyebrow">05 · 업종별 표준 체험</p>
+  <h1 class="exp-hero__title">수산·물류·콜드체인 · 이렇게 돌아갑니다</h1>
+  <p class="exp-hero__desc">입고 검수·로케이션·온도 기록·피킹·출고·배송 추적을 현장 단말 하나로 처리합니다. 위판장·냉장창고처럼 손이 젖은 현장에서 찍고 바로 반영되는 구성입니다. 상단 탭에서 다른 업종으로 바로 넘어갈 수 있습니다.</p>
+  <ul class="exp-hero__flow">
+<li>입고·검수(온도)</li><li>로케이션 적재</li><li>보관(냉장·냉동)</li><li>피킹</li><li>출고·배송</li><li>반품</li>
+  </ul>
+</div>
+
+<div class="exp-wrap exp-stage">
+
+  <!-- ============================ STEP 1 -->
+  <section class="exp-sec" id="step1" aria-labelledby="step1-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">1</span>
+      <div>
+        <h2 class="exp-sec__title" id="step1-t">표준기능 체크리스트</h2>
+        <p class="exp-sec__desc">이 업종에서 필요한 화면만 켜 두세요. 켠 만큼 STEP 3의 예상 구성과 기간이 바뀝니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <button class="btn btn--ghost btn--sm" type="button" id="exp-reset">초기화</button>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="exp-check">
+          <label class="exp-check__item" data-name="입출고·재고" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-0" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">입출고·재고</span>
+              <span class="exp-check__desc">현장에서 찍은 입출고가 재고에 바로 반영됩니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="로케이션" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-1" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">로케이션</span>
+              <span class="exp-check__desc">구역·선반·칸까지 나눠 피킹 동선을 만듭니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="바코드·QR·라벨" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-2" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">바코드·QR·라벨</span>
+              <span class="exp-check__desc">라벨을 발행하고 단말로 찍어 확인합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="온도 기록·이탈 알림" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-3" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">온도 기록·이탈 알림</span>
+              <span class="exp-check__desc">칸·설비별 온도를 남기고 이탈 시 알립니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="유통기한·선입선출" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-4" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">유통기한·선입선출</span>
+              <span class="exp-check__desc">먼저 들어온 것부터 나가게 지시합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="피킹·출고" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="logistics-5" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">피킹·출고</span>
+              <span class="exp-check__desc">피킹 리스트를 만들고 출고 확인까지 한 번에.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="배송 추적" data-group="opt" data-price="+180만 원~" data-add="180" data-weeks="1">
+            <input type="checkbox" value="logistics-6" data-default="0">
+            <span>
+              <span class="exp-check__name">배송 추적</span>
+              <span class="exp-check__desc">출고 후 배송 상태와 반품을 붙입니다.</span>
+              <span class="exp-check__tag" data-g="opt">선택 · +180만 원~</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="2인1조 편성·검사" data-group="dev" data-price="맞춤 견적" data-add="0" data-weeks="2">
+            <input type="checkbox" value="logistics-7" data-default="0">
+            <span>
+              <span class="exp-check__name">2인1조 편성·검사</span>
+              <span class="exp-check__desc">조 편성표와 검사 배정을 현장에서 봅니다.</span>
+              <span class="exp-check__tag" data-g="dev">추가 개발 · 맞춤</span>
+            </span>
+          </label>
+      </div>
+      <div class="exp-checkbar">
+        <p class="exp-checkbar__count">선택 <b id="bar-count">0</b>개</p>
+        <div class="exp-checkbar__facts" id="bar-facts"></div>
+        <button class="btn btn--navy btn--sm" type="button" id="bar-quote">예상 구성 보기</button>
+      </div>
+      <p class="exp-tip"><b>왜 체크부터 하나요</b> — 같은 업종이라도 지금 필요한 화면은 다릅니다. 체크한 목록을 상담에 그대로 가져가면, 범위를 처음부터 다시 묻지 않아도 됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 2 -->
+  <section class="exp-sec" id="step2" aria-labelledby="step2-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">2</span>
+      <div>
+        <h2 class="exp-sec__title" id="step2-t">실제 시스템 미니 화면</h2>
+        <p class="exp-sec__desc">대시보드 · 입출고·피킹 처리 · AI 비서 3개 탭이 실제로 전환됩니다. 행을 누르고, 입력해 보세요.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <span class="chip">왼쪽 메뉴도 눌러집니다</span>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="app">
+        <div class="app__bar">
+          <span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="app__name">수산·물류·콜드체인 · 표준 시스템 (축소판)</span>
+          <span class="app__tag">DEMO</span>
+        </div>
+        <div class="app__body">
+          <div class="app__side">
+            <p class="app__side-title">MENU</p>
+            <button class="app__sideitem" type="button" data-tab="dashboard" aria-selected="true"><i aria-hidden="true"></i>대시보드</button>
+            <button class="app__sideitem" type="button" data-tab="field" aria-selected="false"><i aria-hidden="true"></i>입출고·피킹 처리</button>
+            <button class="app__sideitem" type="button" data-tab="ai" aria-selected="false"><i aria-hidden="true"></i>AI 비서</button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>기준정보<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>통계<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>설정<small>준비</small></button>
+          </div>
+          <div class="app__main">
+            <div class="app__tabs" role="tablist" aria-label="화면 선택">
+              <button class="app__tab" type="button" role="tab" data-tab="dashboard" aria-selected="true" id="tab-dashboard" aria-controls="panel-dashboard">대시보드</button>
+              <button class="app__tab" type="button" role="tab" data-tab="field" aria-selected="false" id="tab-field" aria-controls="panel-field">입출고·피킹 처리</button>
+              <button class="app__tab" type="button" role="tab" data-tab="ai" aria-selected="false" id="tab-ai" aria-controls="panel-ai">AI 비서</button>
+            </div>
+
+            <!-- 대시보드 -->
+            <div class="app__view" data-panel="dashboard" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0">
+              <div class="app__crumb"><b>대시보드</b><span>2026-12-06 (일) 07:40 기준</span><span class="st st--ok">정상</span></div>
+              <div class="d-kpi">
+              <div class="d-kpi__card" data-tone="info">
+                <p class="d-kpi__label">재고</p>
+                <p class="d-kpi__value">1,842<small>건</small></p>
+                <p class="d-kpi__sub">3개 구역</p>
+              </div>
+              <div class="d-kpi__card" data-tone="warn">
+                <p class="d-kpi__label">온도 이탈</p>
+                <p class="d-kpi__value">1<small>건</small></p>
+                <p class="d-kpi__sub">새벽 02:40</p>
+              </div>
+              <div class="d-kpi__card">
+                <p class="d-kpi__label">오늘 출고</p>
+                <p class="d-kpi__value">48<small>건</small></p>
+                <p class="d-kpi__sub">잔여 12</p>
+              </div>
+              <div class="d-kpi__card" data-tone="warn">
+                <p class="d-kpi__label">기한 임박</p>
+                <p class="d-kpi__value">6<small>건</small></p>
+                <p class="d-kpi__sub">D-2 이내</p>
+              </div>
+              </div>
+              <div class="d-2col">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">구역별 적재율(%)</span></div>
+                  <div class="panel__body">
+                    <div class="bars">
+                  <div class="bar"><span class="bar__label">A 냉장</span><span class="bar__track"><span class="bar__fill" data-w="82.0"></span></span><span class="bar__val">82</span></div>
+                  <div class="bar"><span class="bar__label">B 냉동</span><span class="bar__track"><span class="bar__fill" data-w="64.0"></span></span><span class="bar__val">64</span></div>
+                  <div class="bar"><span class="bar__label">C 상온</span><span class="bar__track"><span class="bar__fill" data-w="41.0"></span></span><span class="bar__val">41</span></div>
+                  <div class="bar"><span class="bar__label">D 냉동</span><span class="bar__track"><span class="bar__fill" data-w="91.0"></span></span><span class="bar__val">91</span></div>
+                  <div class="bar"><span class="bar__label">E 검수</span><span class="bar__track"><span class="bar__fill" data-w="22.0"></span></span><span class="bar__val">22</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">알림</span><span class="panel__sub">오늘</span></div>
+                  <div class="panel__body">
+                    <div class="alerts">
+                  <div class="alert" data-level="bad"><span class="alert__dot"></span><span class="alert__text">B-냉동 02:40~03:20 12.8℃ (기준 ≤ -18℃) — 영향 로트 4건</span><span class="alert__time">03:20</span></div>
+                  <div class="alert" data-level="warn"><span class="alert__dot"></span><span class="alert__text">기한 임박 6건 — 오늘 출고 우선순위 반영 필요</span><span class="alert__time">07:05</span></div>
+                  <div class="alert" data-level="ok"><span class="alert__dot"></span><span class="alert__text">A 냉장 입고 12건 검수 완료 (온도 전수 적합)</span><span class="alert__time">07:30</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel mt-12">
+                <div class="panel__head"><span class="panel__title">오늘 처리할 일</span><span class="panel__sub">샘플 데이터</span></div>
+                <div class="exp-tablewrap">
+                  <table class="exp-table">
+                    <caption>표시된 회사·번호는 모두 예시(더미)입니다.</caption>
+                    <thead><tr><th scope="col">작업</th><th scope="col">품목</th><th scope="col">로케이션</th><th scope="col">수량</th><th scope="col">상태</th><th scope="col">시각</th></tr></thead>
+                    <tbody>
+                  <tr><td data-label="작업" class="strong">출고-1206-18</td><td data-label="품목">샘플 냉동오징어</td><td data-label="로케이션">D-02-3</td><td data-label="수량">120 박스</td><td data-label="상태"><span class="st st--run">진행</span></td><td data-label="시각">07:20</td></tr>
+                  <tr><td data-label="작업" class="strong">입고-1206-31</td><td data-label="품목">샘플 냉장어묵</td><td data-label="로케이션">A-05-1</td><td data-label="수량">80 박스</td><td data-label="상태"><span class="st st--ok">완료</span></td><td data-label="시각">07:35</td></tr>
+                  <tr><td data-label="작업" class="strong">출고-1206-17</td><td data-label="품목">샘플 냉동새우</td><td data-label="로케이션">B-01-2</td><td data-label="수량">64 박스</td><td data-label="상태"><span class="st st--ok">완료</span></td><td data-label="시각">06:50</td></tr>
+                  <tr><td data-label="작업" class="strong">피킹-1206-09</td><td data-label="품목">샘플 냉장소시지</td><td data-label="로케이션">A-03-4</td><td data-label="수량">200 ea</td><td data-label="상태"><span class="st st--wait">대기</span></td><td data-label="시각">—</td></tr>
+                  <tr><td data-label="작업" class="strong">반품-1206-02</td><td data-label="품목">샘플 냉동만두</td><td data-label="로케이션">B-04-1</td><td data-label="수량">12 박스</td><td data-label="상태"><span class="st st--bad">보류</span></td><td data-label="시각">06:10</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- 현장 입력 -->
+            <div class="app__view" data-panel="field" role="tabpanel" id="panel-field" aria-labelledby="tab-field" tabindex="0" hidden>
+              <div class="app__crumb"><b>입출고·피킹 처리</b><span>행을 누르면 오른쪽에 상세가 열립니다</span><span class="st st--run">입력 체험</span></div>
+              <div class="field-bar">
+                <button class="filter" type="button" data-filter="전체" aria-pressed="true">전체 <small>6</small></button>
+                <button class="filter" type="button" data-filter="대기" aria-pressed="false">대기</button>
+                <button class="filter" type="button" data-filter="진행" aria-pressed="false">진행</button>
+                <button class="filter" type="button" data-filter="완료" aria-pressed="false">완료</button>
+                <button class="filter" type="button" data-filter="보류" aria-pressed="false">보류</button>
+                <span class="field-bar__note">새로고침하면 처음 상태로 돌아갑니다</span>
+              </div>
+              <div class="field-grid">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">입출고·피킹 처리</span><span class="panel__sub">6건 · 2026-12-06</span></div>
+                  <div class="exp-tablewrap">
+                    <table class="exp-table" id="field-table">
+                      <thead><tr><th scope="col" data-key="id">작업번호</th><th scope="col" data-key="item">품목·로케이션</th><th scope="col" data-key="value" class="num">수량</th><th scope="col" data-key="std">온도</th><th scope="col" data-key="judge">확인</th><th scope="col" data-key="status">상태</th></tr></thead>
+                      <tbody>
+                <tr data-status="진행"><td data-label="작업번호"><button class="rowbtn" type="button">출고-1206-18</button></td><td data-label="품목·로케이션">냉동오징어 · D-02-3</td><td class="num" data-label="수량">120/120</td><td data-label="온도">-19.2℃</td><td data-label="확인"><span class="st st--ok">정상</span></td><td data-label="상태" data-col="status"><span class="st st--run">진행</span></td></tr>
+                <tr data-status="완료"><td data-label="작업번호"><button class="rowbtn" type="button">입고-1206-31</button></td><td data-label="품목·로케이션">냉장어묵 · A-05-1</td><td class="num" data-label="수량">80/80</td><td data-label="온도">3.1℃</td><td data-label="확인"><span class="st st--ok">정상</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                <tr data-status="대기"><td data-label="작업번호"><button class="rowbtn" type="button">피킹-1206-09</button></td><td data-label="품목·로케이션">냉장소시지 · A-03-4</td><td class="num" data-label="수량">0/200</td><td data-label="온도">2.8℃</td><td data-label="확인"><span class="st st--mute">—</span></td><td data-label="상태" data-col="status"><span class="st st--wait">대기</span></td></tr>
+                <tr data-status="완료"><td data-label="작업번호"><button class="rowbtn" type="button">출고-1206-17</button></td><td data-label="품목·로케이션">냉동새우 · B-01-2</td><td class="num" data-label="수량">64/64</td><td data-label="온도">-20.1℃</td><td data-label="확인"><span class="st st--ok">정상</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                <tr data-status="보류"><td data-label="작업번호"><button class="rowbtn" type="button">반품-1206-02</button></td><td data-label="품목·로케이션">냉동만두 · B-04-1</td><td class="num" data-label="수량">12</td><td data-label="온도">-12.4℃</td><td data-label="확인"><span class="st st--bad">이탈</span></td><td data-label="상태" data-col="status"><span class="st st--bad">보류</span></td></tr>
+                <tr data-status="완료"><td data-label="작업번호"><button class="rowbtn" type="button">입고-1206-30</button></td><td data-label="품목·로케이션">냉장두부 · A-02-2</td><td class="num" data-label="수량">120/120</td><td data-label="온도">4.0℃</td><td data-label="확인"><span class="st st--ok">정상</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div class="fpanel" id="field-detail">
+                  <div class="fpanel__head"><span class="fpanel__title" id="field-detail-title">선택한 건</span><span class="st" id="field-detail-chip">대기</span></div>
+                  <div class="fpanel__body">
+                    <div id="field-detail-body"></div>
+                    <div class="fpanel__acts" id="field-acts">
+            <button class="fbtn" type="button" data-to="완료">처리 확정</button>            <button class="fbtn fbtn--ghost" type="button" data-to="진행">작업 시작</button>            <button class="fbtn fbtn--ghost" type="button" data-to="보류">보류</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <form class="exp-form" id="field-form">
+              <div class="exp-form__f"><label for="f-id">작업</label><select id="f-id" name="id"><option>출고</option><option>입고</option><option>피킹</option></select></div>
+              <div class="exp-form__f"><label for="f-item">품목·로케이션</label><input id="f-item" name="item" type="text" placeholder="예: 냉동오징어 · D-02-3"></div>
+              <div class="exp-form__f"><label for="f-value">수량</label><input id="f-value" name="value" type="text" placeholder="예: 60 박스"></div>
+                <button class="fbtn" type="submit">기록 추가</button>
+              </form>
+              <p class="exp-tip"><b>여기서 해 보세요</b> — 행을 누르면 상세가 열리고, 오른쪽 버튼으로 상태를 바꿀 수 있습니다. 아래 폼에 값을 넣고 [기록 추가]를 누르면 목록 맨 위에 한 건이 생깁니다(저장되지 않습니다).</p>
+            </div>
+
+            <!-- AI 비서 -->
+            <div class="app__view" data-panel="ai" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" tabindex="0" hidden>
+              <div class="app__crumb"><b>AI 비서</b><span>업무 데이터에 질문</span><span class="st st--mute">시뮬레이션</span></div>
+              <div class="ai-chat">
+                <div class="ai-chat__head">
+                  <span class="ai-chat__ava" aria-hidden="true">써</span>
+                  <span class="ai-chat__name">써니 <small>업무 비서 · 시연</small></span>
+                </div>
+                <div class="ai-chat__log" id="ai-log" role="log" aria-live="polite">
+                  <div class="ai-msg">
+                    <span class="ai-chat__ava ai-chat__ava--sm" aria-hidden="true">써</span>
+                    <div class="ai-msg__b">안녕하세요, 물류·콜드체인 업무 비서입니다. 재고·온도·출고에서 궁금한 것을 물어보세요. (시연용 답변입니다)</div>
+                  </div>
+                </div>
+                <div class="ai-presets" role="group" aria-label="예시 질문">
+          <button class="ai-chip" type="button" data-i="0">어제 온도 이탈 언제야?</button>          <button class="ai-chip" type="button" data-i="1">오늘 먼저 나갈 재고는?</button>          <button class="ai-chip" type="button" data-i="2">이 품목 재고 얼마나 남았어?</button>          <button class="ai-chip" type="button" data-i="3">2인1조 편성 보여줘</button>
+                </div>
+                <form class="ai-chat__form" id="ai-form">
+                  <label class="sr-only" for="ai-input">질문 입력</label>
+                  <input id="ai-input" type="text" placeholder="예: 오늘 처리할 일 알려줘" autocomplete="off" maxlength="120">
+                  <button type="submit">보내기</button>
+                </form>
+                <p class="ai-chat__foot">시연용 답변입니다. 실제 AI 비서는 사내 규정·기록을 색인해 근거와 함께 답하고, 판정·발송은 사람이 승인합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 3 -->
+  <section class="exp-sec" id="step3" aria-labelledby="step3-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">3</span>
+      <div>
+        <h2 class="exp-sec__title" id="step3-t">예상 구성 · 견적 요약</h2>
+        <p class="exp-sec__desc">STEP 1에서 체크한 기능으로 계산했습니다. 금액은 범위 예시이고 부가세(VAT) 별도입니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <a class="btn btn--ghost btn--sm" href="#step1">기능 다시 고르기</a>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="quote">
+        <div class="quote__panel">
+          <div class="quote__head">
+            <p class="quote__title">수산·물류·콜드체인 · 구성 요약</p>
+            <p class="quote__sub">체크한 기능 8개 중 선택한 항목</p>
+          </div>
+          <div class="quote__body">
+            <table class="quote-tbl">
+              <thead><tr><th scope="col">기능</th><th scope="col">구분</th><th scope="col" class="num">예상 범위</th></tr></thead>
+              <tbody id="quote-rows"></tbody>
+            </table>
+            <p class="quote__none" id="quote-none" hidden>체크한 기능이 없습니다. STEP 1에서 필요한 화면을 골라 주세요.</p>
+          </div>
+          <div class="quote__sum">
+            <p class="quote__line">기본 패키지 <b id="q-base">—</b></p>
+            <p class="quote__line">선택 모듈 <b id="q-opt">—</b></p>
+            <p class="quote__line">추가 개발 <b id="q-dev">—</b></p>
+            <p class="quote__line">예상 기간 <b id="q-weeks">—</b></p>
+            <p class="quote__line quote__line--big">예상 금액 <b id="q-total">—</b></p>
+          </div>
+          <div class="quote__acts">
+            <a class="btn btn--navy" href="/contact/?topic=ind-logistics">이 구성으로 상담</a>
+            <a class="btn btn--ghost" href="/solutions/industry-logistics/">상세 페이지로</a>
+            <p class="quote__vat">표시 금액은 범위 예시이며 확정 견적은 상담 후 안내합니다. 모든 금액은 부가세(VAT) 별도입니다. 서버·장비는 별도 견적입니다.</p>
+          </div>
+        </div>
+        <div class="exp-side">
+          <div class="exp-side__card">
+            <p class="exp-side__title">상담에서 정하는 것</p>
+            <ul class="exp-side__list">
+              <li><b>지금 쓰는 서식</b> — 엑셀·종이 양식 1~2개면 충분합니다.</li>
+              <li><b>범위 순서</b> — 이번에 옮길 화면과 다음으로 미룰 화면.</li>
+              <li><b>서버·장비</b> — 사내 서버, 미니PC, 클라우드 중 어디에 둘지.</li>
+              <li><b>일정</b> — 착수일과 중간 확인일, 교육일.</li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">이 업종으로 배우기</p>
+            <ul class="exp-side__list">
+              <li>같은 화면으로 실습하는 <b>업종 실무 교육</b>이 있습니다.</li>
+              <li><a class="link-arrow" href="/education/industry-logistics/">교육 과정 보기</a></li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">체험 화면의 원칙</p>
+            <ul class="exp-side__list">
+              <li>모든 회사·사람·번호는 <b>예시(더미)</b>입니다.</li>
+              <li>입력은 브라우저 안에서만 쓰이고 <b>저장되지 않습니다</b>.</li>
+              <li>AI 답변은 <b>미리 만든 시나리오</b>입니다.</li>
+              <li>실제 화면·데이터는 상담 자리에서 따로 보여 드립니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="exp-data">{"slug": "logistics", "name": "수산·물류·콜드체인", "package": {"price": 300, "weeks": [3, 5]}, "ai": {"presets": [{"q": "어제 온도 이탈 언제야?", "a": "B-냉동에서 02:40~03:20(40분) 12.8℃까지 올라갔습니다. 영향 로트는 4건이고, 그중 1건은 06:10에 반품으로 들어왔습니다.", "list": [["B-냉동 · 02:40", "12.8℃", "이탈"], ["영향 로트", "4건", "확인 필요"], ["반품 접수", "1건", "06:10"]]}, {"q": "오늘 먼저 나갈 재고는?", "a": "기한 임박 6건 중 3건이 A 냉장입니다. 선입선출 기준으로 A-03-4 냉장소시지(입고 11-29)가 1순위입니다."}, {"q": "이 품목 재고 얼마나 남았어?", "a": "냉동오징어는 D-02-3에 120박스, B-01-2에 46박스로 총 166박스입니다. 오늘 출고 예정이 120박스입니다."}, {"q": "2인1조 편성 보여줘", "a": "오늘 검사 3건에 조 2개가 배정됐습니다. A조(김·이)는 09:00 입고 검수, B조(박·최)는 11:00 출고 검수입니다.", "note": "이름은 예시(더미)입니다."}], "keywords": [{"k": "온도", "i": 0}, {"k": "재고", "i": 2}, {"k": "출고", "i": 1}, {"k": "조", "i": 3}], "fallback": "이 화면은 시연용입니다. 실제 비서는 입출고·온도·재고 기록을 색인해 근거와 함께 답합니다. 범위와 금액은 [이 구성으로 상담]으로 문의해 주세요."}}</script>
+

@@ -1,0 +1,44 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <p class="footer__brand-name">G<span>2</span>ROW</p>
+        <p class="footer__desc">팩앤롤의 AX 브랜드. 교육에서 시작해 컨설팅·개발·유지보수까지 함께합니다.</p>
+      </div>
+      <div>
+        <h2 class="footer__title">사업</h2>
+        <div class="footer__links">
+{{gen.footer_links.사업}}
+        </div>
+      </div>
+      <div>
+        <h2 class="footer__title">서비스·회사</h2>
+        <div class="footer__links">
+{{gen.footer_links.서비스·회사}}
+        </div>
+      </div>
+      <div>
+        <h2 class="footer__title">연락</h2>
+        <div class="footer__links">
+          <p>{{site.company.region}}</p>
+          <p>{{site.hours}}</p>
+          {{site.channels.kakao@카카오톡 채널|<p class="muted">카카오톡 채널 — 준비 중</p>}}
+          {{site.channels.youtube@유튜브|<p class="muted">유튜브 — 준비 중</p>}}
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        <span>{{site.company.name}} ({{site.company.name_en}})</span>
+        <span>대표 — {{site.company.ceo}}</span>
+        <span>사업자등록번호 — {{site.company.biz_no}}</span>
+        <span>주소 — {{site.company.address}}</span>
+        <span>개인정보 보호책임자 — {{site.company.privacy_officer}}</span>
+        <span class="footer__vat">표시된 모든 금액은 부가세(VAT) 별도입니다.</span>
+      </div>
+      <p>© 2026 G2ROW. All rights reserved.</p>
+    </div>
+    <p class="footer__lic">본 사이트의 서체는 Pretendard(SIL Open Font License 1.1)를 자체 호스팅하여 사용합니다.</p>
+  </div>
+</footer>

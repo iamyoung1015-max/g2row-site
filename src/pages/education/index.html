@@ -1,0 +1,295 @@
+<!--meta
+{
+  "path": "/education/",
+  "title": "교육 — 배운 주에, 내 업무에 씁니다 | G2ROW",
+  "desc": "G2ROW 교육 과정은 대상으로 세 갈래입니다. 기업 실무 10과정(써니 오피스 4주 실무, 초급·고급 4주, 원데이 AX 입문, 데이터 설계·ERP·LIMS·상담 AI·자동화·온톨로지·앱 제작)과 업종별 실무 6과정, 그리고 준비 중인 온라인 입문 과정. 일정과 비용은 상담 후 안내합니다.",
+  "nav": "education",
+  "bodyclass": "page-education"
+}
+-->
+<section class="page-head page-head--list">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><span>교육</span>
+    </nav>
+    <h1 class="page-head__title">배운 주에, 내 업무에 씁니다.</h1>
+    <p class="page-head__desc">하루에 내 업무 하나를 자동화하거나, 4주 동안 우리 회사 시스템 하나를 만들어 가져갑니다.</p>
+    <div class="page-head__meta">
+      <span class="chip chip--solid">기업 실무 10과정</span>
+      <span class="chip">업종별 실무 6과정</span>
+      <span class="chip">입문·스킬(온라인) 준비 중</span>
+      <span class="chip">금액은 모두 부가세 별도</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 과정 목록 — 탭 3 · 배지 · 필터 ===================== -->
+<section class="section" data-tabs data-default="corp">
+  <div class="wrap">
+
+    <div class="tabs" role="tablist" aria-label="교육 대상">
+      <button class="tab" type="button" role="tab" id="tab-intro" aria-controls="panel-intro" aria-selected="false" data-tab="intro">입문·스킬 <small>온라인 · 준비 중</small></button>
+      <button class="tab" type="button" role="tab" id="tab-corp" aria-controls="panel-corp" aria-selected="true" data-tab="corp">기업 실무 <small>10</small></button>
+      <button class="tab" type="button" role="tab" id="tab-industry" aria-controls="panel-industry" aria-selected="false" data-tab="industry">업종별 실무 <small>6</small></button>
+    </div>
+
+    <div class="filters" role="group" aria-label="과정 필터">
+      <span class="filters__label">보기</span>
+      <button class="fchip" type="button" data-filter="all" aria-pressed="true">전체</button>
+      <button class="fchip" type="button" data-filter="online" aria-pressed="false">온라인</button>
+      <button class="fchip" type="button" data-filter="offline" aria-pressed="false">오프라인</button>
+      <button class="fchip" type="button" data-filter="4week" aria-pressed="false">4주</button>
+      <button class="fchip" type="button" data-filter="short" aria-pressed="false">1일·단기</button>
+    </div>
+
+    <!-- ---------- 입문·스킬 (온라인) — 상품 미확정, 자리만 ---------- -->
+    <div id="panel-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro" hidden>
+      <div class="plist-empty">
+        <p class="plist-empty__title">온라인 입문·스킬 과정은 준비 중입니다.</p>
+        <p class="plist-empty__desc">
+          짧게 듣고 바로 쓰는 온라인 과정을 만들고 있습니다.
+          가격과 구성이 정해지면 이 자리에 올립니다.
+        </p>
+        <a class="btn btn--navy" href="/education/?type=corp">기업 실무 과정 보기</a>
+      </div>
+    </div>
+
+    <!-- ---------- 기업 실무 10 ---------- -->
+    <div id="panel-corp" role="tabpanel" aria-labelledby="tab-corp" data-panel="corp">
+      <div class="plist">
+
+        <a class="pcard" href="/sunny-office/" data-tags="offline 4week">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-meeting.jpg" alt="노트북을 사이에 두고 이야기하는 실무자들" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 4주</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">써니 오피스 4주 실무</span>
+            <span class="pcard__desc">업무 AI 비서를 직접 세우고 씁니다. 4주 뒤 우리 회사 시스템 하나를 가져갑니다.</span>
+            <span class="pcard__price">1인 300만 원 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/basic/" data-tags="offline 4week">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-education.jpg" alt="교육장에서 노트북을 펴고 강사의 설명을 듣는 수강생들" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 4주</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">초급 · 4주 기본</span>
+            <span class="pcard__desc">서버와 첫 화면에서 시작해, 4주 동안 내 업무 시스템 하나를 완성합니다.</span>
+            <span class="pcard__price">1인 300만 원 <span>서버 1대·3개월 포함 · 부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/advanced/" data-tags="offline 4week">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-laptop.jpg" alt="책상 위에 놓인 노트북과 노트" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 4주</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">고급 · 4주 심화</span>
+            <span class="pcard__desc">승인·권한·외부 연동으로 두 번째 업무 영역을 붙이고, 인수인계 문서를 남깁니다.</span>
+            <span class="pcard__price">일정·금액은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/ax-beginner/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-workstation.jpg" alt="책상 위에 놓인 모니터와 노트북" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 1일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">AX 입문 — 하루에 내 업무 하나</span>
+            <span class="pcard__desc">AI를 처음 쓰는 실무자가 하루 만에 자기 업무 하나를 자동화해 가져갑니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/data-design/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-desk.jpg" alt="서류와 노트북이 놓인 사무 책상" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 2일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">업무 데이터 설계</span>
+            <span class="pcard__desc">엑셀과 서식을, 담당자가 바뀌어도 같은 값이 나오는 표로 다시 그립니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/erp-lims/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-erp.jpg" alt="업무 대시보드가 떠 있는 모니터와 책상" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 2일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">ERP·LIMS 실무</span>
+            <span class="pcard__desc">의뢰 접수부터 성적서 발급·림스 등록까지, 한 건의 길을 화면에서 따라갑니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/counsel-ai/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-counsel.jpg" alt="헤드셋으로 상담하며 기록하는 상담원" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 2일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">상담 AI 운영</span>
+            <span class="pcard__desc">문의 응대와 견적 연결을 사람과 AI로 나눠 운영합니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/automation/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-maintenance.jpg" alt="서버 랙 앞에서 점검하는 직원" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 2일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">업무 자동화</span>
+            <span class="pcard__desc">흩어진 반복 업무를 하나의 흐름으로 묶어, 확인만 하면 돌아가게 만듭니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/ontology/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-ontology.jpg" alt="유리벽에 붙인 메모를 보며 이야기하는 두 직원" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 2일</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">온톨로지 설계</span>
+            <span class="pcard__desc">사람·설비·제품·업무의 얽힘을 구조로 그려, AI가 회사 맥락을 이해하게 합니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/app-launch/" data-tags="offline short">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-build.jpg" alt="화면을 보며 개발 이야기를 나누는 사람들" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">오프라인 · 5단계</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">비전공자 AI 앱 제작 · 스토어 출시</span>
+            <span class="pcard__desc">코딩 없이 내 앱을 만들어 구글 플레이·애플 앱스토어에 올립니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내</span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- ---------- 업종별 실무 6 ---------- -->
+    <div id="panel-industry" role="tabpanel" aria-labelledby="tab-industry" data-panel="industry" hidden>
+      <div class="plist">
+
+        <a class="pcard" href="/education/industry-testing/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-lab.jpg" alt="실험실에서 시료를 살피는 손" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 10시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">시험·검사·인증기관 실무</span>
+            <span class="pcard__desc">의뢰·시료·시험일지·재시험·성적서·발급대장까지 한 건이 성적서가 되기까지를 만듭니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/industry-food/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-factory.jpg" alt="자동화 생산 라인의 로봇 팔과 설비" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 10시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">식품·K-푸드 스마트해썹</span>
+            <span class="pcard__desc">원료 로트·배합비·CCP·이물·이력추적·회수. 수기 일지와 무엇이 다른지 비교하며 만듭니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/industry-metal/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-workstation.jpg" alt="작업 화면이 여러 개 떠 있는 워크스테이션" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 8시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">금속·가공 MES·설비·불량</span>
+            <span class="pcard__desc">작업지시·공정이동·설비 가동·금형 수명·초중종 검사·불량 코드를 현장 단말로.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/industry-auto/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-building.jpg" alt="해 질 무렵의 사옥 외관" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 8시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">자동차부품 로트·EDI·품질</span>
+            <span class="pcard__desc">차종 BOM·납품 순번·4M 변경·PPAP·SPC·8D를 설명할 수 있는 기록으로 만듭니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/industry-logistics/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-warehouse.jpg" alt="카드박스가 쌓인 창고 랙과 지게차" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 8시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">수산·물류·콜드체인 현장</span>
+            <span class="pcard__desc">입출고·로케이션·라벨·피킹·온도 기록·이탈 대응을 현장 단말로 처리합니다.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+        <a class="pcard" href="/education/industry-service/" data-tags="offline short industry">
+          <span class="pcard__media">
+            <img src="/assets/img/editorial/ed-consulting.jpg" alt="회의실에서 상담하는 두 사람" width="1600" height="1000" loading="lazy" decoding="async">
+            <span class="pcard__badge">업종별 · 8시간</span>
+          </span>
+          <span class="pcard__body">
+            <span class="pcard__title">B2B 장비·유지관리 운영</span>
+            <span class="pcard__desc">상담 요약·견적·설치 일정·장비 이력·유지보수 계약·수금까지 한 흐름으로.</span>
+            <span class="pcard__price">일정·비용은 상담 후 안내 <span>부가세 별도</span></span>
+            <span class="pcard__foot"><span class="btn btn--ghost btn--sm">과정 보기</span></span>
+          </span>
+        </a>
+
+      </div>
+    </div>
+
+    <p class="plist-note">금액은 모두 부가세 별도입니다. 일정·비용이 적힌 과정도 상담에서 최신본으로 다시 안내드립니다.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2 class="cta-band__title">어떤 과정이 맞을지 모르겠다면.</h2>
+      <p class="cta-band__desc">30분이면 충분합니다.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--light" href="/contact/">상담문의</a>
+      <button class="btn btn--onDark" type="button" data-brochure-open>안내서 받기</button>
+    </div>
+  </div>
+</section>
+

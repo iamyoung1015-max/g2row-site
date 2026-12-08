@@ -1,0 +1,147 @@
+/* =========================================================================
+   써니 오피스 상세 페이지 (/sunny-office/) — 2026-12-05
+   기존 토큰·컴포넌트(.section .card .table .steps .faq)를 그대로 쓰고,
+   이 페이지에서만 필요한 배치(히어로·화면 캡처 틀·단계 열 수·회색 자리)만 더한다.
+   ========================================================================= */
+.sunny-hero {
+  background: var(--navy-950); color: #fff;
+  padding-block: clamp(38px, 4.6vw, 64px) clamp(42px, 5vw, 72px);
+  overflow: hidden;
+}
+.sunny-hero__grid {
+  display: grid; gap: clamp(26px, 3.8vw, 52px);
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+  align-items: center;
+}
+.sunny-hero .hero__eyebrow { margin-bottom: 18px; }
+.sunny-hero__title {
+  font-size: clamp(24px, 3.2vw, 38px);
+  line-height: 1.34; letter-spacing: -.04em;
+}
+.sunny-hero__sub {
+  margin-top: 16px; max-width: 46ch;
+  font-size: clamp(15.5px, 1.35vw, 17.5px); line-height: 1.72; color: #cfdcee;
+}
+.sunny-hero .hero__actions { margin-top: 24px; }
+.sunny-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.sunny-fact {
+  display: inline-flex; align-items: baseline; gap: 6px;
+  padding: 7px 13px; border-radius: 999px;
+  border: 1px solid rgba(180, 205, 240, .30); background: rgba(18, 41, 74, .45);
+  font-size: 14.5px; color: #dfeaf9;
+}
+.sunny-fact b { font-weight: 700; color: #fff; }
+.sunny-hero__note { margin-top: 14px; font-size: 14.5px; color: #9fb4cf; line-height: 1.6; }
+.sunny-hero__shot { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.sunny-phone {
+  width: min(100%, 330px); padding: 9px; border-radius: 28px;
+  background: #0a1a2f; border: 1px solid rgba(180, 205, 240, .32);
+  box-shadow: 0 30px 70px -36px rgba(0, 0, 0, .9);
+}
+.sunny-phone__screen {
+  border-radius: 20px; overflow: hidden; background: #fff;
+  max-height: min(560px, 62vh);
+}
+.sunny-phone__screen img { width: 100%; height: auto; }
+.sunny-hero__shot figcaption { font-size: 14.5px; color: #9fb4cf; text-align: center; line-height: 1.5; }
+
+/* 화면 캡처 틀 */
+.sunny-shot { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; }
+.sunny-shot img { width: 100%; height: auto; display: block; }
+.sunny-shot figcaption {
+  padding: 11px 14px; border-top: 1px solid var(--line); background: #fbfcfe;
+  font-size: 14.5px; color: var(--muted); line-height: 1.55;
+}
+.sunny-shot figcaption b { display: block; margin-bottom: 2px; font-size: 14.5px; font-weight: 700; color: var(--navy-800); letter-spacing: -.01em; }
+.sunny-gallery { display: grid; gap: clamp(14px, 1.8vw, 22px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* 데스크톱은 네 장을 같은 비율로 맞춰 줄을 정렬한다. 휴대폰 화면은 위쪽을 잘라 쓴다(히어로에 전체 화면이 있다). */
+@media (min-width: 701px) {
+  .sunny-gallery .sunny-shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; }
+}
+
+/* 무엇인가 — 5항목과 콘솔 화면을 나란히 (좌 좁게 · 우 넓게) */
+.sunny-what { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
+.sunny-what .sunny-def { gap: 15px; }
+.sunny-what .sunny-def b { font-size: 16px; }
+.sunny-what .sunny-def p { font-size: 14.8px; }
+
+/* 단계 — 기존 .steps 의 열 수만 바꾼다 */
+.sunny-steps--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.sunny-steps--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* 정의 5항목 (번호 + 제목 + 한 문장) */
+.sunny-def { display: grid; gap: 16px; counter-reset: sdef; }
+.sunny-def > li { position: relative; padding-left: 42px; }
+.sunny-def > li::before {
+  counter-increment: sdef; content: counter(sdef);
+  position: absolute; left: 0; top: 1px; width: 28px; height: 28px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; background: var(--blue-050); color: var(--blue-700);
+  font-size: 14.5px; font-weight: 800;
+}
+.sunny-def b { display: block; margin-bottom: 3px; font-size: 16.5px; font-weight: 700; letter-spacing: -.02em; color: var(--navy-800); }
+.sunny-def p { font-size: 15.2px; line-height: 1.7; color: var(--ink-soft); }
+
+/* 지표 카드 4개 */
+.sunny-stats--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* 회색 자리 (추천 장비 — 준비 중) */
+.sunny-pending {
+  display: flex; flex-direction: column; justify-content: center; gap: 6px;
+  min-height: 120px; padding: 18px 20px;
+  border: 1px dashed var(--line-strong); border-radius: var(--radius);
+  background: #f4f6fa; color: var(--muted); font-size: 14.5px; line-height: 1.6;
+}
+.sunny-pending b { font-size: 16px; font-weight: 700; color: var(--navy-800); }
+
+/* 가격 표 — 마지막 열을 읽기 쉽게 */
+.sunny-table .table td:last-child { font-weight: 700; color: var(--navy-800); }
+.sunny-table .table tbody th[scope="rowgroup"] { background: #fbfcfe; color: var(--blue-700); font-size: 14.5px; vertical-align: middle; }
+
+/* 배포 도식 */
+.sunny-diagram { margin: 0; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: #fbfcfe; }
+.sunny-diagram svg { width: 100%; height: auto; display: block; }
+.sunny-diagram figcaption { margin-top: 8px; font-size: 14.5px; color: var(--muted); line-height: 1.55; }
+
+@media (max-width: 1080px) {
+  .sunny-hero__grid { grid-template-columns: minmax(0, 1fr); }
+  .sunny-phone__screen { max-height: none; }
+  .sunny-what { grid-template-columns: minmax(0, 1fr); }
+  .sunny-steps--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sunny-stats--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+  .sunny-hero { padding-block: 30px 40px; }
+  .sunny-hero__title { font-size: clamp(23px, 6.4vw, 28px); }
+  .sunny-hero .hero__actions .btn { width: 100%; }
+  .sunny-gallery { grid-template-columns: minmax(0, 1fr); }
+  .sunny-steps--5, .sunny-steps--3 { grid-template-columns: minmax(0, 1fr); }
+  .sunny-stats--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sunny-def > li { padding-left: 38px; }
+}
+
+@media print {
+  .sunny-hero { background: #fff; color: #000; }
+  .sunny-phone { display: none; }
+}
+
+/* 메인 — 대표 상품(써니 오피스) 카드 : 기존 .card 규격에 2단 배치만 더한다 */
+.sunny-pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  gap: clamp(20px, 3vw, 36px); align-items: center;
+}
+.sunny-pick .card__desc { max-width: 54ch; }
+.sunny-pick__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.sunny-pick__shot { width: 100%; }
+@media (max-width: 900px) {
+  .sunny-pick { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 상단 메뉴 — 「써니 오피스」 한 칸이 늘어 중간 폭에서도 겹치지 않게 간격만 줄인다 */
+@media (max-width: 1080px) {
+  .nav { gap: 13px; }
+  .nav__link { font-size: 15.5px; }
+}
+

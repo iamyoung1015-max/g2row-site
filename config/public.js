@@ -6,7 +6,7 @@ window.G2ROW_CONFIG = {
   // 교육·솔루션 안내서 PDF 주소. 파일만 바꿔 넣으면 사이트는 그대로 새 파일을 내려준다.
   BROCHURE_URL: "/assets/docs/g2row-ax-guide.pdf",
   // 안내서 이름(모달·다운로드 버튼에 표시)
-  BROCHURE_TITLE: "AX 교육·솔루션 안내서 (초안)",
+  BROCHURE_TITLE: "AX 안내서 — 교육 16 · 업종별 솔루션 6 · 장비 7 · 서비스 3",
   // 유튜브 채널 주소 (예: "https://www.youtube.com/@g2row")
   YOUTUBE_CHANNEL_URL: "",
   // 홍보 영상 ID (예: "dQw4w9WgXcQ" — 주소의 watch?v= 뒤 값)

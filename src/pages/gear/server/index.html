@@ -1,0 +1,554 @@
+<!--meta
+{
+  "path": "/gear/server/",
+  "title": "서버 — 10만 원대부터 4,000만 원대까지 7단 구성 | G2ROW",
+  "desc": "가격대별 서버 7단. 라즈베리파이 10만 원대, N100 미니PC 50만 원대, i5·i7 서버 100~300만 원대, GPU 서버 500만~8,000만 원대(음성·32B·70B). 예상 견적·부가세 별도, 설치·유지관리 포함.",
+  "nav": "hardware",
+  "bodyclass": "page-gear"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><a href="/gear/">장비</a><span aria-hidden="true">/</span><span>서버</span>
+    </nav>
+    <h1 class="page-head__title">사내 AI를 돌리는 서버.</h1>
+    <p class="page-head__desc">
+      10만 원대 보드부터 4,000만 원대 70B 서버까지, 가격대와 인원으로 나눴습니다.
+      금액은 예상 견적입니다.
+    </p>
+    <div class="page-head__meta">
+      <span class="chip">가격대 7단</span>
+      <span class="chip">설치·튜닝 2~3일</span>
+      <span class="chip">데이터는 사무실 안에서</span>
+      <span class="chip">예상 견적</span>
+    </div>
+
+    <nav class="catnav" aria-label="장비 카테고리">
+      <ul>
+        <li><a href="/gear/server/" aria-current="page">서버</a></li>
+        <li><a href="/gear/pc/">PC·워크스테이션</a></li>
+        <li><a href="/gear/laptop/">노트북</a></li>
+        <li><a href="/gear/tablet-mobile/">태블릿·모바일</a></li>
+        <li><a href="/gear/pda/">PDA</a></li>
+        <li><a href="/gear/network/">네트워크·주변기기</a></li>
+              </ul>
+    </nav>
+
+    <div class="sol-cta">
+      <a class="btn btn--navy" href="/contact/?item=gear-server">상담 신청</a>
+      <a class="btn btn--ghost" href="/gear/">장비 전체 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-plate" aria-label="현장 사진">
+  <div class="wrap">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-server.jpg" alt="데이터센터 랙에 장착된 GPU 서버의 전면" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>서버</b><span>GPU 서버는 드라이버와 모델까지 올려서 넘깁니다.</span></figcaption>
+      </figure>
+  </div>
+</section>
+
+<!-- ed:end -->
+
+<!-- D-2 핵심 3줄 — 대상 / 기간·규모 / 가격. 값은 각 페이지 meta(F_TARGET·F_SCALE·F_PRICE·F_NOTE)에서 온다 -->
+<section class="pfacts" aria-label="상품 요약">
+  <div class="wrap">
+    <dl class="pfacts__grid">
+      <div class="pfacts__cell">
+        <dt>대상</dt>
+        <dd>사내 AI를 돌리는 곳</dd>
+      </div>
+      <div class="pfacts__cell">
+        <dt>기간·규모</dt>
+        <dd>가격대 7단</dd>
+      </div>
+      <div class="pfacts__cell pfacts__cell--price">
+        <dt>가격</dt>
+        <dd>12만 원부터</dd>
+      </div>
+    </dl>
+    <p class="pfacts__note">표시 금액은 예상 견적입니다.</p>
+  </div>
+</section>
+
+
+<!-- ===================== 가격대 7단 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">가격대</p>
+      <h2 class="h2">일곱 단으로 나눴습니다.</h2>
+      <p class="lede">
+        아래로 갈수록 GPU가 커집니다. 5~7단은 기존 3단(음성 전용·업무 비서·대규모)과 같은 구성이고,
+        이번에 1~4단 저가 구간을 더했습니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>예상 견적입니다. 5~7단은 설치·튜닝비를 따로 적습니다. 확정 견적은 상담 후 제시합니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">단·가격대</th>
+            <th scope="col">모델 예시</th>
+            <th scope="col">핵심 사양</th>
+            <th scope="col">동시 사용 (예상)</th>
+            <th scope="col">예상 견적</th>
+            <th scope="col">이런 고객에게</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">S1 · 10만 원대</th>
+            <td data-label="모델 예시">라즈베리파이 4B 2GB, 제로 2 W 키트, 남는 미니PC</td>
+            <td data-label="핵심 사양">ARM 4코어 · 2GB · SD 32GB · 1GbE</td>
+            <td data-label="동시 사용">1명</td>
+            <td data-label="예상 견적">12만~20만 원 (장비만)</td>
+            <td data-label="이런 고객에게">예산 없이 먼저 확인하려는 곳, 교육 실습</td>
+          </tr>
+          <tr>
+            <th scope="row">S2 · 50만 원대</th>
+            <td data-label="모델 예시">N100 미니PC 16GB/512GB</td>
+            <td data-label="핵심 사양">4코어 · 16GB · NVMe 512GB · 윈도우 11 프로</td>
+            <td data-label="동시 사용">1~3명</td>
+            <td data-label="예상 견적">30만~55만 원 (장비)</td>
+            <td data-label="이런 고객에게">5인 이하 첫 시스템, 알림·문서 서버</td>
+          </tr>
+          <tr>
+            <th scope="row">S3 · 100만 원 미만</th>
+            <td data-label="모델 예시">MSI Cubi NUC N150 16GB/512GB</td>
+            <td data-label="핵심 사양">4코어 · 16GB · 512GB · 2.5G+1G 듀얼랜 · 0.55L</td>
+            <td data-label="동시 사용">1~3명</td>
+            <td data-label="예상 견적">81만 원~ (장비 확인가)</td>
+            <td data-label="이런 고객에게">사무실 5~10인, 조용한 자리, 망 분리</td>
+          </tr>
+          <tr>
+            <th scope="row">S4 · 300만 원대</th>
+            <td data-label="모델 예시">HP 프로 타워 280 G9R i7-14700 64GB/2TB<br><span class="small">대안 i5-14400 32GB/1TB (200만 원대)</span></td>
+            <td data-label="핵심 사양">20코어 · 64GB · 2TB · 윈도우 11 프로 · 3년 보증</td>
+            <td data-label="동시 사용">10~20명</td>
+            <td data-label="예상 견적">308만 원~ (장비 확인가)</td>
+            <td data-label="이런 고객에게">20~30인, ERP·WMS 운영, 서버 담당자가 없는 곳</td>
+          </tr>
+          <tr>
+            <th scope="row">S5 · 500만~900만 원</th>
+            <td data-label="모델 예시">GPU 서버 (음성 전용)</td>
+            <td data-label="핵심 사양">L4 24GB 또는 RTX 4090 24GB 1장 · 64GB · 2TB · 750W</td>
+            <td data-label="동시 사용">1~2명</td>
+            <td data-label="예상 견적">500만~900만 원</td>
+            <td data-label="이런 고객에게">상담 녹취·요약, 전화 응대 자동화</td>
+          </tr>
+          <tr>
+            <th scope="row">S6 · 1,500만 원대</th>
+            <td data-label="모델 예시">GPU 서버 (32B 업무 비서)</td>
+            <td data-label="핵심 사양">RTX 4090 24GB 1~2장 또는 A6000 48GB · 128GB</td>
+            <td data-label="동시 사용">3~5명</td>
+            <td data-label="예상 견적">600만~1,500만 원<br><span class="small">50명 규모는 2~3대 1,500만~2,500만 원</span></td>
+            <td data-label="이런 고객에게">20~50인, 사내 AI 비서, 폐쇄망</td>
+          </tr>
+          <tr>
+            <th scope="row">S7 · 4,000만 원대</th>
+            <td data-label="모델 예시">GPU 서버 (70B 대규모)</td>
+            <td data-label="핵심 사양">A100 40GB 2장 또는 H100 80GB 1~2장 · 256GB 이상 · 4U 랙</td>
+            <td data-label="동시 사용">10~15명</td>
+            <td data-label="예상 견적">4,000만~8,000만 원</td>
+            <td data-label="이런 고객에게">부서 단위 동시 사용, 대용량 문서</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box note-box--warn mt-16">
+      <b>10만 원대는 운영용이 아닙니다.</b>
+      센서 값이나 알림을 모아 보는 확인용입니다. RAM 2GB에 SD카드는 수명이 짧아 6~12개월에 다시 설치해야 할 수 있고, 정전에 약합니다. 실제 업무는 50만 원대부터 권합니다.
+    </div>
+
+    <p class="small mt-16">
+      S3·S4의 확인가는 2026-11-27 조사 기준입니다. GPU 가격은 주 단위로 흔들려 견적 유효기간을 7일로 둡니다.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 시작은 작게 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="label">시작</p>
+        <h2 class="h2 mt-12">10만 원대에서 시작해도 됩니다.</h2>
+        <p class="lede mt-16">
+          처음부터 고가 장비를 살 필요는 없습니다. 업무에 시스템이 정말 필요한지부터 확인하려는 분이 많습니다.
+          그럴 때는 10만~100만 원대 한 대로 파일·알림·문서부터 돌려 보시길 권합니다.
+        </p>
+        <p class="lede">
+          한두 달 쓰다 보면 매일 켜 두는 일, 백업, 장애 대응 중 무엇이 남는지 보입니다.
+          그때 유지관리를 맡길지, 장비를 올릴지 정하시면 됩니다. 올릴 때는 데이터와 설정을 그대로 옮깁니다.
+        </p>
+        <a class="btn btn--ghost mt-24" href="/server-setup/">서버셋팅 보기</a>
+      </div>
+
+      <div class="reveal">
+        <h3 class="h3">지금 쓰는 장비로 되는지</h3>
+        <dl class="kv mt-16">
+          <div><dt>RAM 8GB 이상</dt><dd>되면 서버 역할이 가능합니다. 부족하면 증설하거나 교체합니다.</dd></div>
+          <div><dt>SSD 256GB 이상</dt><dd>되면 DB와 백업을 같이 둘 수 있습니다. 없으면 SSD를 추가합니다.</dd></div>
+          <div><dt>유선랜 포트</dt><dd>되면 상시 서버로 적합합니다. 없으면 USB 랜 어댑터를 씁니다.</dd></div>
+          <div><dt>24시간 전원</dt><dd>되면 운영할 수 있습니다. 절전을 끄고 UPS를 붙입니다.</dd></div>
+          <div><dt>GPU 8GB 이상</dt><dd>되면 소형 모델을 돌릴 수 있습니다. 없으면 CPU 추론이나 GPU 서버로 갑니다.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 용도로 보기 (3단) ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">용도로 보기</p>
+      <h2 class="h2">모델 크기가 GPU를 정합니다.</h2>
+      <p class="lede">같은 구성을 쓰는 목적별로 다시 묶었습니다. 위 표의 5~7단과 같은 서버입니다.</p>
+    </header>
+
+    <div class="plans">
+
+      <article class="plan reveal">
+        <p class="plan__step">음성 전용 · S5</p>
+        <h3 class="plan__title">음성만 처리</h3>
+        <p class="plan__price">500만~900만 원<small>예상 견적</small></p>
+        <p class="plan__sub">상담 통화를 글로 바꾸고, 답변을 음성으로 읽어 줍니다.</p>
+        <ul class="plan__list">
+          <li>STT — faster-whisper large-v3</li>
+          <li>TTS — Piper 또는 Coqui XTTS</li>
+          <li>GPU — L4 24GB 또는 RTX 4090 24GB 1장</li>
+          <li>동시 사용 1~2명 (예상)</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--featured reveal">
+        <p class="plan__step">업무 비서급 · S6 · 권장</p>
+        <h3 class="plan__title">업무 비서</h3>
+        <p class="plan__price">600만~1,500만 원<small>예상 견적</small></p>
+        <p class="plan__sub">메일·일정·문서를 읽고 답하는 30B~32B 모델을 돌립니다.</p>
+        <ul class="plan__list">
+          <li>모델 — 30B~32B · INT4 양자화</li>
+          <li>GPU — RTX 4090 24GB 1~2장 또는 A6000 48GB</li>
+          <li>동시 사용 3~5명</li>
+          <li>문서 요약·검색, 사내 AI 비서</li>
+        </ul>
+      </article>
+
+      <article class="plan reveal">
+        <p class="plan__step">대규모 · S7</p>
+        <h3 class="plan__title">부서 단위</h3>
+        <p class="plan__price">4,000만~8,000만 원<small>예상 견적</small></p>
+        <p class="plan__sub">70B급 모델로 여러 부서가 함께 씁니다.</p>
+        <ul class="plan__list">
+          <li>모델 — 70B · INT4 양자화</li>
+          <li>GPU — A100 40GB 2장 또는 H100 80GB 1~2장</li>
+          <li>동시 사용 10~15명</li>
+          <li>폐쇄망, 대용량 문서 처리</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p class="small mt-16">
+      동시 사용 인원은 모델·요청 길이·문서량에 따라 달라집니다. 실제 값은 상담에서 확인합니다.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 플랫폼 스펙 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">스펙</p>
+      <h2 class="h2">GPU 서버의 기본 구성.</h2>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>기본 플랫폼 구성 예시 — 실제 사양은 견적에서 확정합니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">음성 전용</th>
+            <th scope="col">업무 비서급</th>
+            <th scope="col">대규모·고성능</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">CPU</th>
+            <td data-label="음성 전용">16코어 이상 (Xeon Silver·Ryzen 9급)</td>
+            <td data-label="업무 비서급">16~24코어</td>
+            <td data-label="대규모·고성능">32코어 이상 (Xeon Gold·EPYC급)</td>
+          </tr>
+          <tr>
+            <th scope="row">RAM</th>
+            <td data-label="음성 전용">64GB</td>
+            <td data-label="업무 비서급">128GB</td>
+            <td data-label="대규모·고성능">256GB 이상</td>
+          </tr>
+          <tr>
+            <th scope="row">저장 (NVMe)</th>
+            <td data-label="음성 전용">2TB</td>
+            <td data-label="업무 비서급">2~4TB</td>
+            <td data-label="대규모·고성능">4~8TB</td>
+          </tr>
+          <tr>
+            <th scope="row">네트워크</th>
+            <td data-label="음성 전용">1GbE 2포트</td>
+            <td data-label="업무 비서급">1GbE 2포트 (10GbE 선택)</td>
+            <td data-label="대규모·고성능">10~25GbE</td>
+          </tr>
+          <tr>
+            <th scope="row">전원</th>
+            <td data-label="음성 전용">750W</td>
+            <td data-label="업무 비서급">1,000W</td>
+            <td data-label="대규모·고성능">1,600W 2개 (이중화)</td>
+          </tr>
+          <tr>
+            <th scope="row">랙</th>
+            <td data-label="음성 전용">타워 또는 4U</td>
+            <td data-label="업무 비서급">타워 또는 4U</td>
+            <td data-label="대규모·고성능">4U 랙마운트</td>
+          </tr>
+          <tr>
+            <th scope="row">OS·드라이버</th>
+            <td data-label="음성 전용">Ubuntu 22.04 LTS · NVIDIA 드라이버·CUDA</td>
+            <td data-label="업무 비서급">Ubuntu 22.04 LTS · NVIDIA 드라이버·CUDA</td>
+            <td data-label="대규모·고성능">Ubuntu 22.04 LTS · NVIDIA 드라이버·CUDA</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel mt-24 reveal">
+      <p class="panel__title">50명 규모라면 — 32B급 2~3대, 1,500만~2,500만 원</p>
+      <p class="panel__desc">
+        한 대에 몰리지 않게 나누고, 한 대가 멈춰도 나머지로 버티게 하는 구성입니다.
+        대수는 동시 접속이 몰리는 시간대와 문서량을 보고 정합니다. 예상 견적입니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 임대와 비교 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">비교</p>
+      <h2 class="h2">빌릴 것인가, 둘 것인가.</h2>
+      <p class="lede">3년 총비용 기준입니다. 월 임대료와 구매가를 같은 조건으로 놓고 계산했습니다.</p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>임대 월 요금은 상면·전력·회선 포함입니다. 구매가는 설치·튜닝 제외이며 감가상각·전기료·관리 인건비는 넣지 않았습니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">구성</th>
+            <th scope="col">임대 월 요금</th>
+            <th scope="col">36개월 임대</th>
+            <th scope="col">자체 구매 (예상)</th>
+            <th scope="col">손익분기</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">RTX 4090 1장</th>
+            <td data-label="임대 월 요금">68만~70만 원</td>
+            <td data-label="36개월 임대">2,448만~2,520만 원</td>
+            <td data-label="자체 구매">700만~900만 원</td>
+            <td data-label="손익분기">11~13개월</td>
+          </tr>
+          <tr>
+            <th scope="row">RTX 5090 1장</th>
+            <td data-label="임대 월 요금">98만 원</td>
+            <td data-label="36개월 임대">3,528만 원</td>
+            <td data-label="자체 구매">1,400만~1,900만 원</td>
+            <td data-label="손익분기">14~19개월</td>
+          </tr>
+          <tr>
+            <th scope="row">A100 40GB 1장</th>
+            <td data-label="임대 월 요금">164만~180만 원</td>
+            <td data-label="36개월 임대">5,904만~6,480만 원</td>
+            <td data-label="자체 구매">4,000만~5,000만 원</td>
+            <td data-label="손익분기">25~28개월</td>
+          </tr>
+          <tr>
+            <th scope="row">H100 80GB 1장</th>
+            <td data-label="임대 월 요금">450만 원</td>
+            <td data-label="36개월 임대">1억 6,200만 원</td>
+            <td data-label="자체 구매">6,000만~8,000만 원</td>
+            <td data-label="손익분기">14~18개월</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="small mt-16">
+      초기 비용은 큽니다. 대신 월 사용료가 없고 데이터가 사무실을 나가지 않습니다.
+      지금 쓰는 양으로 몇 달 만에 뒤집히는지 상담에서 계산해 드립니다.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 설치·유지보수 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="split split--wide">
+      <div class="reveal">
+        <p class="label">설치와 운영</p>
+        <h2 class="h2 mt-12">서버만 보내지 않습니다.</h2>
+        <p class="lede mt-16">
+          드라이버와 모델을 올리고, 실제 업무로 시험한 뒤 넘깁니다.
+          설치와 튜닝에 2~3일 걸립니다.
+        </p>
+        <ul class="checklist mt-24">
+          <li><b>GPU 드라이버·CUDA</b> — OS와 드라이버 버전을 맞춰 올립니다.</li>
+          <li><b>모델 설치</b> — STT·TTS, 30B~32B 또는 70B 모델을 양자화해 올립니다.</li>
+          <li><b>서비스 등록</b> — 재부팅해도 자동으로 뜨게 만들고, 상태를 확인합니다.</li>
+          <li><b>시험</b> — 실제 문서와 음성으로 처리 속도와 품질을 확인합니다.</li>
+        </ul>
+      </div>
+
+      <div class="reveal">
+        <dl class="kv">
+          <div><dt>설치·튜닝</dt><dd>2~3일 (드라이버·모델·서비스 등록·시험 포함)</dd></div>
+          <div><dt>견적 구성</dt><dd>서버 값과 설치·튜닝비를 나눠 표기합니다. 세금계산서 발행.</dd></div>
+          <div><dt>납기</dt><dd>GPU 수급과 재고에 따라 달라집니다. 주문 전에 확인해 안내드립니다.</dd></div>
+          <div><dt>보증</dt><dd>부품별 제조사 보증 기준입니다. 본체와 GPU의 보증 기간이 다를 수 있습니다.</dd></div>
+          <div><dt>유지관리 (선택)</dt><dd>기본 월 10만 원부터. 원격 지원과 방문 지원을 나눠 견적합니다. <a class="link-arrow" href="/maintenance/">유지보수 안내</a></dd></div>
+          <div><dt>데이터</dt><dd>모델과 문서가 사무실 안에서만 처리됩니다. 외부 통신 없이 폐쇄망으로도 구성합니다.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 활용 사례 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">활용 사례</p>
+      <h2 class="h2">이런 일에 씁니다.</h2>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card reveal">
+        <h3 class="card__title">사내 AI 비서 50명</h3>
+        <p class="card__desc">부서별 권한을 나눠 문서·일정·ERP를 조회합니다. 답변은 사내 서버에서만 만들어집니다.</p>
+      </article>
+      <article class="card reveal">
+        <h3 class="card__title">음성 상담</h3>
+        <p class="card__desc">통화를 글로 남기고 요약합니다. 상담자가 바뀌어도 이력이 이어집니다.</p>
+      </article>
+      <article class="card reveal">
+        <h3 class="card__title">문서 요약·검색</h3>
+        <p class="card__desc">계약서·매뉴얼·회의록을 사내에서 검색하고 요약합니다. 원문은 밖으로 나가지 않습니다.</p>
+      </article>
+      <article class="card reveal">
+        <h3 class="card__title">폐쇄망 요구 기업</h3>
+        <p class="card__desc">외부 통신을 두지 않고 로컬 모델로 운영합니다. 보안 심의가 필요한 곳에 맞춥니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 구매 절차 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">구매 절차</p>
+      <h2 class="h2">상담에서 인계까지.</h2>
+    </header>
+
+    <ol class="steps steps--lined">
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">1</span>
+        <h3 class="step__title">상담</h3>
+        <p class="step__desc">쓰실 업무, 동시 사용 인원, 폐쇄망 여부를 확인합니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">2</span>
+        <h3 class="step__title">구성·견적</h3>
+        <p class="step__desc">모델과 GPU, 대수를 정해 예상 견적을 냅니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">3</span>
+        <h3 class="step__title">발주·세팅</h3>
+        <p class="step__desc">장비를 들이고 설치·튜닝합니다. 2~3일 걸립니다.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">4</span>
+        <h3 class="step__title">인계</h3>
+        <p class="step__desc">계정·백업·운영 방법을 정리해 넘깁니다.</p>
+      </li>
+    </ol>
+
+    <div class="faq mt-24">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1">
+          10만 원짜리로도 되나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-1"><p>확인용입니다. 업무에 필요한지 가늠하는 데는 충분하지만, 운영 서버로는 권하지 않습니다. 실제 운영은 50만 원대부터 봅니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2">
+          금액이 확정인가요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-2"><p>아니요. GPU 가격과 환율, 재고에 따라 달라지는 예상 범위입니다. 상담에서 사양을 확정한 뒤 견적서로 안내드립니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3">
+          장비만 살 수 있나요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-3"><p>설치·튜닝 포함 여부는 상담에서 정합니다. 어느 쪽이든 서버 값과 설치비를 나눠 표기합니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4">
+          쓰던 서버가 있어요
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-4"><p>GPU와 메모리를 확인한 뒤 모델을 올릴 수 있는지 안내드립니다. 부족하면 필요한 부분만 바꾸는 견적도 냅니다.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5">
+          클라우드와 비교하면
+          <i aria-hidden="true"></i>
+        </button>
+        <div class="faq__a" id="faq-5"><p>초기 비용은 큽니다. 대신 월 사용료가 없고 데이터가 사무실을 나가지 않습니다. 몇 년 쓰면 비용이 역전되는지는 위 비교표를 참고하시고, 정확한 계산은 상담에서 해 드립니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- D-9 하단 고정 CTA — 상품명 + 가격 + 상담 신청.
+     버튼은 사이트 상담 창(써니 AI 상담)을 연다. 링크가 아니라 버튼인 이유:
+     본문의 /contact/ 링크를 페이지당 1개로 유지하기 위해서다(IA 기획 5-3). -->
+<aside class="pcta" id="pcta" aria-label="서버 상담 신청">
+  <div class="wrap pcta__inner">
+    <div class="pcta__info">
+      <p class="pcta__name">서버</p>
+      <p class="pcta__price">12만 원부터<span>상담 창에서 바로 접수</span></p>
+    </div>
+    <button class="btn btn--primary pcta__btn" type="button" data-ai-open>
+      상담 신청
+    </button>
+  </div>
+</aside>
+
+
+
+
+

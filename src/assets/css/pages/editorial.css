@@ -1,0 +1,70 @@
+/* =========================================================================
+   잡지형 사진 지면 (2026-12-06)
+   - 허브는 2장 스프레드, 상세는 1장 + 캡션
+   - 얇은 보더·작은 라운드·절제된 그림자만. 오버레이 글자·배지 없음
+   ========================================================================= */
+.ed-spread {
+  padding-block: clamp(22px, 2.8vw, 34px) 0;
+}
+.ed-spread__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.7vw, 22px);
+}
+.ed-figure { margin: 0; }
+.ed-figure img {
+  width: 100%; height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--tint);
+}
+.ed-cap {
+  display: flex; align-items: flex-start; gap: 9px;
+  margin-top: 12px;
+  font-size: 14.5px; line-height: 1.6; color: var(--muted);
+}
+.ed-cap b { flex: none; font-weight: 700; color: var(--navy-700); letter-spacing: -.01em; }
+.page-education .ed-cap, .page-home .ed-cap { font-size: 14.5px; }
+
+/* 상세 — 사진 한 장 + 오른쪽 캡션 단. 잡지 지면처럼 사진과 캡션을 나란히 둔다 */
+.ed-plate {
+  padding-block: clamp(22px, 2.8vw, 34px) 0;
+}
+.ed-plate .ed-figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1.92fr) minmax(0, 1fr);
+  gap: clamp(22px, 3vw, 44px);
+  align-items: end;
+}
+.ed-plate .ed-figure img { grid-column: 1; grid-row: 1; }
+.ed-plate .ed-cap {
+  grid-column: 2; grid-row: 1;
+  display: block;
+  margin: 0 0 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-strong);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.ed-plate .ed-cap b { display: block; margin-bottom: 6px; font-size: 14.5px; }
+
+@media (max-width: 760px) {
+  .ed-spread__grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .ed-cap { font-size: 14.5px; }
+  .ed-plate .ed-figure { display: block; }
+  .ed-plate .ed-cap { display: flex; margin-top: 11px; padding-top: 0; border-top: 0; }
+  .ed-plate .ed-cap b { display: inline; margin: 0; }
+}
+
+/* 상단 메뉴 8개(서버셋팅 추가) — 1280에서도 한 줄 유지 */
+@media (max-width: 1320px) {
+  .nav { gap: 13px; }
+  .nav__link { font-size: 15.5px; }
+}
+@media (max-width: 1180px) {
+  .nav { gap: 11px; }
+  .nav__link { font-size: 15px; }
+}
+

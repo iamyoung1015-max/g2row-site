@@ -1,0 +1,26 @@
+<header class="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="/" aria-label="G2ROW 홈">
+      <span>G<span class="brand__mark">2</span>ROW</span>
+      <span class="brand__sub">AX PARTNER</span>
+    </a>
+
+    <nav class="nav" aria-label="주요 메뉴">
+{{gen.nav_desktop}}    </nav>
+
+    <div class="header__util">
+      <a class="btn btn--sm header__cta" href="{{menu.cta.href}}">{{menu.cta.label}}</a>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="메뉴 열기">
+      <span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="wrap">
+{{gen.nav_mobile}}
+      <a class="btn btn--primary btn--block" href="{{menu.cta.href}}">{{menu.cta.label}}</a>
+    </div>
+  </div>
+</header>

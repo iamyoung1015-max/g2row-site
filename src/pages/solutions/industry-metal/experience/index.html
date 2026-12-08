@@ -1,0 +1,388 @@
+<!--meta
+{
+  "path": "/solutions/industry-metal/experience/",
+  "title": "금속·가공 제조 체험 — 더미 데이터로 3단계 체험 | G2ROW",
+  "desc": "금속·가공 제조 표준기능 체크리스트·대시보드·현장 입력·AI 비서·예상 견적을 로그인 없이 체험하는 화면입니다. 모든 데이터는 더미이며 입력은 저장되지 않습니다.",
+  "nav": "solutions",
+  "bodyclass": "exp-page",
+  "noindex": true,
+  "extra": "exp"
+}
+-->
+<section class="exp-top">
+  <div class="exp-wrap exp-top__inner">
+    <nav class="pdp-tabs" aria-label="업종별 솔루션">
+      <a href="/solutions/industry-metal/">개요</a>
+      <a href="/solutions/industry-metal/experience/" aria-current="page">화면 체험</a>
+    </nav>
+    <div class="exp-top__row">
+      <p class="exp-top__badge">체험 모드 · 더미 데이터</p>
+      <p class="exp-top__meta">입력한 내용은 저장되지 않습니다 · 로그인 없이 · 고객사 실데이터 아님</p>
+    </div>
+    <nav class="exp-switch" aria-label="업종 전환">
+          <a href="/solutions/industry-testing/experience/"><span>01</span>시험·검사·인증기관</a>
+          <a href="/solutions/industry-food/experience/"><span>02</span>식품·K-푸드 제조</a>
+          <a href="/solutions/industry-metal/experience/" aria-current="page"><span>03</span>금속·가공 제조</a>
+          <a href="/solutions/industry-auto/experience/"><span>04</span>자동차부품 제조</a>
+          <a href="/solutions/industry-logistics/experience/"><span>05</span>수산·물류·콜드체인</a>
+          <a href="/solutions/industry-service/experience/"><span>06</span>B2B 장비·유지관리 서비스</a>
+    </nav>
+  </div>
+</section>
+
+<div class="exp-wrap exp-hero">
+  <p class="exp-hero__eyebrow">03 · 업종별 표준 체험</p>
+  <h1 class="exp-hero__title">금속·가공 제조 · 이렇게 돌아갑니다</h1>
+  <p class="exp-hero__desc">작업지시·공정 이동·설비 가동·금형 수명·초중종 검사·불량 코드·외주 잔량을 한 화면에 모읍니다. 뿌리·기계 업종에서 먼저 돈을 내는 네 가지(실적·재고·품질·납기)로 좁힌 구성입니다. 상단 탭에서 다른 업종으로 바로 넘어갈 수 있습니다.</p>
+  <ul class="exp-hero__flow">
+<li>소재 입고</li><li>절단</li><li>가공(CNC·프레스·용접)</li><li>열처리·표면처리</li><li>검사</li><li>포장·출하</li>
+  </ul>
+</div>
+
+<div class="exp-wrap exp-stage">
+
+  <!-- ============================ STEP 1 -->
+  <section class="exp-sec" id="step1" aria-labelledby="step1-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">1</span>
+      <div>
+        <h2 class="exp-sec__title" id="step1-t">표준기능 체크리스트</h2>
+        <p class="exp-sec__desc">이 업종에서 필요한 화면만 켜 두세요. 켠 만큼 STEP 3의 예상 구성과 기간이 바뀝니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <button class="btn btn--ghost btn--sm" type="button" id="exp-reset">초기화</button>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="exp-check">
+          <label class="exp-check__item" data-name="작업지시·공정 이동" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-0" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">작업지시·공정 이동</span>
+              <span class="exp-check__desc">지시를 내리고 공정이 넘어갈 때마다 수량과 담당이 남습니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="설비 가동·비가동" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-1" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">설비 가동·비가동</span>
+              <span class="exp-check__desc">멈춘 시간과 사유를 코드로 남겨 손실을 보이게 합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="금형·공구 수명" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-2" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">금형·공구 수명</span>
+              <span class="exp-check__desc">타수·사용 시간을 세어 교체 시점을 알립니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="초중종 검사·SPC" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-3" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">초중종 검사·SPC</span>
+              <span class="exp-check__desc">검사 결과를 관리도로 보고 이상을 바로 표시합니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="불량 코드·파레토" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-4" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">불량 코드·파레토</span>
+              <span class="exp-check__desc">불량을 코드로 쌓아 상위 원인을 보여 줍니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="납품·출하" data-group="base" data-price="—" data-add="0" data-weeks="0">
+            <input type="checkbox" value="metal-5" data-default="1" checked>
+            <span>
+              <span class="exp-check__name">납품·출하</span>
+              <span class="exp-check__desc">수주 잔량과 납기 준수를 한 화면에서 봅니다.</span>
+              <span class="exp-check__tag" data-g="base">기본 포함</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="외주 반출입" data-group="opt" data-price="+200만 원~" data-add="200" data-weeks="1">
+            <input type="checkbox" value="metal-6" data-default="0">
+            <span>
+              <span class="exp-check__name">외주 반출입</span>
+              <span class="exp-check__desc">외주로 나간 수량과 돌아온 수량·불량을 맞춥니다.</span>
+              <span class="exp-check__tag" data-g="opt">선택 · +200만 원~</span>
+            </span>
+          </label>
+          <label class="exp-check__item" data-name="설비 예방보전" data-group="opt" data-price="+150만 원~" data-add="150" data-weeks="1">
+            <input type="checkbox" value="metal-7" data-default="0">
+            <span>
+              <span class="exp-check__name">설비 예방보전</span>
+              <span class="exp-check__desc">점검 주기와 이력으로 고장 전에 손봅니다.</span>
+              <span class="exp-check__tag" data-g="opt">선택 · +150만 원~</span>
+            </span>
+          </label>
+      </div>
+      <div class="exp-checkbar">
+        <p class="exp-checkbar__count">선택 <b id="bar-count">0</b>개</p>
+        <div class="exp-checkbar__facts" id="bar-facts"></div>
+        <button class="btn btn--navy btn--sm" type="button" id="bar-quote">예상 구성 보기</button>
+      </div>
+      <p class="exp-tip"><b>왜 체크부터 하나요</b> — 같은 업종이라도 지금 필요한 화면은 다릅니다. 체크한 목록을 상담에 그대로 가져가면, 범위를 처음부터 다시 묻지 않아도 됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 2 -->
+  <section class="exp-sec" id="step2" aria-labelledby="step2-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">2</span>
+      <div>
+        <h2 class="exp-sec__title" id="step2-t">실제 시스템 미니 화면</h2>
+        <p class="exp-sec__desc">대시보드 · 작업 실적·검사 입력 · AI 비서 3개 탭이 실제로 전환됩니다. 행을 누르고, 입력해 보세요.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <span class="chip">왼쪽 메뉴도 눌러집니다</span>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="app">
+        <div class="app__bar">
+          <span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="app__name">금속·가공 제조 · 표준 시스템 (축소판)</span>
+          <span class="app__tag">DEMO</span>
+        </div>
+        <div class="app__body">
+          <div class="app__side">
+            <p class="app__side-title">MENU</p>
+            <button class="app__sideitem" type="button" data-tab="dashboard" aria-selected="true"><i aria-hidden="true"></i>대시보드</button>
+            <button class="app__sideitem" type="button" data-tab="field" aria-selected="false"><i aria-hidden="true"></i>작업 실적·검사 입력</button>
+            <button class="app__sideitem" type="button" data-tab="ai" aria-selected="false"><i aria-hidden="true"></i>AI 비서</button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>기준정보<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>통계<small>준비</small></button>
+            <button class="app__sideitem app__sideitem--off" type="button" tabindex="-1" aria-disabled="true"><i aria-hidden="true"></i>설정<small>준비</small></button>
+          </div>
+          <div class="app__main">
+            <div class="app__tabs" role="tablist" aria-label="화면 선택">
+              <button class="app__tab" type="button" role="tab" data-tab="dashboard" aria-selected="true" id="tab-dashboard" aria-controls="panel-dashboard">대시보드</button>
+              <button class="app__tab" type="button" role="tab" data-tab="field" aria-selected="false" id="tab-field" aria-controls="panel-field">작업 실적·검사 입력</button>
+              <button class="app__tab" type="button" role="tab" data-tab="ai" aria-selected="false" id="tab-ai" aria-controls="panel-ai">AI 비서</button>
+            </div>
+
+            <!-- 대시보드 -->
+            <div class="app__view" data-panel="dashboard" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0">
+              <div class="app__crumb"><b>대시보드</b><span>2026-12-06 (일) 07:40 기준</span><span class="st st--ok">정상</span></div>
+              <div class="d-kpi">
+              <div class="d-kpi__card" data-tone="ok">
+                <p class="d-kpi__label">가동률</p>
+                <p class="d-kpi__value">78.4<small>%</small></p>
+                <p class="d-kpi__sub">전주 74.1%</p>
+              </div>
+              <div class="d-kpi__card" data-tone="warn">
+                <p class="d-kpi__label">비가동 상위</p>
+                <p class="d-kpi__value">3<small>대</small></p>
+                <p class="d-kpi__sub">금형 대기 42분</p>
+              </div>
+              <div class="d-kpi__card" data-tone="ok">
+                <p class="d-kpi__label">불량률</p>
+                <p class="d-kpi__value">1.8<small>%</small></p>
+                <p class="d-kpi__sub">전월 2.3%</p>
+              </div>
+              <div class="d-kpi__card" data-tone="info">
+                <p class="d-kpi__label">납기 준수</p>
+                <p class="d-kpi__value">96<small>%</small></p>
+                <p class="d-kpi__sub">지연 1건</p>
+              </div>
+              </div>
+              <div class="d-2col">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">비가동 사유별 시간(분, 오늘)</span></div>
+                  <div class="panel__body">
+                    <div class="bars">
+                  <div class="bar"><span class="bar__label">금형 대기</span><span class="bar__track"><span class="bar__fill" data-w="70.0"></span></span><span class="bar__val">42</span></div>
+                  <div class="bar"><span class="bar__label">소재 대기</span><span class="bar__track"><span class="bar__fill" data-w="46.7"></span></span><span class="bar__val">28</span></div>
+                  <div class="bar"><span class="bar__label">고장</span><span class="bar__track"><span class="bar__fill" data-w="35.0"></span></span><span class="bar__val">21</span></div>
+                  <div class="bar"><span class="bar__label">세팅</span><span class="bar__track"><span class="bar__fill" data-w="30.0"></span></span><span class="bar__val">18</span></div>
+                  <div class="bar"><span class="bar__label">품질 확인</span><span class="bar__track"><span class="bar__fill" data-w="15.0"></span></span><span class="bar__val">9</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">알림</span><span class="panel__sub">오늘</span></div>
+                  <div class="panel__body">
+                    <div class="alerts">
+                  <div class="alert" data-level="warn"><span class="alert__dot"></span><span class="alert__text">CNC-04 금형 M-118 수명 92% (기준 50,000타)</span><span class="alert__time">07:30</span></div>
+                  <div class="alert" data-level="bad"><span class="alert__dot"></span><span class="alert__text">CNC-02 치수 이탈 2건 — 초물 검사 재확인</span><span class="alert__time">07:55</span></div>
+                  <div class="alert" data-level="ok"><span class="alert__dot"></span><span class="alert__text">1교대 작업지시 12건 중 9건 완료</span><span class="alert__time">08:10</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="panel mt-12">
+                <div class="panel__head"><span class="panel__title">오늘 처리할 일</span><span class="panel__sub">샘플 데이터</span></div>
+                <div class="exp-tablewrap">
+                  <table class="exp-table">
+                    <caption>표시된 회사·번호는 모두 예시(더미)입니다.</caption>
+                    <thead><tr><th scope="col">작업지시</th><th scope="col">품번</th><th scope="col">설비</th><th scope="col">수량(완료/지시)</th><th scope="col">상태</th><th scope="col">납기</th></tr></thead>
+                    <tbody>
+                  <tr><td data-label="작업지시" class="strong">WO-1206-11</td><td data-label="품번">P-2201 브라켓</td><td data-label="설비">CNC-02</td><td data-label="수량(완료/지시)">180/300</td><td data-label="상태"><span class="st st--run">진행</span></td><td data-label="납기">12-08</td></tr>
+                  <tr><td data-label="작업지시" class="strong">WO-1206-12</td><td data-label="품번">P-2205 샤프트</td><td data-label="설비">CNC-04</td><td data-label="수량(완료/지시)">0/200</td><td data-label="상태"><span class="st st--wait">대기</span></td><td data-label="납기">12-09</td></tr>
+                  <tr><td data-label="작업지시" class="strong">WO-1206-10</td><td data-label="품번">P-2107 플레이트</td><td data-label="설비">PRESS-01</td><td data-label="수량(완료/지시)">420/420</td><td data-label="상태"><span class="st st--ok">완료</span></td><td data-label="납기">12-06</td></tr>
+                  <tr><td data-label="작업지시" class="strong">WO-1206-09</td><td data-label="품번">P-2201 브라켓</td><td data-label="설비">CNC-01</td><td data-label="수량(완료/지시)">300/300</td><td data-label="상태"><span class="st st--ok">완료</span></td><td data-label="납기">12-06</td></tr>
+                  <tr><td data-label="작업지시" class="strong">WO-1206-13</td><td data-label="품번">P-2310 핀</td><td data-label="설비">CNC-03</td><td data-label="수량(완료/지시)">60/500</td><td data-label="상태"><span class="st st--run">진행</span></td><td data-label="납기">12-10</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- 현장 입력 -->
+            <div class="app__view" data-panel="field" role="tabpanel" id="panel-field" aria-labelledby="tab-field" tabindex="0" hidden>
+              <div class="app__crumb"><b>작업 실적·검사 입력</b><span>행을 누르면 오른쪽에 상세가 열립니다</span><span class="st st--run">입력 체험</span></div>
+              <div class="field-bar">
+                <button class="filter" type="button" data-filter="전체" aria-pressed="true">전체 <small>6</small></button>
+                <button class="filter" type="button" data-filter="대기" aria-pressed="false">대기</button>
+                <button class="filter" type="button" data-filter="진행" aria-pressed="false">진행</button>
+                <button class="filter" type="button" data-filter="완료" aria-pressed="false">완료</button>
+                <button class="filter" type="button" data-filter="보류" aria-pressed="false">보류</button>
+                <span class="field-bar__note">새로고침하면 처음 상태로 돌아갑니다</span>
+              </div>
+              <div class="field-grid">
+                <div class="panel">
+                  <div class="panel__head"><span class="panel__title">작업 실적·검사 입력</span><span class="panel__sub">6건 · 2026-12-06</span></div>
+                  <div class="exp-tablewrap">
+                    <table class="exp-table" id="field-table">
+                      <thead><tr><th scope="col" data-key="id">작업지시</th><th scope="col" data-key="item">품번</th><th scope="col" data-key="value" class="num">실적/검사</th><th scope="col" data-key="std">기준</th><th scope="col" data-key="judge">판정</th><th scope="col" data-key="status">상태</th></tr></thead>
+                      <tbody>
+                <tr data-status="진행"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-11</button></td><td data-label="품번">P-2201 브라켓</td><td class="num" data-label="실적/검사">180 ea</td><td data-label="기준">300 ea</td><td data-label="판정"><span class="st st--mute">진행</span></td><td data-label="상태" data-col="status"><span class="st st--run">진행</span></td></tr>
+                <tr data-status="완료"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-11</button></td><td data-label="품번">P-2201 외경</td><td class="num" data-label="실적/검사">24.98 ㎜</td><td data-label="기준">25.00 ±0.05</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                <tr data-status="진행"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-13</button></td><td data-label="품번">P-2310 핀</td><td class="num" data-label="실적/검사">60 ea</td><td data-label="기준">500 ea</td><td data-label="판정"><span class="st st--mute">진행</span></td><td data-label="상태" data-col="status"><span class="st st--run">진행</span></td></tr>
+                <tr data-status="대기"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-12</button></td><td data-label="품번">P-2205 소재</td><td class="num" data-label="실적/검사">—</td><td data-label="기준">SM45C</td><td data-label="판정"><span class="st st--mute">—</span></td><td data-label="상태" data-col="status"><span class="st st--wait">대기</span></td></tr>
+                <tr data-status="완료"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-10</button></td><td data-label="품번">P-2107 두께</td><td class="num" data-label="실적/검사">3.02 ㎜</td><td data-label="기준">3.00 ±0.05</td><td data-label="판정"><span class="st st--ok">적합</span></td><td data-label="상태" data-col="status"><span class="st st--ok">완료</span></td></tr>
+                <tr data-status="보류"><td data-label="작업지시"><button class="rowbtn" type="button">WO-1206-09</button></td><td data-label="품번">P-2201 외경</td><td class="num" data-label="실적/검사">25.06 ㎜</td><td data-label="기준">25.00 ±0.05</td><td data-label="판정"><span class="st st--bad">부적합</span></td><td data-label="상태" data-col="status"><span class="st st--bad">보류</span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div class="fpanel" id="field-detail">
+                  <div class="fpanel__head"><span class="fpanel__title" id="field-detail-title">선택한 건</span><span class="st" id="field-detail-chip">대기</span></div>
+                  <div class="fpanel__body">
+                    <div id="field-detail-body"></div>
+                    <div class="fpanel__acts" id="field-acts">
+            <button class="fbtn" type="button" data-to="완료">검사 합격</button>            <button class="fbtn fbtn--ghost" type="button" data-to="진행">재작업 지시</button>            <button class="fbtn fbtn--ghost" type="button" data-to="보류">보류</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <form class="exp-form" id="field-form">
+              <div class="exp-form__f"><label for="f-id">작업지시</label><select id="f-id" name="id"><option>WO-1206-11</option><option>WO-1206-12</option><option>WO-1206-13</option></select></div>
+              <div class="exp-form__f"><label for="f-item">품번/항목</label><input id="f-item" name="item" type="text" placeholder="예: P-2201 외경"></div>
+              <div class="exp-form__f"><label for="f-value">실적·측정값</label><input id="f-value" name="value" type="text" placeholder="예: 25.01 ㎜"></div>
+                <button class="fbtn" type="submit">기록 추가</button>
+              </form>
+              <p class="exp-tip"><b>여기서 해 보세요</b> — 행을 누르면 상세가 열리고, 오른쪽 버튼으로 상태를 바꿀 수 있습니다. 아래 폼에 값을 넣고 [기록 추가]를 누르면 목록 맨 위에 한 건이 생깁니다(저장되지 않습니다).</p>
+            </div>
+
+            <!-- AI 비서 -->
+            <div class="app__view" data-panel="ai" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" tabindex="0" hidden>
+              <div class="app__crumb"><b>AI 비서</b><span>업무 데이터에 질문</span><span class="st st--mute">시뮬레이션</span></div>
+              <div class="ai-chat">
+                <div class="ai-chat__head">
+                  <span class="ai-chat__ava" aria-hidden="true">써</span>
+                  <span class="ai-chat__name">써니 <small>업무 비서 · 시연</small></span>
+                </div>
+                <div class="ai-chat__log" id="ai-log" role="log" aria-live="polite">
+                  <div class="ai-msg">
+                    <span class="ai-chat__ava ai-chat__ava--sm" aria-hidden="true">써</span>
+                    <div class="ai-msg__b">안녕하세요, 생산·설비 업무 비서입니다. 가동률·불량·납기에서 궁금한 것을 물어보세요. (시연용 답변입니다)</div>
+                  </div>
+                </div>
+                <div class="ai-presets" role="group" aria-label="예시 질문">
+          <button class="ai-chip" type="button" data-i="0">오늘 비가동 많은 설비는?</button>          <button class="ai-chip" type="button" data-i="1">불량 원인 후보 알려줘</button>          <button class="ai-chip" type="button" data-i="2">이번 주 납기 지연 위험은?</button>          <button class="ai-chip" type="button" data-i="3">금형 교체 시점은?</button>
+                </div>
+                <form class="ai-chat__form" id="ai-form">
+                  <label class="sr-only" for="ai-input">질문 입력</label>
+                  <input id="ai-input" type="text" placeholder="예: 오늘 처리할 일 알려줘" autocomplete="off" maxlength="120">
+                  <button type="submit">보내기</button>
+                </form>
+                <p class="ai-chat__foot">시연용 답변입니다. 실제 AI 비서는 사내 규정·기록을 색인해 근거와 함께 답하고, 판정·발송은 사람이 승인합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STEP 3 -->
+  <section class="exp-sec" id="step3" aria-labelledby="step3-t">
+    <div class="exp-sec__head">
+      <span class="exp-sec__no" aria-hidden="true">3</span>
+      <div>
+        <h2 class="exp-sec__title" id="step3-t">예상 구성 · 견적 요약</h2>
+        <p class="exp-sec__desc">STEP 1에서 체크한 기능으로 계산했습니다. 금액은 범위 예시이고 부가세(VAT) 별도입니다.</p>
+      </div>
+      <div class="exp-sec__aside">
+        <a class="btn btn--ghost btn--sm" href="#step1">기능 다시 고르기</a>
+      </div>
+    </div>
+    <div class="exp-sec__body">
+      <div class="quote">
+        <div class="quote__panel">
+          <div class="quote__head">
+            <p class="quote__title">금속·가공 제조 · 구성 요약</p>
+            <p class="quote__sub">체크한 기능 8개 중 선택한 항목</p>
+          </div>
+          <div class="quote__body">
+            <table class="quote-tbl">
+              <thead><tr><th scope="col">기능</th><th scope="col">구분</th><th scope="col" class="num">예상 범위</th></tr></thead>
+              <tbody id="quote-rows"></tbody>
+            </table>
+            <p class="quote__none" id="quote-none" hidden>체크한 기능이 없습니다. STEP 1에서 필요한 화면을 골라 주세요.</p>
+          </div>
+          <div class="quote__sum">
+            <p class="quote__line">기본 패키지 <b id="q-base">—</b></p>
+            <p class="quote__line">선택 모듈 <b id="q-opt">—</b></p>
+            <p class="quote__line">추가 개발 <b id="q-dev">—</b></p>
+            <p class="quote__line">예상 기간 <b id="q-weeks">—</b></p>
+            <p class="quote__line quote__line--big">예상 금액 <b id="q-total">—</b></p>
+          </div>
+          <div class="quote__acts">
+            <a class="btn btn--navy" href="/contact/?topic=ind-metal">이 구성으로 상담</a>
+            <a class="btn btn--ghost" href="/solutions/industry-metal/">상세 페이지로</a>
+            <p class="quote__vat">표시 금액은 범위 예시이며 확정 견적은 상담 후 안내합니다. 모든 금액은 부가세(VAT) 별도입니다. 서버·장비는 별도 견적입니다.</p>
+          </div>
+        </div>
+        <div class="exp-side">
+          <div class="exp-side__card">
+            <p class="exp-side__title">상담에서 정하는 것</p>
+            <ul class="exp-side__list">
+              <li><b>지금 쓰는 서식</b> — 엑셀·종이 양식 1~2개면 충분합니다.</li>
+              <li><b>범위 순서</b> — 이번에 옮길 화면과 다음으로 미룰 화면.</li>
+              <li><b>서버·장비</b> — 사내 서버, 미니PC, 클라우드 중 어디에 둘지.</li>
+              <li><b>일정</b> — 착수일과 중간 확인일, 교육일.</li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">이 업종으로 배우기</p>
+            <ul class="exp-side__list">
+              <li>같은 화면으로 실습하는 <b>업종 실무 교육</b>이 있습니다.</li>
+              <li><a class="link-arrow" href="/education/industry-metal/">교육 과정 보기</a></li>
+            </ul>
+          </div>
+          <div class="exp-side__card">
+            <p class="exp-side__title">체험 화면의 원칙</p>
+            <ul class="exp-side__list">
+              <li>모든 회사·사람·번호는 <b>예시(더미)</b>입니다.</li>
+              <li>입력은 브라우저 안에서만 쓰이고 <b>저장되지 않습니다</b>.</li>
+              <li>AI 답변은 <b>미리 만든 시나리오</b>입니다.</li>
+              <li>실제 화면·데이터는 상담 자리에서 따로 보여 드립니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="exp-data">{"slug": "metal", "name": "금속·가공 제조", "package": {"price": 500, "weeks": [4, 6]}, "ai": {"presets": [{"q": "오늘 비가동 많은 설비는?", "a": "CNC-04가 42분으로 가장 깁니다. 사유는 금형 대기(28분)와 소재 대기(14분)입니다.", "list": [["CNC-04", "42분", "금형 대기"], ["PRESS-01", "18분", "세팅"], ["CNC-02", "9분", "품질 확인"]]}, {"q": "불량 원인 후보 알려줘", "a": "이번 주 불량 12건 중 7건이 외경 치수입니다. CNC-02 2교대·금형 M-118 조합에서 5건이 나왔습니다. 금형 마모를 먼저 확인하시는 것이 좋습니다."}, {"q": "이번 주 납기 지연 위험은?", "a": "WO-1206-12(P-2205, 12-09)가 위험합니다. 현재 0/200이고 소재 입고가 12-07 예정입니다."}, {"q": "금형 교체 시점은?", "a": "금형 M-118은 46,000타로 기준 50,000타의 92%입니다. 이번 주 안에 교체를 잡는 것이 좋습니다."}], "keywords": [{"k": "비가동", "i": 0}, {"k": "불량", "i": 1}, {"k": "납기", "i": 2}, {"k": "금형", "i": 3}], "fallback": "이 화면은 시연용입니다. 실제 비서는 작업지시·설비·검사 기록을 색인해 근거와 함께 답합니다. 범위와 금액은 [이 구성으로 상담]으로 문의해 주세요."}}</script>
+

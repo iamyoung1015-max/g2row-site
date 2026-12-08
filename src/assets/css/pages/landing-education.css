@@ -1,0 +1,223 @@
+/* =========================================================================
+   랜딩·교육 개편 (2026-12-05)
+   - 설명 문단을 줄이고, 크기 대비와 숫자·도형으로 보여 준다
+   - 작은 글씨(13~14px 대)를 쓰지 않는다 — 이 페이지들 안에서만 적용
+   ========================================================================= */
+
+/* 상단 유틸리티 라인 — 회사 소개 + 상담문의 */
+.header__util { display: flex; align-items: center; gap: clamp(12px, 1.5vw, 22px); flex: none; }
+.nav__link--util { font-size: 16px; font-weight: 600; color: var(--ink-soft); }
+@media (max-width: 1080px) {
+  .nav__link--util { font-size: 15.5px; }
+}
+
+/* 본문 기준 크기 — 이 두 페이지만 올린다 */
+.page-home, .page-education { font-size: 18px; }
+.page-home .h2, .page-education .h2 { font-size: clamp(27px, 3.3vw, 40px); }
+/* 머리말(서브탑)은 모든 메뉴에서 같은 값 — 페이지별로 키우지 않는다(2026-12-06 지시) */
+.page-home .cta-band__desc, .page-education .cta-band__desc { font-size: 17px; }
+.page-home .hero__sub { font-size: clamp(17px, 1.5vw, 19px); max-width: 30ch; }
+.page-home .step__desc { font-size: 17px; }
+.page-home .step__title, .page-education .step__title { font-size: 20px; }
+.page-home .section__head, .page-education .section__head { max-width: 640px; }
+
+/* 히어로 — 오른쪽은 문장 대신 큰 글자·숫자로 보여 준다 */
+.hero__chain, .hero__figures { border-top: 1px solid rgba(180, 205, 240, .30); }
+.hero__chain li {
+  padding: 13px 2px;
+  border-bottom: 1px solid rgba(180, 205, 240, .18);
+  font-size: clamp(21px, 2.1vw, 28px); font-weight: 800;
+  letter-spacing: -.03em; color: #fff; line-height: 1.24;
+}
+.hero__chain li:last-child, .hero__figures > div:last-child { border-bottom: 0; }
+.hero__figures > div {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 13px 2px; border-bottom: 1px solid rgba(180, 205, 240, .18);
+}
+.hero__figures dt {
+  font-size: clamp(26px, 2.6vw, 34px); font-weight: 800;
+  letter-spacing: -.035em; color: #fff; line-height: 1.16;
+}
+.hero__figures dd { font-size: 16px; color: #b9cbe4; text-align: right; line-height: 1.45; }
+
+/* 히어로 아래 3칸 */
+.lp-offer { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.lp-offer__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(12px, 1.4vw, 18px);
+  padding-block: clamp(22px, 2.6vw, 34px);
+}
+.lp-products { display: grid; gap: clamp(12px, 1.4vw, 18px); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.lp-card {
+  display: flex; flex-direction: column; gap: 7px;
+  padding: clamp(20px, 2.1vw, 26px);
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.lp-card:hover { border-color: var(--line-blue); box-shadow: var(--shadow-soft); }
+.lp-card__kicker { font-size: 15px; font-weight: 700; color: var(--blue-700); }
+.lp-card__title {
+  font-size: clamp(20px, 1.9vw, 24px); font-weight: 800;
+  letter-spacing: -.03em; line-height: 1.34; color: var(--navy-800);
+}
+.lp-card__desc { font-size: 16.5px; line-height: 1.55; color: var(--ink-soft); }
+.lp-card__links {
+  margin-top: auto; padding-top: 16px;
+  display: flex; flex-wrap: wrap; gap: 18px;
+  font-size: 16px; font-weight: 700; color: var(--navy-800);
+}
+.lp-card__links a { padding-bottom: 2px; border-bottom: 1px solid var(--line-strong); }
+.lp-card__links a:hover { color: var(--blue-700); border-color: var(--blue-600); }
+.lp-card--edu { background: var(--navy-900); border-color: var(--navy-900); }
+.lp-card--edu .lp-card__kicker { color: #8fb4f5; }
+.lp-card--edu .lp-card__title { color: #fff; }
+.lp-card--edu .lp-card__desc { color: #cfdcee; }
+.lp-card--edu .lp-card__links { color: #fff; }
+.lp-card--edu .lp-card__links a { border-color: rgba(180, 205, 240, .45); }
+.lp-card--edu .lp-card__links a:hover { color: #fff; border-color: #fff; }
+
+/* 하는 일 — 카드 전체가 링크 */
+.lp-work .card__title { font-size: 21px; }
+.lp-work .card__desc { font-size: 17px; }
+.lp-work .card__foot { display: block; font-size: 16px; font-weight: 700; color: var(--navy-800); }
+.lp-work .card--link:hover .card__foot { color: var(--blue-700); }
+
+/* 대표 실적 — 숫자를 크게 */
+.lp-case {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-areas: "title stats" "foot stats";
+  gap: 22px clamp(20px, 3vw, 44px);
+  align-items: center;
+}
+.lp-case .h2 { grid-area: title; }
+.lp-stats { grid-area: stats; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lp-stats > div { padding: 18px 20px; background: #fff; border: 1px solid var(--line-blue); border-radius: var(--radius); }
+.lp-stats dt { font-size: clamp(28px, 3vw, 40px); font-weight: 800; letter-spacing: -.04em; color: var(--navy-800); line-height: 1.1; }
+.lp-stats dd { margin-top: 6px; font-size: 15.5px; color: var(--muted); }
+.lp-case__foot { grid-area: foot; }
+
+/* 회사 소개 */
+.lp-about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(26px, 4vw, 56px); align-items: start; }
+.lp-about__line { margin-top: 16px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.6; color: var(--ink-soft); }
+.lp-facts { border-top: 1px solid var(--line); }
+.lp-facts > div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.lp-facts dt { font-size: 15.5px; color: var(--muted); }
+.lp-facts dd { font-size: 16.5px; font-weight: 600; color: var(--navy-800); }
+
+/* 소개 영상 */
+.lp-video .section__head { margin-bottom: clamp(20px, 2.4vw, 30px); }
+.lp-video__frame {
+  max-width: 1100px; margin-inline: auto;
+  border: 1px solid var(--line-strong); border-radius: var(--radius-l);
+  background: var(--navy-950); overflow: hidden; line-height: 0;
+  box-shadow: 0 24px 60px rgba(11, 30, 51, .16);
+}
+.lp-video__frame video {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: 16 / 9; background: var(--navy-950);
+}
+
+/* 교육 과정 6개 */
+.lp-courses { gap: clamp(14px, 1.6vw, 20px); }
+.lp-course {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: clamp(22px, 2.4vw, 28px);
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+}
+.lp-course__state { font-size: 15px; font-weight: 700; color: var(--muted); }
+.lp-course__title { font-size: clamp(20px, 1.9vw, 22px); font-weight: 800; letter-spacing: -.03em; line-height: 1.34; color: var(--navy-800); }
+.lp-course__desc { font-size: 16.5px; line-height: 1.55; color: var(--ink-soft); }
+.lp-course__price { margin-top: 2px; font-size: 16.5px; font-weight: 700; color: var(--navy-800); }
+.lp-course__price span { font-size: 15px; font-weight: 500; color: var(--muted); }
+/* 가격과 버튼을 카드 바닥에 함께 붙인다 — 소개 줄 수가 달라도 버튼 높이가 어긋나지 않게 */
+.lp-course > .lp-course__price { margin-top: auto; padding-top: 2px; }
+.lp-course__foot { margin-top: 0; padding-top: 18px; font-size: 16px; font-weight: 700; color: var(--navy-800); }
+/* 밑줄 링크에만 적용 — 버튼(.btn)의 테두리·글자 정렬을 건드리지 않는다 */
+.lp-course__foot a:not(.btn) { padding-bottom: 2px; border-bottom: 1px solid var(--line-strong); }
+.lp-course__foot a:not(.btn):hover { color: var(--blue-700); border-color: var(--blue-600); }
+.lp-course--soon { background: #fbfcfe; }
+.lp-course--on { background: var(--navy-900); border-color: var(--navy-900); }
+.lp-course--on .lp-course__state { color: #8fb4f5; }
+.lp-course--on .lp-course__title { color: #fff; }
+.lp-course--on .lp-course__desc { color: #cfdcee; }
+.lp-course--on .lp-course__price { color: #fff; }
+.lp-course--on .lp-course__price span { color: #a9bcd4; }
+/* 「지금 하는 과정」 카드는 가로 전체 폭 (과정 일곱 가지) */
+.lp-course--wide { grid-column: 1 / -1; }
+.lp-course__body { display: grid; gap: 8px; }
+@media (max-width: 900px) {
+  /* 모바일에서는 전폭 카드도 가격 → 버튼 사이를 3열 카드와 같은 18px 로 띄운다 */
+  .lp-course--wide .lp-course__foot { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+}
+@media (min-width: 901px) {
+  .lp-course--wide { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 40px; }
+  .lp-course--wide .lp-course__body { align-content: start; }
+  .lp-course--wide .lp-course__foot { display: flex; flex-direction: row; align-items: center; gap: 22px; padding-top: 0; }
+  .lp-course--wide .lp-course__price { margin-top: 0; white-space: nowrap; }
+}
+
+/* 반응형 */
+@media (max-width: 1080px) {
+  .lp-offer__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .lp-products { grid-column: 1 / -1; }
+  .lp-case { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "stats" "foot"; }
+  .lp-about { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .page-home, .page-education { font-size: 17px; }
+  .hero__chain li { font-size: 22px; padding: 11px 2px; }
+  .hero__figures { margin-top: 4px; }
+  .hero__figures dt { font-size: 26px; }
+  .lp-offer__grid { grid-template-columns: minmax(0, 1fr); }
+  .lp-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lp-stats > div { padding: 14px 12px; }
+  .lp-stats dt { font-size: 26px; }
+  .lp-facts > div { grid-template-columns: 7.5em minmax(0, 1fr); gap: 10px; }
+  .lp-video__frame { border-radius: var(--radius); }
+  .page-home .cta-band__actions .btn, .page-education .cta-band__actions .btn { width: 100%; }
+}
+
+/* 히어로 오른쪽 큰 글자 — 사진 위에서도 읽히게 얇은 판을 깐다 */
+.hero__chain, .hero__figures {
+  padding: 4px 22px;
+  background: linear-gradient(180deg, rgba(12, 34, 66, .54) 0%, rgba(12, 34, 66, .40) 100%);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: var(--radius-l);
+  box-shadow: 0 18px 44px rgba(3, 10, 22, .28);
+}
+
+/* 남은 작은 글씨 — 이 페이지들에서는 15px 아래로 내리지 않는다 */
+/* .crumbs 크기는 모든 페이지 공통 13px — page-education 별도 규칙 없음 */
+/* 본문 안의 작은 버튼만 키운다 — 헤더의 상담문의(btn--sm)까지 커지면
+   내비 전체가 1.8px 밀리고 다른 페이지와 달라 보인다 */
+.page-education main .btn--sm { font-size: 16px; min-height: 48px; }
+.page-home .step__n, .page-education .step__n { font-size: 15px; }
+
+/* 모바일에서는 회사 소개를 메뉴 안에만 둔다 (상단바는 브랜드·메뉴 버튼만) */
+@media (max-width: 900px) {
+  .nav__link--util { display: none; }
+}
+
+/* 모바일 메뉴 버튼 — 기존 규칙(.mobile-menu a)이 버튼 색·정렬을 덮어쓰던 것 바로잡음 */
+.mobile-menu a.btn {
+  display: inline-flex; justify-content: center; align-items: center;
+  padding: 0 26px; border-bottom: 0; color: #fff; font-size: 17px;
+}
+.mobile-menu a.btn--block { display: flex; width: 100%; }
+.mobile-menu a.btn--primary { color: #fff; }
+
+/* 푸터도 이 두 페이지에서는 작은 글씨를 쓰지 않는다 */
+.page-home .site-footer, .page-education .site-footer { font-size: 15.5px; }
+.page-home .footer__title, .page-education .footer__title { font-size: 14.5px; }
+.page-home .footer__desc, .page-education .footer__desc { font-size: 15.5px; max-width: 30ch; }
+.page-home .footer__links a, .page-home .footer__links p,
+.page-education .footer__links a, .page-education .footer__links p { font-size: 15.5px; }
+.page-home .footer__links .muted, .page-education .footer__links .muted { font-size: 14.5px; }
+.page-home .footer__bottom, .page-education .footer__bottom { font-size: 14.5px; }
+.page-home .footer__lic, .page-education .footer__lic { font-size: 14.5px; }
+.page-home .footer__lic, .page-education .footer__lic { font-size: 14.5px; color: #7f95b0; }
+

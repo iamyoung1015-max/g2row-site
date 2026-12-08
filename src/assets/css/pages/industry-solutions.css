@@ -1,0 +1,100 @@
+/* =========================================================================
+   업종별 표준 솔루션 6종 (/solutions/industry-*) — 2026-12-06
+   기존 토큰·컴포넌트(.page-head .section .card .table .plans .note-box)를
+   그대로 쓰고, 이 묶음에서만 필요한 배치(공정 흐름·기능 카드·교차 링크)만 더한다.
+   ========================================================================= */
+
+/* 머리말 바로 아래 요약 띠 */
+.ind-strip { background: var(--navy-900); color: #fff; }
+.ind-strip__grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0; padding-block: 20px;
+}
+.ind-strip__cell { padding-inline: clamp(12px, 2vw, 24px); border-left: 1px solid rgba(150, 185, 235, .22); }
+.ind-strip__cell:first-child { border-left: 0; padding-left: 0; }
+.ind-strip__k { font-size: 14.5px; font-weight: 700; letter-spacing: .04em; color: #9fb6d4; }
+.ind-strip__v { display: block; margin-top: 5px; font-size: clamp(15px, 1.5vw, 17.5px); font-weight: 700; color: #fff; letter-spacing: -.02em; line-height: 1.45; }
+.ind-strip__s { display: block; margin-top: 3px; font-size: 14.5px; color: #a9bfdb; line-height: 1.5; }
+
+/* 표준공정 흐름 */
+.pflow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin-top: 6px; }
+.pflow li {
+  position: relative; display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 13px; border-radius: 10px; background: #fff;
+  border: 1px solid var(--line-blue); font-size: 14.5px; font-weight: 600; color: var(--navy-800);
+}
+.pflow li b { font-size: 14.5px; font-weight: 800; color: var(--blue-700); letter-spacing: .02em; }
+.pflow li + li::before {
+  content: "→"; position: absolute; left: -9px; top: 50%; transform: translate(-50%, -50%);
+  color: var(--faint); font-weight: 400; font-size: 14.5px;
+}
+.pflow--onDark li { background: rgba(255, 255, 255, .06); border-color: rgba(150, 185, 235, .28); color: #eaf1fa; }
+.pflow--onDark li b { color: #8fb4f5; }
+
+/* 업종 특성 3단 */
+.ind-traits { display: grid; gap: clamp(12px, 1.5vw, 18px); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ind-trait { padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+.ind-trait__k { font-size: 14.5px; font-weight: 800; letter-spacing: .06em; color: var(--blue-700); }
+.ind-trait__t { margin-top: 7px; font-size: 16.5px; font-weight: 700; letter-spacing: -.02em; color: var(--navy-800); line-height: 1.45; }
+.ind-trait__d { margin-top: 6px; font-size: 14.6px; line-height: 1.65; color: var(--ink-soft); }
+
+/* 표준기능 카드 */
+.ind-feats { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ind-feat {
+  display: flex; flex-direction: column; gap: 6px;
+  padding: 18px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+}
+.ind-feat__top { display: flex; align-items: center; gap: 8px; }
+.ind-feat__no { font-size: 14.5px; font-weight: 800; color: var(--faint); letter-spacing: .04em; }
+.ind-feat__tag {
+  margin-left: auto; padding: 2px 8px; border-radius: 5px;
+  font-size: 14.5px; font-weight: 700; color: #1f5596; background: #eef4fd; border: 1px solid #dbe8fb;
+}
+.ind-feat__tag[data-g="opt"] { color: #8a5a1f; background: #fbf7f0; border-color: #eadcc6; }
+.ind-feat__tag[data-g="dev"] { color: #8a3b2a; background: #fcf5f3; border-color: #eed5ce; }
+.ind-feat__name { font-size: 16px; font-weight: 700; letter-spacing: -.02em; color: var(--navy-800); line-height: 1.45; }
+.ind-feat__desc { font-size: 14.5px; line-height: 1.65; color: var(--ink-soft); }
+.ind-feat__screen { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); }
+.ind-feat__screen b { color: var(--blue-700); font-weight: 700; }
+
+/* AI 과제 */
+.ind-ai { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ind-ai__card { padding: 18px; background: #fbfcff; border: 1px solid var(--line-blue); border-radius: var(--radius); }
+.ind-ai__k { font-size: 14.5px; font-weight: 800; letter-spacing: .05em; color: var(--blue-700); }
+.ind-ai__t { margin-top: 6px; font-size: 15.5px; font-weight: 700; color: var(--navy-800); letter-spacing: -.02em; line-height: 1.45; }
+.ind-ai__d { margin-top: 5px; font-size: 14.5px; line-height: 1.62; color: var(--ink-soft); }
+
+/* 다른 업종 교차 링크 */
+.ind-cross { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ind-cross a {
+  display: flex; align-items: center; gap: 8px;
+  padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  font-size: 14.5px; font-weight: 600; color: var(--navy-800);
+  transition: border-color .15s ease, background .15s ease;
+}
+.ind-cross a:hover { border-color: var(--line-blue); background: #f8fbff; }
+.ind-cross a span { font-size: 14.5px; font-weight: 800; color: var(--faint); letter-spacing: .04em; }
+.ind-cross a[aria-current="page"] { background: var(--blue-050); border-color: #c9dcfa; }
+
+/* 견적 표 안의 작은 표기 */
+.ind-note { margin-top: 12px; font-size: 14.5px; line-height: 1.65; color: var(--muted); }
+
+@media (max-width: 900px) {
+  .ind-strip__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 0; }
+  .ind-strip__cell:nth-child(3) { border-left: 0; padding-left: 0; }
+  .ind-traits { grid-template-columns: minmax(0, 1fr); }
+  .ind-feats { grid-template-columns: minmax(0, 1fr); }
+  .ind-ai { grid-template-columns: minmax(0, 1fr); }
+  .ind-cross { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .ind-cross { grid-template-columns: minmax(0, 1fr); }
+  .pflow li { font-size: 14.5px; padding: 9px 11px; }
+}
+
+/* /solutions/ 허브 — 업종 카드 안 가격 줄 위치 */
+.card .lp-course__price { margin-top: auto; padding-top: 14px; }
+/* 히어로 제목 줄바꿈 (데스크톱에서만) */
+.br-pc { display: none; }
+@media (min-width: 701px) { .br-pc { display: inline; } }
+

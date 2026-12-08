@@ -1,0 +1,345 @@
+<!--meta
+{
+  "path": "/cases/",
+  "title": "사례·후기 — 전과 후로 보는 구축 사례 | G2ROW",
+  "desc": "수기 일지·엑셀에서 통합 시스템으로, 종이 재고에서 바코드 실사로. 업종별 전후 변화 중심으로 정리한 구축 사례. 고객사 실명은 동의 전까지 비공개이며, 진행 중인 건은 진행 중으로 표기합니다.",
+  "nav": "company"
+}
+-->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="위치">
+      <a href="/">홈</a><span aria-hidden="true">/</span><span>사례·후기</span>
+    </nav>
+    <h1 class="page-head__title">우리랑 비슷한 회사는, 무엇이 달라졌나.</h1>
+    <p class="page-head__desc">
+      기능 목록 대신 <b>전과 후</b>로 적었습니다. 어떤 일이 어떻게 바뀌었는지 보시면
+      우리 회사에 맞는지 판단이 빨라집니다. 고객사 실명과 화면은 동의 전까지 쓰지 않습니다.
+    </p>
+    <div class="page-head__meta">
+      <span class="chip chip--solid">전후 변화 중심</span>
+      <span class="chip">고객사 실명 비공개</span>
+      <span class="chip">진행 중 건은 따로 표기</span>
+    </div>
+  </div>
+</section>
+
+<!-- ed:begin -->
+<section class="ed-spread" aria-label="현장 사진">
+  <div class="wrap">
+    <div class="ed-spread__grid">
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-lab.jpg" alt="시료가 꽂힌 바이알 랙과 분석 장비" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>검사 현장</b><span>접수부터 성적서까지 한 흐름으로 묶었습니다.</span></figcaption>
+      </figure>
+      <figure class="ed-figure">
+        <img src="/assets/img/editorial/ed-factory.jpg" alt="생산 라인의 산업용 로봇과 모니터" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="ed-cap"><b>생산 현장</b><span>작업지시와 실적을 현장에서 기록합니다.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<!-- ed:end -->
+
+<!-- ===================== 사례 1 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">사례 01 · 시험·검사·인증기관</p>
+      <h2 class="h2">수기 일지와 엑셀에서, 의뢰부터 성적서까지 한 흐름으로.</h2>
+      <p class="lede">
+        시험일지가 90종이 넘고 계산식이 담당자마다 달랐던 기관입니다.
+        같은 수치를 세 번 입력하고, 담당자가 바뀌면 진행 상황을 다시 물어야 했습니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>국내 시험검사 기관 · 2026 · 고객사 동의 전까지 기관명은 비공개입니다.</caption>
+        <thead>
+          <tr><th scope="col" class="col-16">구분</th><th scope="col">전</th><th scope="col">후</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">접수·진행</th>
+            <td data-label="전">접수 대장은 엑셀, 진행 상황은 담당자에게 물어봄</td>
+            <td data-label="후" class="is-em">의뢰 접수 → 시험 배정 → 결과 입력 → 성적서 발급이 한 화면 흐름</td>
+          </tr>
+          <tr>
+            <th scope="row">시험일지</th>
+            <td data-label="전">시험일지 92종이 개별 파일, 계산식은 사람 머리에</td>
+            <td data-label="후">항목·계산식·장비 조건을 시스템이 들고 있어 누가 해도 같은 값</td>
+          </tr>
+          <tr>
+            <th scope="row">승인·기록</th>
+            <td data-label="전">결재는 종이, 반려 사유는 구두로</td>
+            <td data-label="후">승인·결재선, 반려와 첨삭, 감사로그가 남음</td>
+          </tr>
+          <tr>
+            <th scope="row">성적서·전송</th>
+            <td data-label="전">성적서를 따로 만들고, 림스(LIMS) 전송은 별도 작업</td>
+            <td data-label="후">림스 전송을 염두에 둔 데이터 구조. 전송 결과와 실패 사유를 화면에서 확인</td>
+          </tr>
+          <tr>
+            <th scope="row">데이터 위치</th>
+            <td data-label="전">PC마다 파일이 흩어져 있어 취합이 어려움</td>
+            <td data-label="후">기관 PC 안의 사내 서버에 모아 둠 — 데이터는 기관 밖으로 나가지 않음</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="case__stats mt-24 reveal">
+      <div class="case__stat"><b>16</b><span>업무 화면</span></div>
+      <div class="case__stat"><b>68</b><span>API</span></div>
+      <div class="case__stat"><b>17</b><span>데이터 테이블</span></div>
+      <div class="case__stat"><b>3개월</b><span>납품 후 운영 지원</span></div>
+    </div>
+
+    <p class="small mt-16 reveal">
+      화면 캡처는 고객사 동의 후에 올립니다. 같은 구성을 업종 패키지로 정리해 두었습니다 —
+      <a class="link-arrow" href="/solutions/industry-testing/">시험·검사·인증기관 패키지</a>
+      <a class="link-arrow" href="/solutions/industry-testing/experience/">화면 체험</a>
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 사례 2 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">사례 02 · 창고·물류</p>
+      <h2 class="h2">종이에 적고 나중에 옮기던 재고를, 그 자리에서 찍게.</h2>
+      <p class="lede">
+        입출고를 종이에 적어 두고 사무실에서 다시 입력하면, 그 사이 수량이 안 맞습니다.
+        어느 칸에 무엇이 있는지는 담당자 기억에 있었습니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>창고관리(WMS) 구축 이력 · 라이트 규모(위치 두 곳·스캐너 1대·사용자 3명) 기준</caption>
+        <thead>
+          <tr><th scope="col" class="col-16">구분</th><th scope="col">전</th><th scope="col">후</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">입출고</th>
+            <td data-label="전">현장에서 종이에 적고, 사무실에서 엑셀에 다시 입력</td>
+            <td data-label="후" class="is-em">바코드로 찍으면 그 자리에서 반영 — 다시 옮겨 적지 않음</td>
+          </tr>
+          <tr>
+            <th scope="row">위치</th>
+            <td data-label="전">자리가 담당자 기억에 있고, 사람이 바뀌면 못 찾음</td>
+            <td data-label="후">구역·선반·칸 3단 위치 재고, 위치를 누르면 그 자리 재고만</td>
+          </tr>
+          <tr>
+            <th scope="row">재고 실사</th>
+            <td data-label="전">실사 때 전수로 세고, 차이는 나중에 정리</td>
+            <td data-label="후">실사 회차별 장부 수량 대비 차이만 걸러 봄</td>
+          </tr>
+          <tr>
+            <th scope="row">라벨</th>
+            <td data-label="전">라벨 양식을 매번 손으로 맞춤</td>
+            <td data-label="후">규격을 고르고 수량을 넣으면 바로 인쇄</td>
+          </tr>
+          <tr>
+            <th scope="row">기간·금액</th>
+            <td data-label="전">—</td>
+            <td data-label="후">라이트 300만 원 · 2~3주 (부가세 별도, 장비 별도)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="small mt-16 reveal">
+      규모가 커지면 표준(입출고 이력·라벨 출력·사용자 5명), 확장(정산·청구·기존 프로그램 연동)으로 이어집니다 —
+      <a class="link-arrow" href="/solutions/wms/">창고관리(WMS) 보기</a>
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 사례 3 ===================== -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">사례 03 · 상담·교육 운영</p>
+      <h2 class="h2">문의가 흩어져 있으면, 같은 질문을 다시 하게 됩니다.</h2>
+      <p class="lede">
+        저희 업무에 먼저 적용한 사례입니다. 남에게 권하기 전에 우리가 먼저 쓰면서 고칩니다.
+      </p>
+    </header>
+
+    <div class="table-scroll reveal">
+      <table class="table">
+        <caption>자사 운영 적용 · 상담 기록과 교육 운영을 한 곳으로</caption>
+        <thead>
+          <tr><th scope="col" class="col-16">구분</th><th scope="col">전</th><th scope="col">후</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">상담 기록</th>
+            <td data-label="전">카톡·메모·엑셀에 흩어져, 담당자가 바뀌면 처음부터 다시</td>
+            <td data-label="후" class="is-em">접수 → 기록 → 견적·제안서까지 한 화면에서 이어짐</td>
+          </tr>
+          <tr>
+            <th scope="row">통화·후속</th>
+            <td data-label="전">통화하고 잊힘. 다음에 무엇을 해야 할지 남지 않음</td>
+            <td data-label="후">통화 내용을 요약해 후속 관리로 넘김 — 누가 봐도 맥락이 이어짐</td>
+          </tr>
+          <tr>
+            <th scope="row">교육 운영</th>
+            <td data-label="전">과정·수강생·출석이 종이와 개별 파일</td>
+            <td data-label="후">교육 운영 CRM에서 과정·수강생·상담을 함께 관리</td>
+          </tr>
+          <tr>
+            <th scope="row">문서</th>
+            <td data-label="전">견적서·제안서를 매번 새로 작성</td>
+            <td data-label="후">상담 내용에서 견적·제안서 초안을 만들어 확인 후 발송</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="small mt-16 reveal">
+      상담 AI는 <a class="link-arrow" href="/solutions/counsel/">상담썬</a>, 교육 운영은
+      <b>바우보드 에듀</b>로 이어집니다.
+      지금은 저희 운영 화면이라 고객사 사례로 쓰지 않고, 도입 문의가 오면 같은 구조로 맞춰 드립니다.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 업종별 ===================== -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">업종별로 보기</p>
+      <h2 class="h2">같은 말이라도, 업종마다 먼저 아픈 곳이 다릅니다.</h2>
+      <p class="lede">
+        업종 패키지에서 첫 6~8주에 먼저 만드는 부분입니다. 각 업종 페이지에서 화면 체험까지 보실 수 있습니다.
+      </p>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">시험·검사·인증</span></div>
+        <h3 class="card__title mt-12">수기 일지 → 성적서까지 한 줄</h3>
+        <p class="card__desc"><b>전</b> 시험일지 92종, 계산식이 담당자 머리에. <b>후</b> 의뢰·시료·시험일지·성적서·림스 전송을 한 흐름으로.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-testing/">패키지 보기</a></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">식품·K-푸드</span></div>
+        <h3 class="card__title mt-12">종이 CCP 일지 → 로트 하나로</h3>
+        <p class="card__desc"><b>전</b> CCP 온도를 종이에 적고 생산일보와 따로 관리. <b>후</b> 작업지시→생산실적→CCP→출하를 로트로 묶음.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-food/">패키지 보기</a></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">금속·가공</span></div>
+        <h3 class="card__title mt-12">종이 작업지시 → 현장 실적</h3>
+        <p class="card__desc"><b>전</b> 작업지시서와 실적이 따로 놀아 재공이 안 맞음. <b>후</b> 작업지시·실적·비가동 사유·불량 코드를 한 건에.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-metal/">패키지 보기</a></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">자동차부품</span></div>
+        <h3 class="card__title mt-12">4M 변경 이력 → 추적 가능하게</h3>
+        <p class="card__desc"><b>전</b> 사람·설비·재료·방법 변경이 문서마다 흩어짐. <b>후</b> 납품 순번과 4M 변경, 8D·PPAP 문서를 이력으로.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-auto/">패키지 보기</a></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">수산·물류</span></div>
+        <h3 class="card__title mt-12">장갑 낀 손 입력 → 스캔</h3>
+        <p class="card__desc"><b>전</b> 종이에 적고 나중에 옮겨 수량이 안 맞음. <b>후</b> 현장에서 찍으면 바로 반영, 온도 이탈 영향 범위까지.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-logistics/">패키지 보기</a></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">B2B 장비·유지관리</span></div>
+        <h3 class="card__title mt-12">사람 머리 상담 → 목록으로</h3>
+        <p class="card__desc"><b>전</b> 상담이 사람 머리에 남고 계약 만료일을 놓침. <b>후</b> 상담 기록·장비 이력·계약 만료 목록을 한 화면에.</p>
+        <p class="mt-16"><a class="link-arrow" href="/solutions/industry-service/">패키지 보기</a></p>
+      </article>
+    </div>
+
+    <div class="note-box mt-24 reveal">
+      <b>실명을 쓰지 않는 이유.</b> 고객사가 공개에 동의하기 전까지는 기관명·로고·화면을 쓰지 않습니다.
+      상담 자리에서는 동의 범위 안에서 더 자세히 설명드립니다.
+    </div>
+  </div>
+</section>
+
+<!-- 진행 중 -->
+<section class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="label">진행 중</p>
+      <h2 class="h2">끝나지 않은 일은 끝났다고 쓰지 않습니다.</h2>
+      <p class="lede">아래는 진행 중인 건입니다. 결과가 나오면 이 자리에 정리해 올립니다.</p>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">진행 중</span></div>
+        <h3 class="card__title mt-12">상담 AI — 자사 상담 업무에 먼저</h3>
+        <p class="card__desc">
+          저희 상담 업무에 먼저 적용하고 있습니다. 통화를 듣고 요약해 후속 관리로 넘기는 흐름입니다.
+          남에게 권하기 전에 우리가 먼저 쓰는 방식으로 검증합니다.
+        </p>
+      </article>
+      <article class="card reveal">
+        <div class="card__tags"><span class="tag">상담 중</span></div>
+        <h3 class="card__title mt-12">물류 입출고 관리</h3>
+        <p class="card__desc">
+          입출고와 재고를 엑셀에서 옮기는 건으로 상담이 진행 중입니다.
+          확정된 범위와 결과가 나오면 사례로 정리합니다.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 교육 후기 -->
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="split split--wide">
+      <div class="reveal">
+        <p class="label">교육 후기</p>
+        <h2 class="h2 mt-16">아직 후기가 없습니다.</h2>
+        <p class="lede mt-16">
+          1기를 모집하고 있습니다. 수료생이 나오면 그분들의 말로만 후기를 올립니다.
+          지어낸 후기나 수료생 수를 채워 넣지 않습니다.
+        </p>
+        <ul class="dotlist mt-24">
+          <li>후기는 <b>실제 수강생 동의</b>를 받은 것만 게시합니다.</li>
+          <li>수료생 수·만족도·재수강률 같은 숫자는 <b>집계된 뒤에</b> 씁니다.</li>
+          <li>고객사 로고는 <b>사용 허락</b>을 받은 것만 올립니다.</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="case__shot case__shot--r18">
+          <div class="case__shot-ph">
+            <b>1기 수료 후 이 자리에</b>
+            <span>수강생 인터뷰와 결과물 화면을 올립니다.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2 class="cta-band__title">우리 회사는 어디부터 바뀔 수 있을까요?</h2>
+      <p class="cta-band__desc">지금 쓰는 서식 한 장이면 시작할 수 있습니다. 상담에서 전후를 함께 그려 봅니다.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--light" href="/contact/">상담 신청</a>
+      <a class="btn btn--onDark" href="/development/">맞춤 개발 보기</a>
+    </div>
+  </div>
+</section>
+
