@@ -1,0 +1,64 @@
+{
+  "_설명": [
+    "옮긴 주소 목록. from 으로 들어오면 to 로 보낸다.",
+    "빌드가 ① from 주소에 '새 주소로 옮겼습니다' 안내 페이지(src/layout/moved.html, 검색 제외 · 자동 이동)를 만들고",
+    "② deploy/nginx/g2row-redirects.conf 에 301 규칙을 만든다(서버 반영 필요).",
+    "label: 안내 문구에 들어갈 이름 · nav: 안내 페이지에서 강조할 상단 메뉴 (menu.json 의 key)"
+  ],
+  "items": [
+    {
+      "from": "/build/",
+      "to": "/development/",
+      "label": "맞춤 개발",
+      "nav": "services"
+    },
+    {
+      "from": "/experience/auto/",
+      "to": "/solutions/industry-auto/experience/",
+      "label": "자동차부품 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/food/",
+      "to": "/solutions/industry-food/experience/",
+      "label": "식품·K-푸드 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/",
+      "to": "/solutions/",
+      "label": "업종별 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/logistics/",
+      "to": "/solutions/industry-logistics/experience/",
+      "label": "수산·물류 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/metal/",
+      "to": "/solutions/industry-metal/experience/",
+      "label": "금속·가공 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/service/",
+      "to": "/solutions/industry-service/experience/",
+      "label": "B2B 서비스 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/experience/testing/",
+      "to": "/solutions/industry-testing/experience/",
+      "label": "시험·검사 화면 체험",
+      "nav": "solutions"
+    },
+    {
+      "from": "/gear/setup/",
+      "to": "/server-setup/",
+      "label": "서버셋팅",
+      "nav": "hardware"
+    }
+  ]
+}

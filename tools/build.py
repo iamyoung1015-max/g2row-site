@@ -2,8 +2,9 @@
 """G2ROW 사업 사이트 빌드 — src/ + config/ → dist/
 
 - src/layout/base.html 의 {{include:이름}} 자리에 src/layout/이름.html 을 넣는다.
-- src/pages/<폴더>/index.html 하나가 페이지 하나다. 폴더 위치 = 주소 (home/ 은 "/").
-  파일 맨 위 <!--meta {...} --> 에 제목·설명·현재 메뉴 등을 적는다 (README 「페이지 meta」).
+- src/pages/<메뉴 폴더>/<이름>.html 하나가 페이지 하나다. 주소는 파일 맨 위 <!--meta {...} --> 의 path 가 정하고,
+  파일 이름은 주소를 따라야 한다(다르면 빌드 중단). meta 에는 제목·설명·현재 메뉴 등도 적는다 (README 「페이지 meta」).
+- config/redirects.json 의 옮긴 주소마다 안내 페이지(src/layout/moved.html)와 nginx 301 규칙을 만든다.
 - 페이지 안의 {{> 이름}} 자리에 src/components/이름.html 을 넣는다.
 - 메뉴(config/menu.json) → PC 메뉴 · 모바일 메뉴 · 푸터 링크를 만든다.
 - 회사 정보(config/site.json) → {{site.키}} 자리를 채운다.
@@ -36,7 +37,6 @@ JS_DIR = ASSETS / "js"
 CONFIG = ROOT / "config"
 DIST = ROOT / "dist"
 
-HOME_FOLDER = "home"           # src/pages/home/ = "/"
 COPY_DIRS = ("img", "fonts", "docs", "video")  # 그대로 복사하는 자산 폴더
 EXTRA_BUNDLES = {"exp"}        # 페이지 meta "extra" 로 붙이는 전용 CSS·JS (css/exp.css · js/exp.js)
 
@@ -82,9 +82,70 @@ def parse_page(text: str, where: Path) -> tuple[dict, str]:
     return meta, body
 
 
-def expected_path(page_file: Path) -> str:
-    rel = page_file.parent.relative_to(PAGES).as_posix()
-    return "/" if rel == HOME_FOLDER else f"/{rel}/"
+PATH_RE = re.compile(r"/(?:[a-z0-9\-]+/)*")  # 사이트 안 주소 형식: "/" · "/gear/pc/"
+
+
+def name_ok(page_file: Path, url_path: str) -> tuple[bool, str]:
+    """파일 이름이 주소와 맞는지. 주소는 meta path 가 정하고, 파일 이름은 찾기 쉽게 주소를 따른다.
+
+    - "/"                         → home.html
+    - 폴더 이름으로 시작하는 주소   → 나머지 부분을 - 로 이은 이름, 나머지가 없으면 index.html
+        education/basic.html = /education/basic/ · solutions/industry-food-experience.html = /solutions/industry-food/experience/
+    - 그 밖                         → 주소 전체를 - 로 이은 이름   (services/consulting.html = /consulting/)
+    """
+    segs = [s for s in url_path.strip("/").split("/") if s]
+    folder = page_file.parent.relative_to(PAGES).as_posix()
+    folder = "" if folder == "." else folder
+    if not segs:
+        want = {"home"}
+    else:
+        want = {"-".join(segs)}
+        if folder and segs[0] == folder:
+            want.add("-".join(segs[1:]) or "index")
+    return page_file.stem in want, " 또는 ".join(sorted(f"{w}.html" for w in want))
+
+
+def load_pages() -> list[tuple[str, dict, str]]:
+    """(위치 표시, meta, 본문) 목록 — src/pages/**/*.html + config/redirects.json 의 이전 안내 페이지."""
+    out = []
+    for page_file in sorted(PAGES.rglob("*.html")):
+        where = page_file.relative_to(ROOT).as_posix()
+        meta, body = parse_page(read(page_file), page_file)
+        if not PATH_RE.fullmatch(meta["path"]):
+            fail(f'meta path 는 "/주소/" 형식(영문 소문자·숫자·-)이어야 합니다: {meta["path"]} ({where})')
+        ok, want = name_ok(page_file, meta["path"])
+        if not ok:
+            fail(f"파일 이름이 주소와 맞지 않습니다: {where} (path {meta['path']}) → {want} 로 바꾸세요")
+        if meta.get("moved_to"):
+            fail(f"옮긴 주소는 페이지 대신 config/redirects.json 에 적습니다 ({where})")
+        out.append((where, meta, body))
+
+    moved_tpl = read(LAYOUT / "moved.html")
+    redirects = json.loads(read(CONFIG / "redirects.json")).get("items", [])
+    for r in redirects:
+        where = f"config/redirects.json ({r.get('from')})"
+        for k in ("from", "to", "label"):
+            if not r.get(k):
+                fail(f"{k} 가 없습니다: {where}")
+        for k in ("from", "to"):
+            # nginx 설정 파일(g2row-redirects.conf)에 그대로 들어가므로 사이트 안 주소 형식만 허용한다
+            if not PATH_RE.fullmatch(r[k]) or r[k] == "/":
+                fail(f'{k} 는 "/주소/" 형식(영문 소문자·숫자·-)이어야 합니다: {r[k]} ({where})')
+        label = r["label"]
+        meta = {
+            "path": r["from"],
+            "title": f"{esc(label)} — 새 주소로 옮겼습니다 | G2ROW",
+            "desc": f"{esc(label)} 안내는 새 주소({r['to']})로 옮겼습니다. 새 주소로 자동 이동합니다.",
+            "noindex": True,
+            "moved_to": r["to"],
+        }
+        if r.get("nav"):
+            meta["nav"] = r["nav"]
+        body = moved_tpl.replace("{{LABEL}}", esc(label)).replace("{{TO}}", r["to"])
+        if body.endswith("\n"):
+            body = body[:-1]
+        out.append((where, meta, body))
+    return out
 
 
 def load_layout() -> str:
@@ -202,15 +263,25 @@ def apply_config(html: str, values: dict[str, str], gen: dict[str, str], where: 
 
 
 # ---------------------------------------------------------------- 하위 경로(--base)
+TOP_DIRS: list[str] = []  # 페이지 주소의 첫 부분들 (build() 에서 채움)
+
+
 def top_dirs() -> list[str]:
-    pages = sorted(p.name for p in PAGES.iterdir() if p.is_dir() and p.name != HOME_FOLDER)
-    return ["assets", "api"] + pages
+    return ["assets", "api"] + TOP_DIRS
 
 
 def with_base_html(html: str) -> str:
     if not BASE:
         return html
-    return re.sub(r'(\s(?:href|src|action|content|poster)=")/(?!/)', lambda m: m.group(1) + BASE + "/", html)
+    # 속성 이름과 상관없이 "/" 로 시작하는 값(사이트 안 주소)에 BASE 를 붙인다
+    #   href · src · poster · content(og:image) · data-ax-full(사례집 확대 이미지) 등
+    html = re.sub(r'(\s[a-zA-Z][a-zA-Z0-9:_-]*=")/(?!/)', lambda m: m.group(1) + BASE + "/", html)
+    # srcset 은 "주소 1x, 주소 2x" 처럼 여러 개라 두 번째부터도 붙인다 (첫 번째는 위에서 처리)
+    return re.sub(
+        r'(\ssrcset=")([^"]*)"',
+        lambda m: m.group(1) + re.sub(r"(,\s*)/(?!/)", lambda n: n.group(1) + BASE + "/", m.group(2)) + '"',
+        html,
+    )
 
 
 def with_base_text(text: str) -> str:
@@ -311,7 +382,7 @@ REDIRECTS_CONF = ROOT / "deploy" / "nginx" / "g2row-redirects.conf"
 def redirects_conf(pages: list[tuple[str, dict]]) -> str:
     lines = [
         "# G2ROW 옮긴 주소 → 새 주소 301 — /etc/nginx/snippets/g2row-redirects.conf",
-        "# ※ tools/build.py 가 페이지 meta 의 moved_to 로 자동 생성한다. 직접 고치지 말 것.",
+        "# ※ tools/build.py 가 config/redirects.json 으로 자동 생성한다. 직접 고치지 말 것.",
         "# 쿼리(utm 등)는 그대로 넘긴다. g2row.conf 의 server { } 안, 다른 location 보다 먼저 include 한다.",
         "",
     ]
@@ -334,29 +405,21 @@ def build() -> None:
         if k.startswith("footer_links.") and "{{gen." + k + "}}" not in layout:
             fail(f"menu.json footer 묶음 '{k.split('.', 1)[1]}' 을 넣을 자리가 footer.html 에 없습니다")
     components = {p.stem: read(p) for p in COMPONENTS.glob("*.html")} if COMPONENTS.exists() else {}
+    pages = load_pages()
+    TOP_DIRS[:] = sorted({m["path"].strip("/").split("/")[0] for _, m, _ in pages} - {""})
     urls = copy_assets()
     site_url = site.get("site", {}).get("url", "")
     nav_keys = {g["key"] for g in json.loads(read(CONFIG / "menu.json"))["nav"]}
 
-    seen: dict[str, Path] = {}
+    seen: dict[str, str] = {}
     written: list[tuple[str, dict]] = []
-    for page_file in sorted(PAGES.rglob("index.html")):
-        where = page_file.relative_to(ROOT).as_posix()
-        meta, body = parse_page(read(page_file), page_file)
-
+    for where, meta, body in pages:
         url_path = meta["path"]
-        if url_path != expected_path(page_file):
-            fail(f"폴더 위치와 meta path 가 다릅니다: {where} → 폴더 기준 {expected_path(page_file)}, meta {url_path}")
         if url_path in seen:
-            fail(f"같은 path 가 두 번 나옵니다: {url_path}")
-        seen[url_path] = page_file
+            fail(f"같은 주소(path {url_path})가 두 번 나옵니다: {seen[url_path]} · {where}")
+        seen[url_path] = where
         if meta.get("nav") and meta["nav"] not in nav_keys:
             fail(f"meta nav '{meta['nav']}' 가 menu.json 에 없습니다 ({where})")
-        if meta.get("moved_to") and not meta.get("noindex"):
-            fail(f"moved_to(이전 안내) 페이지는 noindex 여야 합니다 ({where})")
-        if meta.get("moved_to") and not re.fullmatch(r"/(?:[a-z0-9\-]+/)*", meta["moved_to"]):
-            # nginx 설정 파일(g2row-redirects.conf)에 그대로 들어가므로 사이트 안 경로 형식만 허용한다
-            fail(f'moved_to 는 "/새/주소/" 형식(영문 소문자·숫자·-)이어야 합니다: {meta["moved_to"]} ({where})')
         extra = meta.get("extra", "")
         if extra and extra not in EXTRA_BUNDLES:
             fail(f"meta extra '{extra}' 는 없는 전용 묶음입니다 ({where})")

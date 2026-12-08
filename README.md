@@ -23,8 +23,8 @@ cd dist && python -m http.server 8000              # 브라우저에서 http://l
 - Python 3.10 이상, 외부 라이브러리 없음. 결과는 OS와 상관없이 LF · UTF-8
 - `index.html` 을 더블클릭(`file://`)하면 CSS·링크가 깨집니다. 반드시 위처럼 웹서버로 여세요
 - 로컬에서는 상담 접수 · 써니 대화(`/api/*`)가 동작하지 않습니다(백엔드·DB는 서버에만 있음). 화면 작업에는 지장 없습니다
-- 빌드는 문제가 있으면 **멈추고 이유를 알려 줍니다**: 폴더와 meta path 불일치, 없는 메뉴 key, 목차에 빠진 CSS 파일,
-  치환되지 않은 `{{...}}`, noindex 가 아닌 이전 안내 페이지 등
+- 빌드는 문제가 있으면 **멈추고 이유를 알려 줍니다**: 주소와 맞지 않는 파일 이름, 같은 주소 두 번, 없는 메뉴 key,
+  목차에 빠진 CSS 파일, 치환되지 않은 `{{...}}`, 인라인 script·style 등
 
 ## 무엇을 어디서 고치나
 
@@ -33,7 +33,8 @@ cd dist && python -m http.server 8000              # 브라우저에서 http://l
 | 회사 정보 (대표·사업자번호·주소·전화·운영시간·개인정보 책임자), 카카오/유튜브 주소, 도메인 | `config/site.json` |
 | 상단 메뉴 · 드롭다운 · 모바일 메뉴 · 상단 버튼 · 푸터 링크 | `config/menu.json` |
 | 안내서 PDF · 홍보 영상 · AI 상담 주소 · 추천 장비 제휴 링크 | `config/public.js` (공개 파일 — 비밀값 금지) |
-| 페이지 본문 · 제목 · 검색 설명 | `src/pages/<주소>/index.html` |
+| 페이지 본문 · 제목 · 검색 설명 | `src/pages/<메뉴>/<이름>.html` (아래 「페이지 파일」) |
+| 옮긴 주소 (옛 주소 → 새 주소) | `config/redirects.json` |
 | 모든 페이지 공통 머리(`<head>`) · 헤더 · 푸터 · 써니 대화창 · 안내서 모달 | `src/layout/` |
 | 색 · 간격 · 글자 크기 | `src/assets/css/base/tokens.css` |
 | 이미지 · 글꼴 · PDF · 영상 | `src/assets/img` · `fonts` · `docs` · `video` |
@@ -45,7 +46,8 @@ G2ROW_작업본_1208/
 ├── config/                 ★ 자주 바꾸는 값은 여기서만
 │   ├── site.json             회사 정보 · 도메인(site.url) · 채널 주소
 │   ├── menu.json             메뉴 5칸 + 하위 메뉴 → PC 메뉴 · 모바일 메뉴 · 푸터 링크 자동 생성
-│   └── public.js             화면 동작 설정 (window.G2ROW_CONFIG)
+│   ├── public.js             화면 동작 설정 (window.G2ROW_CONFIG)
+│   └── redirects.json        옮긴 주소 → 안내 페이지 + nginx 301 자동 생성
 ├── src/                    화면 원본 — 웹에 직접 올라가지 않음
 │   ├── layout/
 │   │   ├── base.html           뼈대: <head> · 본문 자리 · 스크립트 + {{include:...}} 자리
@@ -53,15 +55,15 @@ G2ROW_작업본_1208/
 │   │   ├── nav-chevron.svg     메뉴 옆 ∨ 아이콘
 │   │   ├── footer.html         푸터 배치 · 회사 정보 자리({{site.…}})
 │   │   ├── sunny.html          우측 하단 버튼(TOP · 도입문의 · AI 상담) + 써니 대화창
-│   │   └── brochure-modal.html 안내서 받기 모달
-│   ├── pages/              주소 = 폴더 (각 폴더의 index.html, home/ 은 "/")
-│   │   ├── home/  contact/  privacy/  sunny-office/
-│   │   ├── education/          교육 허브 + 과정 15개 (기업 실무 · 업종별 실무 · 기초/심화)
-│   │   ├── solutions/          솔루션 허브 + 기능 모듈 10 + 업종별 6 (각 업종에 experience/ 체험 화면)
-│   │   ├── gear/               장비 허브 + 6종          server-setup/  서버셋팅
-│   │   ├── consulting/  development/  maintenance/     서비스 3종
-│   │   ├── cases/  ax-cases/   사례·후기 · AX 사례집
-│   │   └── build/  experience/…  gear/setup/           ← 옮긴 주소 안내(이전 안내) 페이지 9개
+│   │   ├── brochure-modal.html 안내서 받기 모달
+│   │   └── moved.html          옮긴 주소 안내 페이지 본문 (redirects.json 항목마다)
+│   ├── pages/              페이지 원본 — 상단 메뉴별 폴더 1단계 (주소는 meta path)
+│   │   ├── home.html  contact.html  privacy.html  sunny-office.html
+│   │   ├── education/   (교육)        index · basic · advanced · industry-food … 16개
+│   │   ├── solutions/   (솔루션)      index · erp · mes … · industry-food · industry-food-experience … 23개
+│   │   ├── gear/        (장비)        index · server · pc · laptop · tablet-mobile · pda · network · server-setup
+│   │   ├── services/    (서비스)      consulting · development · maintenance
+│   │   └── cases/       (AX 후기·사례) index(사례·후기) · ax-cases(AX 사례집)
 │   └── assets/
 │       ├── css/
 │       │   ├── site.css          ★ 목차 — @import 순서대로 합쳐 한 파일로 배포. 새 파일은 여기에 추가
@@ -88,21 +90,36 @@ G2ROW_작업본_1208/
 └── docs/인수인계/          한태진 팀장 12/08 문서 (구성·제작의도 · 써니 설계 · 서버 운영 README)
 ```
 
-## 페이지 meta
+## 페이지 파일
+
+상단 메뉴 폴더 안에 **주소를 따른 이름**으로 둡니다. 실제 주소는 파일 맨 위 meta 의 `path` 가 정합니다.
+
+| 주소 | 파일 |
+| --- | --- |
+| `/` | `pages/home.html` |
+| `/education/` · `/education/basic/` | `pages/education/index.html` · `education/basic.html` |
+| `/solutions/industry-food/experience/` | `pages/solutions/industry-food-experience.html` |
+| `/consulting/` (주소에 서비스 폴더가 없는 경우) | `pages/services/consulting.html` |
+
+- 폴더 이름으로 시작하는 주소는 나머지를 `-` 로 이은 이름, 나머지가 없으면 `index.html`. 그 밖은 주소 전체를 `-` 로 이은 이름
+- 이름이 주소와 맞지 않으면 빌드가 멈추고 맞는 이름을 알려 줍니다
+- 새 페이지: 비슷한 페이지 파일을 복사 → meta 의 `path` · `title` · `desc` · `nav` 를 고치고 → 이름을 주소에 맞추기
+- VS Code 에서 `Ctrl+P` 를 누르고 `gear pc` 처럼 치면 파일을 바로 열 수 있습니다
+
+### 페이지 meta
 
 각 페이지 파일 맨 위에 JSON 으로 적습니다. 그 아래가 `<main>` 안에 들어갈 본문입니다.
 
 ```html
 <!--meta
 {
-  "path": "/gear/pc/",                 폴더 위치와 같아야 함 (다르면 빌드 중단)
+  "path": "/gear/pc/",                 사이트 주소 (파일 이름이 이 주소를 따라야 함)
   "title": "PC·워크스테이션 — … | G2ROW", <title> · og:title
   "desc": "사무용 175만 …",            검색 설명 · og:description
   "nav": "hardware",                   현재 메뉴 강조 (menu.json nav 의 key)
   "bodyclass": "page-gear",            <body class> (선택)
   "noindex": true,                     검색 제외 (선택)
-  "extra": "exp",                      체험 화면 전용 CSS·JS 붙이기 (선택)
-  "moved_to": "/development/"          이전 안내 페이지의 새 주소 (선택, noindex 필수)
+  "extra": "exp"                       체험 화면 전용 CSS·JS 붙이기 (선택)
 }
 -->
 <section class="page-head">…
@@ -130,7 +147,8 @@ G2ROW_작업본_1208/
   `javascript:` 를 쓰면 빌드가 멈춥니다** — JS 는 `src/assets/js/modules/`, 스타일은 CSS 클래스로.
   페이지에 데이터를 넣어야 하면 `<script type="application/json" id="…">` 로 넣고 JS 에서 읽습니다 (체험 페이지 참고)
 - 외부 서비스(지도 · 분석 도구 · 채팅 위젯 등)를 붙이려면 `deploy/nginx/g2row-security-headers.conf` 의 CSP 에 출처를 추가해야 합니다
-- 옮긴 주소는 페이지 meta 에 `moved_to` 를 적으면 `<head>` meta refresh 와 `deploy/nginx/g2row-redirects.conf`(301)가 자동으로 만들어집니다
+- 페이지 주소를 바꾸면 옛 주소를 `config/redirects.json` 에 추가하세요. 옛 주소에 안내 페이지(자동 이동 · 검색 제외)와
+  `deploy/nginx/g2row-redirects.conf`(301)가 자동으로 만들어집니다 — 공유된 링크와 검색 기록이 끊기지 않게
 
 ## 진행 상황
 
